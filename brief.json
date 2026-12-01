@@ -1,40 +1,40 @@
 {
  "app": "uae-brief",
  "v": 2,
- "isoDate": "2026-11-30",
- "date": "Monday 30 November 2026",
+ "isoDate": "2026-12-01",
+ "date": "Tuesday 1 December 2026",
  "title": "UAE Logistics Brief",
- "lede": "US forces destroyed an Iranian sea drone they say was about to lay mines in the Strait of Hormuz on Sunday, and Houthi missiles kept coming at Saudi Arabia all weekend after Thursday's strike killed a worker at the Jazan refinery. Air rates out of our region rose again, with Middle East & South Asia spot prices up 70% on last year.",
+ "lede": "A tanker and a tug were hit by unknown projectiles near Dibba and Limah, close to the UAE's east-coast port corridor, while talks between Iran and the US are stalled. At home, diesel drops 51 fils to AED 4.24 a litre today and petrol falls 88 fils, the biggest monthly cut of 2026.",
  "gauges": [
   {
-   "value": "$95.44",
-   "label": "Brent crude, Friday 27 Nov settle",
-   "note": "Up 3.1% on the week; OPEC+ put off its 2027 quota decision to June on Sunday (FinanceFeeds; The Deep Dive)",
-   "tone": "bad"
+   "value": "AED 4.24",
+   "label": "UAE diesel per litre, December",
+   "note": "Down 51 fils (−10.7%) from AED 4.75 in November; effective 1 Dec (YallaMotor; Nukta)",
+   "tone": "good"
+  },
+  {
+   "value": "AED 3.16",
+   "label": "UAE Special 95 per litre, December",
+   "note": "Down 88 fils (−21.8%) from AED 4.04; Super 98 now AED 3.28 (YallaMotor; Nukta)",
+   "tone": "good"
+  },
+  {
+   "value": "~$92",
+   "label": "Brent crude, Monday 30 Nov",
+   "note": "Down from $95.44 at Friday's settle, with US–Iran talks stalled (The New Arab)",
+   "tone": "neutral"
   },
   {
    "value": "$4.37/kg",
    "label": "Middle East & South Asia air spot rate",
-   "note": "WorldACD week 47 (16–22 Nov): up 4% on the week and 70% on last year (TradeArabia)",
+   "note": "Still the latest weekly figure: WorldACD week 47, up 70% on last year (TradeArabia)",
    "tone": "bad"
   },
   {
-   "value": "+11%",
-   "label": "Middle East & South Asia air tonnage, week on week",
-   "note": "WorldACD week 47, mainly recovery after Diwali (TradeArabia)",
-   "tone": "neutral"
-  },
-  {
-   "value": "400,000 bpd",
-   "label": "Jazan refinery capacity, partly halted",
-   "note": "Hit on 26 Nov; one worker killed and a fire broke out (Al Jazeera / Reuters)",
+   "value": "SAR 6.40/kg",
+   "label": "DHL Express demand surcharge, China/HK into Middle East",
+   "note": "In force 1 Oct 2026 to 5 Feb 2027, plus fuel surcharge on top (DHL Saudi Arabia)",
    "tone": "bad"
-  },
-  {
-   "value": "5.9%",
-   "label": "DHL Express average 2027 rate rise",
-   "note": "Effective 1 Jan 2027, set country by country; FedEx US also 5.9% from 4 Jan (Transport Management)",
-   "tone": "neutral"
   }
  ],
  "groups": [
@@ -43,31 +43,31 @@
    "stories": [
     {
      "hot": true,
-     "headline": "US destroys Iranian sea drone it says was about to lay mines in Hormuz",
+     "headline": "Tanker and tug hit by unknown projectiles near Dibba and Limah",
      "body": [
-      "CENTCOM said its forces destroyed an Iranian unmanned surface vessel suspected of trying to lay sea mines in the Strait of Hormuz on 29 November. It said a US aircraft fired a precision munition before any mines were deployed.",
-      "US Treasury Secretary Scott Bessent also said a new \"Operation Economic Outcast\" aims to cut off Iran's financial resources."
+      "UKMTO reported two separate incidents on Monday, citing delayed reports. An outbound tanker was struck on its port side 13 nautical miles northeast of Oman's port of Limah. A tug was struck 10 nautical miles northeast of the UAE port of Dibba.",
+      "No casualties and no environmental impact were reported. This comes a day after US forces destroyed an Iranian sea drone it said was about to lay mines in the strait."
      ],
-     "soWhat": "New: the risk has moved from projectiles to possible mines in the strait. Container lines will not come back soon; keep east-coast ports and land routes as the default for Jebel Ali cargo.",
-     "source": "Gulf News",
+     "soWhat": "New: the hits are close to the Fujairah and Khor Fakkan approaches that carry our rerouted cargo. Expect war-risk premiums and delays on east-coast calls; warn freight customers now.",
+     "source": "Oman Observer (Reuters)",
      "date": "30 Nov",
-     "url": "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596",
-     "image": "https://media.assettype.com/gulfnews%2F2026-11-30%2Fqff8324d%2F55.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-     "imageCredit": "CENTCOM via Gulf News"
+     "url": "https://www.omanobserver.om/article/1200439/world/tanker-tug-struck-by-unidentified-projectiles-in-strait-of-hormuz",
+     "image": "https://www.omanobserver.om/omanobserver/uploads/images/2026/11/30/thumbs/600x600/3595353.jpg",
+     "imageCredit": "Oman Observer"
     },
     {
-     "hot": true,
-     "headline": "Jazan refinery strike killed a worker and halted some operations; Houthi attacks on Saudi went on all weekend",
+     "hot": false,
+     "headline": "US–Iran talks stall; Tehran says its offer to reopen Hormuz is still on the table",
      "body": [
-      "The Saudi energy ministry said a projectile hit the Jazan refinery on the Red Sea coast on Thursday. A Nepali worker died, several were injured, a fire broke out and some operations stopped. The plant can process up to 400,000 barrels a day.",
-      "Over the weekend Saudi air defences intercepted a missile over al Shuqaiq in Jizan and a cruise missile near Riyadh, then three cruise missiles and a drone aimed at the western region. The coalition said it destroyed 41 Houthi targets in Yemen."
+      "Iran's foreign minister Abbas Araghchi said there was \"no new development\" in indirect talks with the US. He said Tehran's two-day proposal to reopen the Strait of Hormuz remains on the table.",
+      "Iran again warned the US of \"losses\" and \"surprises\" if it resumes an all-out attack. Brent traded near $92 a barrel on Monday."
      ],
-     "soWhat": "New since Friday: the refinery hit was deadly and cut output, and attacks did not stop at the weekend. Plan for more disruption on Saudi west-coast and Riyadh lanes and keep UAE–KSA road capacity ready.",
-     "source": "Al Jazeera (Reuters); Critical Threats; Gulf News",
-     "date": "26–30 Nov",
-     "url": "https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations",
-     "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b089a77b51e8-1795725943.jpg?resize=1920%2C1440",
-     "imageCredit": "AP (file photo) via Al Jazeera"
+     "soWhat": "No sign of the strait reopening soon. Keep pricing on land and east-coast routes, and do not promise customers a return to normal transit times.",
+     "source": "The New Arab",
+     "date": "30 Nov",
+     "url": "https://www.newarab.com/news/iran-warns-us-biggest-economic-loss-if-it-resumes-war",
+     "image": "https://www.newarab.com/sites/default/files/styles/new_arab_overlay_medium_16_9/public/2305980299.jpeg?itok=mHQIU3vd",
+     "imageCredit": "The New Arab"
     }
    ]
   },
@@ -76,17 +76,17 @@
    "stories": [
     {
      "hot": true,
-     "headline": "Air spot rates from our region up 70% on last year as tonnage recovers",
+     "headline": "UAE airlines keep Saudi flights cut; Etihad halts Riyadh and Dammam cargo to 31 December",
      "body": [
-      "WorldACD data for 16–22 November show Middle East & South Asia spot rates up 4% in the week to $4.37 per kg, and 70% higher than a year ago. Chargeable weight from the region rose 11%, mainly as demand came back after Diwali.",
-      "Worldwide spot rates rose 5% even though jet fuel got cheaper. WorldACD links the regional pressure to disruption in the Arabian Gulf."
+      "Etihad has cancelled Abu Dhabi to Riyadh and Dammam, passenger and cargo, until 31 December; Jeddah still operates. Emirates has cancelled Dubai to Dammam and Riyadh, and flydubai has cancelled Riyadh until 10 December. Air Arabia has cancelled Abha, Jizan, Riyadh and Tabuk.",
+      "EASA has extended its conflict-zone advisories for Saudi airspace and the Gulf to 31 January 2027."
      ],
-     "soWhat": "New week of data: rates are still climbing and volume is back. Pass the rise through on spot air quotes and lock Q1 block space before it rises further.",
-     "source": "TradeArabia (WorldACD)",
-     "date": "29 Nov",
-     "url": "https://tradearabia.com/News/490469/Transatlantic-rate-rises-help-lift-global-air-cargo-spot-prices-WorldACD",
-     "image": "https://img.tradearabia.com//source/TA/2026/11/29/TA_20261129100339.jpg",
-     "imageCredit": "TradeArabia"
+     "soWhat": "Belly space from the UAE into Riyadh and Dammam is thin for the rest of December. Sell UAE–KSA road express into central and eastern Saudi, and use Jeddah for air.",
+     "source": "Gulf News",
+     "date": "30 Nov",
+     "url": "https://gulfnews.com/business/aviation/uae-flights-status-update-latest-cancellations-and-delays-for-november-30-as-national-day-travel-picks-up-1.500765937",
+     "image": "https://media.assettype.com/gulfnews%2F2025-12-26%2Fcnf3khdl%2FDubai-Airports-Dec-2025?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+     "imageCredit": "Gulf News (file photo)"
     }
    ]
   },
@@ -94,189 +94,166 @@
    "name": "Domestic, e-commerce & costs",
    "stories": [
     {
-     "hot": false,
-     "headline": "Last day of the White Friday sales; Amazon.ae pushes minutes and 2-hour delivery",
+     "hot": true,
+     "headline": "UAE cuts December fuel prices: diesel AED 4.24, Special 95 AED 3.16",
      "body": [
-      "Amazon.ae's 12-day White Friday sale ends today, 30 November. It is selling on speed: Amazon Now delivers in minutes, with Rush 2-hour, same-day and one-day options. Discounts run up to 40% in most categories.",
-      "An Amazon-commissioned HarrisX survey says 85% of UAE shoppers are more likely to shop during sales."
+      "The UAE Fuel Price Committee cut prices from today. Super 98 falls to AED 3.28, Special 95 to AED 3.16 and E-Plus 91 to AED 3.09, each down 88 fils. Diesel falls 51 fils to AED 4.24.",
+      "It is the second monthly cut in a row and the biggest of 2026."
      ],
-     "soWhat": "New: the peak ends today and the returns wave starts this week. Marketplace sellers will need fast reverse pickups to match Amazon's promises.",
-     "source": "Gulf News (in association with Amazon.ae)",
-     "date": "20 Nov",
-     "url": "https://gulfnews.com/uae/amazonaes-white-friday-sale-epic-deals-savings-fast-delivery-and-ai-powered-shopping-1.500754566",
-     "image": "https://media.assettype.com/gulfnews%2F2026-11-20%2Fmt7hgc7v%2FAmazon-Second-Image.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-     "imageCredit": "Gulf News"
-    },
-    {
-     "hot": false,
-     "headline": "OPEC+ puts off 2027 quotas; Brent ends the week near $95 before UAE December fuel prices",
-     "body": [
-      "At a video meeting on Sunday, OPEC+ set no 2027 output levels and moved the decision to June. Delegates said members agreed in principle to keep Q1 2027 quotas unchanged.",
-      "Brent settled at $95.44 on Friday, up 3.1% for the week but about 20% below its late-October peak near $118. UAE December pump prices are due at month end."
-     ],
-     "soWhat": "Fuel should stay roughly where it is into Q1. Update the fuel surcharge as soon as December UAE prices are out.",
-     "source": "The Deep Dive; FinanceFeeds",
-     "date": "29 Nov",
-     "url": "https://thedeepdive.ca/opec-postpones-2027-production-decision-to-june-as-iraq-disputes-its-capacity-estimate/",
-     "image": "https://thedeepdive.ca/wp-content/uploads/2026/11/OPEC-Postpones-2027-Production-Decision-to-June-as-Iraq-Disputes-Its-Capacity-Estimate.jpg",
-     "imageCredit": "The Deep Dive"
+     "soWhat": "Our diesel cost falls about 11% this month. Lower the domestic fuel surcharge on schedule; customers will be watching after the headlines, and it protects us against cheaper rivals.",
+     "source": "Nukta; YallaMotor",
+     "date": "30 Nov",
+     "url": "https://nukta.com/uae-petrol-prices-for-december-2026-drop-below-dh4-per-liter",
+     "image": "https://nukta.com/media-library/super-98-will-cost-dh3-28-per-liter-and-special-95-will-cost-dh3-16-in-december-the-second-straight-monthly-cut.jpg?id=68801893&width=1200&height=600&coordinates=0%2C166%2C0%2C167",
+     "imageCredit": "Nukta"
     }
    ]
   }
  ],
  "competitors": [
   {
-   "name": "Emirates SkyCargo",
-   "headline": "Weekly Milan–New York freighter starts Saturday, routed back through Dubai",
-   "body": [
-    "From 5 December a weekly Boeing 777 freighter will fly Milan to New York JFK with about 100 tonnes per flight. The return leg links US exporters to Dubai World Central and on to the Middle East and Asia.",
-    "Its freighter network grew from over 40 destinations in March to over 60 in July."
-   ],
-   "soWhat": "More US-to-Dubai freighter space from next week. Use it to quote US imports into the UAE and Saudi through Dubai. (Story from 10 Nov; service starts 5 Dec.)",
-   "source": "STAT Times",
-   "date": "10 Nov",
-   "url": "https://www.stattimes.com/air-cargo/emirates-skycargo-introduces-new-freighter-service-connecting-milan-with-new-york-1361249",
-   "image": "https://img-cdn.publive.online/fit-in/1200x675/stattimesstat/media/media_files/h-upload/2026/11/10/103145-emirates-skycargo-introduces-new-freighter-service-connecting-milan-with-new-york.webp",
-   "imageCredit": "STAT Times"
-  },
-  {
    "name": "DHL Express",
-   "headline": "Average 5.9% rate rise from 1 January 2027",
+   "headline": "Demand surcharges stay on into February; Saudi domestic surcharge ends 31 December",
    "body": [
-    "DHL Express will raise rates by an average of 5.9% from 1 January 2027, set country by country. FedEx's US average rise is also 5.9%, from 4 January.",
-    "The article does not give a UAE figure."
+    "DHL's Saudi page lists demand surcharges from 1 October 2026 to 5 February 2027. Imports into the Middle East cost SAR 6.40 per kg extra from China/HK, SAR 4.90 from the rest of Asia and SAR 2.10 from South Asia. Exports from the region pay SAR 4.70 to Europe and SAR 5.70 to the Americas.",
+    "A SAR 0.40 per kg domestic express surcharge runs 1 November to 31 December 2026. Fuel surcharge applies on top."
    ],
-   "soWhat": "Our big rivals are both near 6% for 2027. Use that as the ceiling for our own January rate change and target accounts where we can stay below it. (Story from 9 Oct, still the latest.)",
-   "source": "Transport Management",
-   "date": "9 Oct",
-   "url": "https://www.transportmanagement.org/dhl-express-confirms-5-9-rate-increase-for-2027/",
-   "image": "https://www.transportmanagement.org/content/images/size/w1200/2026/10/hero_1791529342.webp",
-   "imageCredit": "Transport Management"
+   "soWhat": "DHL's import price from China stays high until February. Quote China-to-GCC e-commerce imports below DHL all-in, and plan for DHL Saudi domestic to get cheaper in January. (Page updated 28 Aug; surcharges still in force.)",
+   "source": "DHL Saudi Arabia",
+   "date": "In force to 5 Feb",
+   "url": "https://www.dhl.com/sa-en/home/express/products-and-solutions/products-and-services-overview/surcharges/demand-surcharge.html"
   },
   {
-   "name": "DP World",
-   "headline": "$250m Jeddah Logistics Park due in Q1 2027; Dubai–Oman Green Corridor carried about AED34bn",
+   "name": "FedEx",
+   "headline": "Saudi regional fuel surcharge held at 18% this week",
    "body": [
-    "DP World says its Jeddah Logistics Park is on track to open in Q1 2027. Jeddah's South Container Terminal now has 4 million TEU of yearly capacity after record months in July and October.",
-    "The Dubai–Oman customs Green Corridor supported about AED34 billion of trade from 1 March to 30 June. About 3,500 TEU a day still move over land."
+    "FedEx's regional fuel surcharge for Regional Economy services in Saudi Arabia is 18.00% for 30 November to 6 December 2026. It has been 18.00% every week of 2026, up from 17.50% in December 2025.",
+    "FedEx US rates rise 5.9% on average from 4 January."
    ],
-   "soWhat": "New since Friday: DP World is building a Saudi west-coast hub as well as UAE trucking. Expect it to bundle port, trucking and warehousing for key accounts. (Story from 15 Nov.)",
-   "source": "TradeArabia",
-   "date": "15 Nov",
-   "url": "https://tradearabia.com/News/489714/DP-World%E2%80%99s-$250m-Jeddah-Logistics-Park-set-for-Q1-launch",
-   "image": "https://img.tradearabia.com//source/TA/2026/11/15/TA_20261115100336.jpg",
-   "imageCredit": "TradeArabia"
+   "soWhat": "FedEx's regional fuel surcharge has not moved all year. With UAE diesel down 11%, a visible cut in our own surcharge is a clear price story against them.",
+   "source": "FedEx Saudi Arabia",
+   "date": "30 Nov",
+   "url": "https://www.fedex.com/en-sa/shipping/surcharges.html"
   },
   {
    "name": "Aramex (baseline)",
-   "headline": "CEO: freight rates could take 6–12 months to ease after peace returns",
+   "headline": "Record Q3 revenue of Dh1.98bn; profit up 817% to Dh48m",
    "body": [
-    "Group CEO Amadou Diallo said rates should normalise six to 12 months after the war ends. Growth has come from multimodal routes for European cargo into the GCC through Turkish ports and Sohar, Salalah and Jeddah.",
-    "Aramex runs operations in Khorfakkan, Fujairah and Ras Al Khaimah, and sees high warehousing demand in the UAE, Jeddah, Turkey and India."
+    "Q3 revenue rose 24% to a record Dh1.98 billion and net profit rose to Dh48 million from Dh5.2 million. Freight forwarding drove growth, using land routes from Europe and extra air and sea charters.",
+    "Gross margin was 21% against 23.2% a year ago."
    ],
-   "soWhat": "Our own view is that high rates last well into 2027. Price contracts on that basis and keep selling the multimodal gateways.",
+   "soWhat": "Volume is strong but margin is thinner. Pass cost cuts through carefully and protect yield on freight while rates stay high. (Results from 10 Nov, still the latest.)",
    "source": "Khaleej Times",
-   "date": "2 Nov",
-   "url": "https://www.khaleejtimes.com/business/freight-rates-could-take-up-to-a-year-to-ease-after-peace-returns-says-aramex-ceo",
-   "image": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-11-01/l60qm1sg/2026newsmlRC2PEOAW6AVA1446714535.jpeg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,0,3500,2333",
+   "date": "10 Nov",
+   "url": "https://www.khaleejtimes.com/business/aramex-profit-jumps-817-to-dh48-million-in-q3-on-strong-freight-forwarding-growth-and-cost-management",
+   "image": "https://imgengine.khaleejtimes.com/khaleejtimes/import/images/ded39f8b-d5cc-42e8-9390-8abbe9c77124-org.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=fill&fill=blur",
    "imageCredit": "Khaleej Times"
   }
  ],
  "opportunities": [
   {
-   "title": "Post-peak returns",
-   "text": "White Friday ends today. Offer sellers a December returns and re-stock package while volumes are high."
+   "title": "Road express into Riyadh and Dammam",
+   "text": "Etihad and Emirates have cut flights to both cities. A dependable UAE–KSA road service fills the gap for December."
   },
   {
-   "title": "US imports via Dubai",
-   "text": "Emirates SkyCargo's new JFK freighter adds US-to-Dubai space from 5 December. Quote US-to-UAE and US-to-Saudi through DWC."
+   "title": "Fuel surcharge cut as a sales message",
+   "text": "Diesel is down 11%. Cutting our domestic surcharge first, while FedEx holds 18%, gives sales a price story."
   },
   {
-   "title": "Room under 5.9%",
-   "text": "DHL and FedEx both plan about 5.9% for 2027. A smaller rise wins share on price-sensitive accounts."
-  },
-  {
-   "title": "Road into Saudi",
-   "text": "Saudi refineries and airports are under weekend attack. Shippers want a steady UAE–KSA road option."
+   "title": "China-to-GCC imports under DHL",
+   "text": "DHL adds SAR 6.40 per kg on China imports until February. Price e-commerce imports below their all-in rate."
   },
   {
    "title": "Strong air yields",
-   "text": "Regional air rates are 70% above last year and volume is back. Air margin is there if we price it."
+   "text": "Regional air spot rates are still 70% above last year. Hold margin on air while capacity stays tight."
   }
  ],
  "watchouts": [
   {
-   "title": "Mines in Hormuz",
-   "text": "The US says an Iranian drone was about to lay mines. A mined strait would keep container lines away far longer."
+   "title": "East-coast approaches",
+   "text": "A tug was hit 10 nm off Dibba. War-risk premiums and delays may spread to Fujairah and Khor Fakkan calls."
   },
   {
-   "title": "Saudi fuel and power sites",
-   "text": "Jazan was partly halted and a power station was targeted. Saudi operating costs and delays may rise."
+   "title": "No deal on Hormuz",
+   "text": "Talks are stalled. Plan for the strait to stay closed into 2027."
   },
   {
-   "title": "Rising air buy rates",
-   "text": "Spot rates rose again in week 47. Fixed-price quotes signed last month may now lose money."
+   "title": "Customers asking for refunds",
+   "text": "After a 21% petrol cut in the headlines, shippers will ask for lower surcharges straight away."
   },
   {
-   "title": "Oil still near $95",
-   "text": "OPEC+ made no change and the Gulf risk is high. Do not expect fuel relief in January."
+   "title": "Saudi airspace risk",
+   "text": "EASA warnings run to 31 January. More Saudi flight cuts would squeeze air capacity further."
   },
   {
-   "title": "DP World bundling",
-   "text": "With ports, trucks and a Jeddah park, DP World can undercut us on end-to-end deals."
+   "title": "Margin pressure",
+   "text": "Our own gross margin fell to 21% in Q3. Rising buy rates can erase volume gains."
   }
  ],
  "moves": [
   {
-   "title": "Launch a December returns offer",
-   "text": "From tomorrow, offer marketplace sellers fast reverse pickups and re-stocking at a fixed rate through December.",
-   "team": "Express · E-commerce"
-  },
-  {
-   "title": "Reprice spot air this week",
-   "text": "Raise spot air quotes in line with the 4% weekly rise and review any fixed quotes made in October.",
+   "title": "Reset the domestic fuel surcharge today",
+   "text": "Load December diesel at AED 4.24 and publish the lower surcharge to UAE customers this week.",
    "team": "Pricing"
   },
   {
-   "title": "Set our 2027 rate change below 5.9%",
-   "text": "Finalise the January GRI with DHL and FedEx at 5.9% as the reference and name the accounts to defend.",
-   "team": "Pricing"
-  },
-  {
-   "title": "Quote US imports through Dubai",
-   "text": "Build a US-to-UAE and US-to-Saudi product using the new JFK–DWC freighter leg from 5 December.",
-   "team": "Express · Air"
-  },
-  {
-   "title": "Hold road capacity into Saudi",
-   "text": "Keep extra UAE–KSA trucks on standby for Jeddah, Jazan and Riyadh customers while attacks continue.",
+   "title": "Push road express to central and eastern Saudi",
+   "text": "Offer Riyadh and Dammam shippers a road express product while UAE airlines stay out until 31 December.",
    "team": "Freight · Key accounts"
   },
   {
-   "title": "Update the fuel surcharge",
-   "text": "Load UAE December fuel prices as soon as they are published and keep the monthly review.",
-   "team": "Pricing"
+   "title": "Warn east-coast freight customers",
+   "text": "Tell customers moving via Fujairah and Khor Fakkan to expect possible delays and war-risk charges after the Dibba incident.",
+   "team": "Freight · Key accounts"
+  },
+  {
+   "title": "Quote China imports below DHL",
+   "text": "Build a China-to-UAE and China-to-KSA e-commerce rate that beats DHL with its SAR 6.40 per kg surcharge.",
+   "team": "Express · E-commerce"
+  },
+  {
+   "title": "Route Saudi air via Jeddah",
+   "text": "Shift urgent air shipments for Saudi to Jeddah, where flights still run, with road on-forwarding.",
+   "team": "Express · Air"
   }
  ],
  "note": "Read from today's news. Check against our own numbers before acting.",
  "sources": [
   {
-   "title": "Middle East conflict: US strikes Iranian vessel in Hormuz as Yemen peace push and Netanyahu crisis unfold",
+   "title": "Tanker, tug struck by unidentified projectiles in Strait of Hormuz",
+   "publication": "Oman Observer (Reuters)",
+   "date": "30 Nov 2026",
+   "url": "https://www.omanobserver.om/article/1200439/world/tanker-tug-struck-by-unidentified-projectiles-in-strait-of-hormuz"
+  },
+  {
+   "title": "Iran warns US of 'biggest economic loss' if it resumes war",
+   "publication": "The New Arab",
+   "date": "30 Nov 2026",
+   "url": "https://www.newarab.com/news/iran-warns-us-biggest-economic-loss-if-it-resumes-war"
+  },
+  {
+   "title": "UAE flights status update: latest cancellations and delays for November 30",
    "publication": "Gulf News",
    "date": "30 Nov 2026",
-   "url": "https://gulfnews.com/world/gulf/middle-east-conflict-us-strikes-iranian-vessel-in-hormuz-as-yemen-peace-push-and-netanyahu-crisis-unfold-1.500765596"
+   "url": "https://gulfnews.com/business/aviation/uae-flights-status-update-latest-cancellations-and-delays-for-november-30-as-national-day-travel-picks-up-1.500765937"
   },
   {
-   "title": "Attack on Saudi's Jazan refinery kills one person, disrupts operations",
-   "publication": "Al Jazeera (Reuters)",
-   "date": "26 Nov 2026",
-   "url": "https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations"
+   "title": "UAE petrol prices for December 2026 drop below Dh4 per liter",
+   "publication": "Nukta",
+   "date": "30 Nov 2026",
+   "url": "https://nukta.com/uae-petrol-prices-for-december-2026-drop-below-dh4-per-liter"
   },
   {
-   "title": "Iran Update, November 28, 2026",
-   "publication": "Critical Threats (ISW/AEI)",
-   "date": "28 Nov 2026",
-   "url": "https://www.criticalthreats.org/analysis/iran-update-november-28-2026"
+   "title": "Petrol Price in UAE December 2026: Super 98, 95, 91 & Diesel",
+   "publication": "YallaMotor",
+   "date": "30 Nov 2026",
+   "url": "https://www.yallamotor.com/news/petrol-price-in-uae-9408"
+  },
+  {
+   "title": "UAE Petrol Price December 2026: Down to AED 3.16",
+   "publication": "OneClickDrive",
+   "date": "1 Dec 2026",
+   "url": "https://blog.oneclickdrive.com/uae-petrol-price-december-2026/"
   },
   {
    "title": "Transatlantic rate rises help lift global air cargo spot prices: WorldACD",
@@ -285,34 +262,16 @@
    "url": "https://tradearabia.com/News/490469/Transatlantic-rate-rises-help-lift-global-air-cargo-spot-prices-WorldACD"
   },
   {
-   "title": "Global average airfreight rate increases for seventh week",
-   "publication": "Air Cargo News",
-   "date": "23 Nov 2026",
-   "url": "https://www.aircargonews.net/data/2026/11/global-average-airfreight-rate-increases-for-seventh-week/"
+   "title": "Demand Surcharge Saudi Arabia",
+   "publication": "DHL Express",
+   "date": "Updated 28 Aug 2026",
+   "url": "https://www.dhl.com/sa-en/home/express/products-and-solutions/products-and-services-overview/surcharges/demand-surcharge.html"
   },
   {
-   "title": "Amazon.ae's White Friday Sale: epic deals, savings, fast delivery and AI-powered shopping",
-   "publication": "Gulf News",
-   "date": "20 Nov 2026",
-   "url": "https://gulfnews.com/uae/amazonaes-white-friday-sale-epic-deals-savings-fast-delivery-and-ai-powered-shopping-1.500754566"
-  },
-  {
-   "title": "OPEC+ Postpones 2027 Production Decision to June as Iraq Disputes Its Capacity Estimate",
-   "publication": "The Deep Dive",
-   "date": "29 Nov 2026",
-   "url": "https://thedeepdive.ca/opec-postpones-2027-production-decision-to-june-as-iraq-disputes-its-capacity-estimate/"
-  },
-  {
-   "title": "Brent Crude Price $95.44: OPEC+ Sets 2027 Quotas Sunday",
-   "publication": "FinanceFeeds",
-   "date": "28 Nov 2026",
-   "url": "https://financefeeds.com/brent-crude-oil-price-95-44-saturday-day-before-opec-plus-2027-quotas-bull-98-bear-92-57/"
-  },
-  {
-   "title": "Emirates SkyCargo introduces new freighter service connecting Milan with New York",
-   "publication": "STAT Times",
-   "date": "10 Nov 2026",
-   "url": "https://www.stattimes.com/air-cargo/emirates-skycargo-introduces-new-freighter-service-connecting-milan-with-new-york-1361249"
+   "title": "Fuel Surcharge (Saudi Arabia)",
+   "publication": "FedEx",
+   "date": "30 Nov 2026",
+   "url": "https://www.fedex.com/en-sa/shipping/surcharges.html"
   },
   {
    "title": "DHL Express Confirms 5.9% Rate Increase for 2027",
@@ -321,16 +280,10 @@
    "url": "https://www.transportmanagement.org/dhl-express-confirms-5-9-rate-increase-for-2027/"
   },
   {
-   "title": "DP World's $250m Jeddah Logistics Park set for Q1 launch",
-   "publication": "TradeArabia",
-   "date": "15 Nov 2026",
-   "url": "https://tradearabia.com/News/489714/DP-World%E2%80%99s-$250m-Jeddah-Logistics-Park-set-for-Q1-launch"
-  },
-  {
-   "title": "Freight rates could take up to a year to ease after war ends: Aramex CEO",
+   "title": "Aramex profit jumps 817% to Dh48 million in Q3 on strong freight forwarding growth and cost management",
    "publication": "Khaleej Times",
-   "date": "2 Nov 2026",
-   "url": "https://www.khaleejtimes.com/business/freight-rates-could-take-up-to-a-year-to-ease-after-peace-returns-says-aramex-ceo"
+   "date": "10 Nov 2026",
+   "url": "https://www.khaleejtimes.com/business/aramex-profit-jumps-817-to-dh48-million-in-q3-on-strong-freight-forwarding-growth-and-cost-management"
   }
  ]
 }
