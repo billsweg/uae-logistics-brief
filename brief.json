@@ -1,27 +1,39 @@
 {
  "app": "uae-brief",
  "v": 2,
- "isoDate": "2026-12-08",
- "date": "Tuesday 8 December 2026",
+ "isoDate": "2026-12-09",
+ "date": "Wednesday 9 December 2026",
  "title": "UAE Logistics Brief",
- "lede": "The full weekend count is worse than first reported: at least six ships were struck in about 72 hours around the UAE east coast and Hormuz, one seafarer is reported killed, and a security firm says the Fujairah anchorage is no longer a reliably safe place to wait. In the air, a Houthi missile aimed at Riyadh was shot down on Monday night and more airlines are pushing Saudi restarts to the end of December.",
+ "lede": "The maritime security centre for the region has raised the Gulf of Oman threat level to \"substantial\", and more than 40 ships left the Fujairah anchorage in three days. European airlines have now pushed Riyadh restarts into January, while a new 3PL rival has opened a 37,000 sq m warehouse at Dubai South.",
  "gauges": [
   {
+   "value": "Substantial",
+   "label": "JMIC threat level for the Gulf of Oman",
+   "note": "Raised from moderate after six ships were attacked there in two weeks (Bloomberg via gCaptain, 8 Dec)",
+   "tone": "bad"
+  },
+  {
+   "value": "~120",
+   "label": "Ships still anchored off Fujairah",
+   "note": "Down by more than 40 between 3 and 6 December as owners moved away (Bloomberg via gCaptain, 8 Dec)",
+   "tone": "bad"
+  },
+  {
    "value": "6+",
-   "label": "Ships reported struck around the UAE east coast and Hormuz in about 72 hours, 4–7 Dec",
-   "note": "Off Dibba, Fujairah, Khor Fakkan and Khasab. One seafarer reported killed, not independently verified (Riviera, 8 Dec)",
+   "label": "Attacks on merchant ships around Hormuz so far in December",
+   "note": "After about 30 in November and 35 in October, on UKMTO figures (The Defense Post, 8 Dec)",
    "tone": "bad"
   },
   {
-   "value": "$308,819",
-   "label": "VLCC day rate, Oman to China, Monday 7 December",
-   "note": "Up 3% from Friday on the Baltic Exchange index after the Fujairah attacks (Wisevoter)",
+   "value": "3 vs 85",
+   "label": "Hormuz transits on 29 November against the pre-crisis daily average",
+   "note": "IMF PortWatch data. 105 ships were holding position in the strait area on 8 December (Straits Daily Brief)",
    "tone": "bad"
   },
   {
-   "value": "$89.34",
-   "label": "Brent crude, 5:15am UAE time, Tuesday 8 December",
-   "note": "Down 0.61%. It traded near $93 early on Monday after the weekend attacks (Gulf News; Bloomberg via GSM)",
+   "value": "~$90",
+   "label": "Brent crude, Tuesday 8 December",
+   "note": "Flat on the week despite the attacks; well below the $125+ peak of the conflict (Bloomberg via gCaptain)",
    "tone": "neutral"
   },
   {
@@ -29,18 +41,6 @@
    "label": "UAE diesel per litre, December",
    "note": "Still the latest: down about 11% from Dh4.75 in November (Khaleej Times, 30 Nov)",
    "tone": "good"
-  },
-  {
-   "value": "AED 12.2/kg",
-   "label": "FedEx demand surcharge on US and Europe imports into the UAE",
-   "note": "In force since 16 November, until further notice. UAE exports to the US and Canada pay AED 5.7/kg, to the GCC AED 2.0/kg (FedEx)",
-   "tone": "bad"
-  },
-  {
-   "value": "7–10%",
-   "label": "Expected rise in 2027 air contract rates against 2026",
-   "note": "C.H. Robinson, 3 Dec. Middle East airspace limits still cut effective capacity on some Europe lanes",
-   "tone": "bad"
   }
  ],
  "groups": [
@@ -49,31 +49,31 @@
    "stories": [
     {
      "hot": true,
-     "headline": "At least six ships hit in 72 hours; Fujairah anchorage \"no longer reliably safe\"",
+     "headline": "Gulf of Oman threat level raised to \"substantial\" as ships leave the Fujairah anchorage",
      "body": [
-      "Riviera counts at least six vessels struck in about 72 hours. They include the Indian supertanker Desh Viraat 18 nautical miles east of Fujairah, the tanker Nave Andromeda 10 nautical miles east of Fujairah, where one seafarer is reported killed and three injured, the Alexandra at anchor 13 nautical miles east of Khor Fakkan, and a tanker at anchor 15 nautical miles east of Dibba. On Monday an LNG carrier caught fire after a projectile hit it about 9 nautical miles north-east of Khasab, Oman; all crew were safe.",
-      "The Joint Maritime Information Center logged five attacks around the Fujairah, Dibba and Khor Fakkan anchorages between 4 and 6 December. Security firm Marisks told clients the Fujairah anchorage \"can no longer be considered a reliably safe waiting area\". No one has claimed responsibility."
+      "The Joint Maritime Information Center raised its threat level for the Gulf of Oman from moderate to substantial. It says six vessels were attacked there in the past two weeks. Ships anchored near Fujairah fell by more than 40 between 3 and 6 December, though about 120 are still there.",
+      "Qatar confirmed the LNG tanker set on fire near Khasab on Monday belongs to Qatar Gas Transport Company and called it \"a serious escalation\". The strike came as Qatar's LNG loadings had recovered to about two cargoes a day, roughly two-thirds of pre-war levels."
      ],
-     "soWhat": "New since yesterday: a reported death, a Dibba strike and an LNG fire in the strait. Treat every UAE east-coast routing as at risk and confirm backup options with customers this week.",
-     "source": "Riviera",
+     "soWhat": "New today: an official threat upgrade and ships leaving Fujairah. Expect slower vessel calls on the east coast and plan cargo through Jebel Ali, Sohar or Jeddah plus road.",
+     "source": "gCaptain (Bloomberg)",
      "date": "8 Dec",
-     "url": "https://www.rivieramm.com/news-content-hub/lng-carrier-burning-as-barrage-of-vessel-attacks-around-strait-of-hormuz-cause-at-least-one-death-90807",
-     "image": "https://dvzpv6x5302g1.cloudfront.net/AcuCustom/Sitename/DAM/194/centcom-tanker-strike-7-dec_Thumb.png",
-     "imageCredit": "Riviera"
+     "url": "https://gcaptain.com/qatari-lng-tanker-attack-threatens-recovery-in-exports/",
+     "image": "https://gcaptain.com/wp-content/uploads/2026/09/2026-09-11T150156Z_1227186291_RC2EWJAUHNHV_RTRMADP_3_IRAN-CRISIS-QATAR-LNG-800x533.jpg",
+     "imageCredit": "gCaptain"
     },
     {
-     "hot": true,
-     "headline": "The ship-to-ship shuttle off Fujairah is under threat, and tanker rates are climbing",
+     "hot": false,
+     "headline": "Attacks are running at more than one a day near Hormuz; Washington says this is not \"major combat\"",
      "body": [
-      "Clarksons says about 40% of Middle East crude exports, roughly 6 million barrels a day, moved through the shuttle and ship-to-ship system last month. Much of that transfer work happens off Fujairah or Sohar. Analysts quoted by Bloomberg expect fewer owners to accept these transfers, and a possible pause.",
-      "The Baltic Exchange Oman–China VLCC rate rose 3% to $308,819 a day on Monday. Clarksons sees \"upside risk to freight rates in the near term\"."
+      "UKMTO figures show at least six attacks on merchant ships so far in December, after about 30 in November and 35 in October. US forces say they have redirected 166 merchant ships since July. Iran's navy claims more tankers hit mines in the strait; this is not independently confirmed.",
+      "US Vice President JD Vance spoke of an \"acceleration of activity\" but said the US is \"not in a stage of major combat operations\". Iran says it would reopen the strait within two days if the US meets its conditions. Washington has not accepted."
      ],
-     "soWhat": "If owners stop waiting off Fujairah, more cargo and ships will crowd Sohar and the overland routes. Expect road and rail capacity on the east-coast corridors to tighten.",
-     "source": "Wisevoter",
-     "date": "7 Dec",
-     "url": "https://wisevoter.com/world/2026/12/07/tanker-shares-rise-iranian-attacks-fujairah",
-     "image": "https://gsmglobalnews.com/images/news/d20261206-fujairah1.jpg",
-     "imageCredit": "GSM Global News"
+     "soWhat": "No sign of a quick end. Price east-coast and Hormuz-exposed freight for disruption through at least January.",
+     "source": "The Defense Post",
+     "date": "8 Dec",
+     "url": "https://thedefensepost.com/2026/12/08/lng-tanker-ablaze-hormuz/",
+     "image": "https://thedefensepost.com/wp-content/uploads/2026/12/lng-tanker-strait-hormuz.jpg",
+     "imageCredit": "The Defense Post"
     }
    ]
   },
@@ -82,85 +82,49 @@
    "stories": [
     {
      "hot": true,
-     "headline": "Missile aimed at Riyadh shot down; IndiGo pushes Saudi restart to 31 December",
+     "headline": "European airlines push Riyadh restarts into January; British Airways waits until 11 January",
      "body": [
-      "The Saudi-led coalition said it intercepted a Houthi ballistic missile fired at the Riyadh area on Monday night. Hours later IndiGo said its Riyadh and Dammam flights are suspended until 31 December.",
-      "Etihad passenger and cargo flights to Riyadh and Dammam are cancelled until 31 December. Emirates still has both cities suspended. flydubai has Riyadh cancelled until 10 December and Abha until 30 December."
+      "The National's updated tracker shows Lufthansa Group suspending Riyadh up to 7 January, KLM Riyadh and Dammam until 10 January, Air France Riyadh until 4 January and British Airways restarting London–Riyadh only on 11 January. Cathay Pacific has cancelled Hong Kong–Riyadh until 31 January.",
+      "Etihad passenger and cargo flights to Riyadh and Dammam stay cancelled until 31 December, and Emirates still has both suspended. Jeddah is operating for most Gulf carriers. Etihad says \"further changes are possible\"."
      ],
-     "soWhat": "New: another attack on Riyadh, so the air gap into central Saudi will not close soon. Keep Dubai-plus-truck as the default and do not promise air times there before January.",
-     "source": "Gulf News",
+     "soWhat": "New: the European belly capacity into Riyadh is now gone until mid-January. Europe–Riyadh shippers will need Dubai or Jeddah plus truck, which we can sell now.",
+     "source": "The National",
      "date": "8 Dec",
-     "url": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893",
-     "image": "https://media.assettype.com/gulfnews%2F2026-12-05%2Fvoyz5wmv%2F20260810002f.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-     "imageCredit": "Gulf News"
-    },
-    {
-     "hot": false,
-     "headline": "Peak air rates easing, but 2027 contracts may cost 7–10% more",
-     "body": [
-      "C.H. Robinson says peak-season air rates and demand are expected to ease, with Asia–North America rates starting to stabilise. Jet fuel is well up on last year, which has pushed fuel surcharges higher.",
-      "Middle East airspace limits still force longer routings on some Europe lanes and cut effective capacity. For 2027 it expects contract rates about 7–10% above 2026."
-     ],
-     "soWhat": "Carriers will push 2027 contract increases now. Lock buy rates before January and keep our 2027 sell-rate rises in line.",
-     "source": "C.H. Robinson",
-     "date": "3 Dec",
-     "url": "https://www.chrobinson.com/en-us/resources/insights-and-advisories/north-america-freight-insights/dec-2026-freight-market-update/air/"
+     "url": "https://www.thenationalnews.com/travel/2026/11/30/saudi-arabia-flight-cancellations-etihad-air-india-and-others-extend-suspensions/",
+     "image": "https://www.thenationalnews.com/resizer/v2/C32GCD2SYNGGBOUYW5CNLWZWYE.JPG?auth=31a4ebd5903f94d1f5bac94eaef8bf35d4abd8431bb7d3c99b9792a9d0d1db1e&focal=1953%2C1406&width=1200&height=630",
+     "imageCredit": "The National"
     }
    ]
   },
   {
    "name": "Domestic, e-commerce & costs",
-   "stories": [
-    {
-     "hot": false,
-     "headline": "Vietnam pushes for bonded warehouses and direct food sales in the UAE under CEPA",
-     "body": [
-      "At a Hanoi seminar on Monday, Vietnamese officials said two-way trade with the UAE reached $6.25 billion in the first 10 months of 2026, up 16%. They noted the UAE imports about 85–90% of its food, and urged exporters to use bonded warehouses in UAE free zones, distribution centres and e-commerce.",
-      "Most seafood is zero-tariff under CEPA. But seafood exports fell 6% this year as Hormuz disruption hit shipping, and one exporter said container rental rates had at times tripled."
-     ],
-     "soWhat": "Asian food exporters want a UAE warehouse and distribution partner. A bonded-storage plus last-mile offer could win this business.",
-     "source": "SGGP",
-     "date": "7 Dec",
-     "url": "https://en.sggp.org.vn/cepa-opens-up-opportunities-for-vietnamese-agricultural-seafood-exports-to-uae-post131498.html",
-     "image": "https://image.sggp.org.vn/1200x630/Uploaded/2026/zfuswurkxr/2026_12_07/trung-canh-1-2474-9565-824-2362.jpeg",
-     "imageCredit": "SGGP"
-    }
-   ]
+   "stories": []
   }
  ],
  "competitors": [
   {
-   "name": "AWR Logistics (AW Rostamani)",
-   "headline": "Two-year deal to clear vehicles from Fujairah Terminals, 1,000 cars a day",
+   "name": "Iron Mountain (new 3PL entrant)",
+   "headline": "Opens 37,000 sq m warehouse at Dubai South with Unilever as anchor customer",
    "body": [
-    "AWR Logistics signed a two-year agreement with AD Ports Group on Monday. It will move Ro-Ro vehicle shipments from Fujairah Terminals to sites across the Fujairah Free Zone, with capacity to clear 1,000 vehicles in 24 hours, seven days a week. The service is open to any car brand."
+    "Iron Mountain has opened its first UAE warehousing and logistics site, a 37,000 sq m facility in the EZDubai Logistics Hub at Dubai South. It offers bonded and non-bonded storage, fulfilment, co-packing and kit assembly, with drones and robots for stock counts. Unilever is the first partner; the deal was announced in November."
    ],
-   "soWhat": "Local players are locking in east-coast port contracts as cargo shifts to Fujairah. We should check where we can win port-to-free-zone work there before it is all taken.",
-   "source": "MENAFN (press release)",
-   "date": "7 Dec",
-   "url": "https://menafn.com/1112075571/AWR-Logistics-and-AD-Ports-Group-sign-agreement-to-strengthen-automotive-logistics-capabilities-at-Fujairah-Terminals"
+   "soWhat": "A new, well-funded rival for FMCG contract logistics in Dubai South. Check our FMCG accounts there and be ready on price and service before renewals.",
+   "source": "Intelligent CXO",
+   "date": "8 Dec",
+   "url": "https://www.intelligentcxo.com/2026/12/08/iron-mountain-and-unilever-open-37000-square-metre-logistics-facility-in-dubai/"
   },
   {
-   "name": "Emirates SkyCargo",
-   "headline": "Milan–New York freighter started on 5 December; fleet to reach 23 freighters by March",
+   "name": "DHL Global Forwarding",
+   "headline": "Building up on the UAE east coast near Khor Fakkan, Dibba and Fujairah",
    "body": [
-    "Emirates SkyCargo began a weekly Boeing 777F between Milan and New York JFK on 5 December, with about 100 tonnes per flight. It has taken eight 777Fs this year, grown its freighter network from about 40 cities in March to more than 60, and targets 23 freighters by March 2027."
+    "DHL Global Forwarding said in November it will strengthen its presence near Khor Fakkan, Dibba and Fujairah. Its €500 million Gulf spending plan is unchanged, including facilities worth €120 million in the UAE and €130 million in Saudi Arabia, and a 20-year joint venture with Etihad Rail. Its regional chief expects logistics to take three to six months to normalise after the conflict ends."
    ],
-   "soWhat": "Emirates is building cargo capacity fast, and its courier arm sells door-to-door to Dubai shippers. Expect sharper Emirates offers on long-haul express lanes.",
-   "source": "Aviation Week",
-   "date": "12 Nov",
-   "url": "https://aviationweek.com/air-transport/airports-networks/emirates-adds-milan-new-york-jfk-freighter-flights-amid-cargo-push"
-  },
-  {
-   "name": "FedEx",
-   "headline": "FedEx charges up to AED 12.2/kg demand surcharge on UAE imports",
-   "body": [
-    "Since 16 November FedEx charges a demand surcharge of AED 12.2 per kg on parcels and freight into the UAE from the US, Canada, Latin America and Europe. Exports from the UAE pay AED 5.7 per kg to the US and Canada, AED 4.0 to Europe and Asia, and AED 2.0 to the GCC. The minimum is AED 3.7 and it applies until further notice."
-   ],
-   "soWhat": "Heavy surcharges on US and Europe imports make all-in FedEx prices high. Compare our all-in import prices lane by lane and use the gap in sales pitches.",
-   "source": "FedEx",
-   "date": "16 Nov",
-   "url": "https://www.fedex.com/content/dam/fedex/meisa-middle-east/downloads/fedex-meisa-demand-surcharge-nov16-en-ae.pdf"
+   "soWhat": "Not new, but it matters more today: the east coast is where the disruption is, and DHL is putting people and space there. We need a clear east-coast offer too.",
+   "source": "The National",
+   "date": "8 Nov",
+   "url": "https://www.thenationalnews.com/business/economy/2026/11/08/dhl-to-boost-network-in-eastern-uae-amid-regional-uncertainty/",
+   "image": "https://www.thenationalnews.com/resizer/v2/JPLG37MRRJCV7NA2KGJ72J5YFU.webp?auth=48d47187074ba81f3d0b12aab78eaf2839913756ce8cad33926b078b8650e04f&smart=true&width=1200&height=630",
+   "imageCredit": "The National"
   },
   {
    "name": "Aramex (baseline)",
@@ -168,7 +132,7 @@
    "body": [
     "Q3 revenue rose 24% to a record Dh1.98 billion and net profit rose to Dh48 million. Freight forwarding drove growth. Gross margin was 21% against 23.2% a year ago."
    ],
-   "soWhat": "Still the latest result. Freight forwarding carries growth, so keeping customers' east-coast import routes working matters most this month.",
+   "soWhat": "Still the latest result. Forwarding carries growth, so keeping customers' import routes working through the east-coast crisis matters most.",
    "source": "Khaleej Times",
    "date": "10 Nov",
    "url": "https://www.khaleejtimes.com/business/aramex-profit-jumps-817-to-dh48-million-in-q3-on-strong-freight-forwarding-growth-and-cost-management",
@@ -178,147 +142,110 @@
  ],
  "opportunities": [
   {
-   "title": "Backup routes for east-coast cargo",
-   "text": "Fujairah's anchorage is now seen as unsafe. Cargo owners need standby routings via Sohar or Jeddah plus road."
+   "title": "Europe–Riyadh by Dubai or Jeddah plus truck",
+   "text": "Lufthansa, KLM, Air France and BA have Riyadh shut into January. European shippers need another way in."
   },
   {
-   "title": "Dubai hub for Saudi cargo into January",
-   "text": "Another missile at Riyadh and more airline delays. Dubai air plus road into KSA stays the reliable option."
+   "title": "West-coast and Sohar routings",
+   "text": "Ships are leaving the Fujairah anchorage. Customers will want cargo moved through Jebel Ali, Sohar or Jeddah instead."
   },
   {
-   "title": "Bonded storage for Asian food importers",
-   "text": "Vietnam wants UAE bonded warehouses and distribution for zero-tariff CEPA food. A warehouse plus delivery offer fits."
+   "title": "Win back FMCG clients wary of a new entrant",
+   "text": "Iron Mountain is new to UAE warehousing. Our track record and network are a selling point with FMCG brands."
   },
   {
-   "title": "Undercut FedEx on imports",
-   "text": "FedEx adds AED 12.2/kg on US and Europe imports. Lanes where our all-in price is lower are easy wins."
-  },
-  {
-   "title": "Port-to-free-zone work at Fujairah",
-   "text": "Cargo is moving to Fujairah and contracts are being signed. Bid for moves from the terminals to the free zone."
+   "title": "East-coast ground handling",
+   "text": "DHL is building near Khor Fakkan and Fujairah. Local trucking and storage there is still open to win."
   }
  ],
  "watchouts": [
   {
-   "title": "Attacks spreading along the east coast",
-   "text": "Six or more ships hit in 72 hours, from Dibba to Khasab. Delays and war-risk costs on UAE east-coast cargo may rise."
+   "title": "Official threat level is up",
+   "text": "JMIC now rates the Gulf of Oman \"substantial\". Insurers and lines may add costs or skip east-coast calls."
   },
   {
-   "title": "Corridor capacity may tighten",
-   "text": "If ship-to-ship transfers off Fujairah pause, more traffic shifts to Sohar and land routes. Trucks may get scarce."
+   "title": "Saudi air gap into mid-January",
+   "text": "European and Asian airlines hold Riyadh until 4–31 January. Do not promise air transit times there."
   },
   {
-   "title": "2027 air buy rates",
-   "text": "C.H. Robinson expects 7–10% higher contract rates. Fixed-price 2027 deals need room for this."
+   "title": "New competition in Dubai South",
+   "text": "Iron Mountain offers bonded storage, fulfilment and co-packing at scale. Expect sharp bids for FMCG work."
   },
   {
-   "title": "Saudi air gap lasts into January",
-   "text": "IndiGo, Etihad and Air India hold Riyadh and Dammam to 31 December, others to January. Do not promise air times."
-  },
-  {
-   "title": "Oil swings back and forth",
-   "text": "Brent moved from about $93 on Monday to $89 on Tuesday. January UAE fuel prices are hard to call."
+   "title": "Unverified claims move markets",
+   "text": "Iran's mine claims are not confirmed. Check facts before changing customer routings or prices."
   }
  ],
  "moves": [
   {
-   "title": "Call east-coast import customers again",
-   "text": "Update key accounts on the new strikes off Dibba and Fujairah, confirm where cargo sits, and agree a standby route via Sohar or Jeddah plus road.",
+   "title": "Re-route east-coast imports where customers agree",
+   "text": "Following the JMIC upgrade, offer key accounts moves through Jebel Ali, Sohar or Jeddah plus road, with a clear cost and time quote.",
    "team": "Freight · Key accounts"
   },
   {
-   "title": "Book truck capacity on the east-coast corridors",
-   "text": "Secure extra trucks for Fujairah, Khor Fakkan and Sohar moves now, before a pause in ship-to-ship transfers tightens supply.",
-   "team": "Freight · Key accounts"
-  },
-  {
-   "title": "Keep road as the default for Riyadh and Dammam",
-   "text": "Extend the Dubai-plus-truck offer for Saudi express to at least mid-January and tell customers why.",
+   "title": "Sell Europe–Riyadh via Dubai plus truck",
+   "text": "Target European shippers who used Lufthansa, KLM, Air France and BA belly space into Riyadh. Offer air to Dubai and road to Riyadh until mid-January.",
    "team": "Express · Air"
   },
   {
-   "title": "Price imports against FedEx's surcharge",
-   "text": "Compare our all-in US and Europe import prices with FedEx's base rate plus AED 12.2/kg, and send a switcher offer where we win.",
+   "title": "Add a disruption clause to east-coast quotes",
+   "text": "With attacks running daily, make sure quotes for Fujairah, Khor Fakkan and Dibba allow for war-risk and delay costs into January.",
    "team": "Pricing"
   },
   {
-   "title": "Lock 2027 air buy rates early",
-   "text": "Open 2027 talks with carriers now, with a 7–10% market increase in view, and match our 2027 sell rates to it.",
-   "team": "Pricing"
-  },
-  {
-   "title": "Pitch bonded storage to Asian food exporters",
-   "text": "Build a simple bonded-warehouse plus last-mile offer for Vietnamese and other CEPA food exporters entering the UAE.",
+   "title": "Protect FMCG warehousing accounts in Dubai South",
+   "text": "List FMCG contracts up for renewal in the next six months and prepare retention offers before Iron Mountain bids.",
    "team": "Contract logistics"
+  },
+  {
+   "title": "Firm up an east-coast ground offer",
+   "text": "Package trucking, storage and customs near Fujairah and Khor Fakkan as one product to match DHL's build-up.",
+   "team": "Freight · Key accounts"
   }
  ],
  "note": "Read from today's news. Check against our own numbers before acting.",
  "sources": [
   {
-   "title": "LNG carrier burning as barrage of vessel attacks around Strait of Hormuz cause at least one death",
-   "publication": "Riviera",
+   "title": "Qatari LNG Tanker Attack Threatens Recovery in Exports",
+   "publication": "gCaptain (Bloomberg)",
    "date": "8 Dec 2026",
-   "url": "https://www.rivieramm.com/news-content-hub/lng-carrier-burning-as-barrage-of-vessel-attacks-around-strait-of-hormuz-cause-at-least-one-death-90807"
+   "url": "https://gcaptain.com/qatari-lng-tanker-attack-threatens-recovery-in-exports/"
   },
   {
-   "title": "Tanker Attacks Hit Transshipment Hub Outside Hormuz, Threatening Gulf Oil Exports",
-   "publication": "GSM Global News (Bloomberg)",
-   "date": "7 Dec 2026",
-   "url": "https://gsmglobalnews.com/article/d20261206-fujairah1.html"
-  },
-  {
-   "title": "Tanker Shares Rise After Iranian Attacks Off Fujairah",
-   "publication": "Wisevoter",
-   "date": "7 Dec 2026",
-   "url": "https://wisevoter.com/world/2026/12/07/tanker-shares-rise-iranian-attacks-fujairah"
-  },
-  {
-   "title": "Tanker Hit By Unknown Projectile Off UAE's Fujairah As Engine Room Fire Injures Crew",
-   "publication": "Marine Insight",
-   "date": "5 Dec 2026",
-   "url": "https://www.marineinsight.com/tanker-struck-projectile-off-fujairah-uae/"
-  },
-  {
-   "title": "Middle East conflict: Saudi Arabia intercepts missile targeting Riyadh",
-   "publication": "Gulf News",
+   "title": "Iran's Expanding Tanker Attacks Threaten Gulf Oil and Gas Recovery",
+   "publication": "gCaptain (Bloomberg)",
    "date": "8 Dec 2026",
-   "url": "https://gulfnews.com/world/americas/middle-east-conflict-saudi-arabia-intercepts-missile-targeting-riyadh-as-us-officials-deny-imminent-iran-strike-plans-1.500774893"
+   "url": "https://gcaptain.com/261812-2/"
   },
   {
-   "title": "Saudi flight cancellations: UAE travel updates; other major airlines resume select routes",
-   "publication": "Gulf News",
-   "date": "29 Nov 2026",
-   "url": "https://gulfnews.com/business/aviation/saudi-flight-cancellations-uae-travel-updates-other-major-airlines-resume-select-routes-1.500764956"
+   "title": "LNG Tanker Set Ablaze by Projectile in Strait of Hormuz",
+   "publication": "The Defense Post",
+   "date": "8 Dec 2026",
+   "url": "https://thedefensepost.com/2026/12/08/lng-tanker-ablaze-hormuz/"
   },
   {
-   "title": "Freight Market Update December 2026: Air",
-   "publication": "C.H. Robinson",
-   "date": "3 Dec 2026",
-   "url": "https://www.chrobinson.com/en-us/resources/insights-and-advisories/north-america-freight-insights/dec-2026-freight-market-update/air/"
+   "title": "Strait of Hormuz News, December 8, 2026: Straits Daily Brief",
+   "publication": "Straits Daily Brief",
+   "date": "8 Dec 2026",
+   "url": "https://straits.live/briefs/2026-12-08"
   },
   {
-   "title": "CEPA opens up opportunities for Vietnamese agricultural, seafood exports to UAE",
-   "publication": "SGGP",
-   "date": "7 Dec 2026",
-   "url": "https://en.sggp.org.vn/cepa-opens-up-opportunities-for-vietnamese-agricultural-seafood-exports-to-uae-post131498.html"
+   "title": "Saudi Arabia flight cancellations: Etihad, Indigo and KLM extend suspensions",
+   "publication": "The National",
+   "date": "8 Dec 2026",
+   "url": "https://www.thenationalnews.com/travel/2026/11/30/saudi-arabia-flight-cancellations-etihad-air-india-and-others-extend-suspensions/"
   },
   {
-   "title": "AWR Logistics and AD Ports Group sign agreement to strengthen automotive logistics capabilities at Fujairah Terminals",
-   "publication": "MENAFN",
-   "date": "7 Dec 2026",
-   "url": "https://menafn.com/1112075571/AWR-Logistics-and-AD-Ports-Group-sign-agreement-to-strengthen-automotive-logistics-capabilities-at-Fujairah-Terminals"
+   "title": "Iron Mountain and Unilever open 37,000-square-metre logistics facility in Dubai",
+   "publication": "Intelligent CXO",
+   "date": "8 Dec 2026",
+   "url": "https://www.intelligentcxo.com/2026/12/08/iron-mountain-and-unilever-open-37000-square-metre-logistics-facility-in-dubai/"
   },
   {
-   "title": "Emirates Adds Milan-New York JFK Freighter Flights Amid Cargo Push",
-   "publication": "Aviation Week",
-   "date": "12 Nov 2026",
-   "url": "https://aviationweek.com/air-transport/airports-networks/emirates-adds-milan-new-york-jfk-freighter-flights-amid-cargo-push"
-  },
-  {
-   "title": "Demand Surcharge revision, effective November 16, 2026 (UAE)",
-   "publication": "FedEx",
-   "date": "16 Nov 2026",
-   "url": "https://www.fedex.com/content/dam/fedex/meisa-middle-east/downloads/fedex-meisa-demand-surcharge-nov16-en-ae.pdf"
+   "title": "DHL to boost network in eastern UAE amid regional uncertainty",
+   "publication": "The National",
+   "date": "8 Nov 2026",
+   "url": "https://www.thenationalnews.com/business/economy/2026/11/08/dhl-to-boost-network-in-eastern-uae-amid-regional-uncertainty/"
   },
   {
    "title": "UAE petrol and diesel prices for December 2026 announced",
