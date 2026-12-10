@@ -1,46 +1,46 @@
 {
  "app": "uae-brief",
  "v": 2,
- "isoDate": "2026-12-09",
- "date": "Wednesday 9 December 2026",
+ "isoDate": "2026-12-10",
+ "date": "Thursday 10 December 2026",
  "title": "UAE Logistics Brief",
- "lede": "The maritime security centre for the region has raised the Gulf of Oman threat level to \"substantial\", and more than 40 ships left the Fujairah anchorage in three days. European airlines have now pushed Riyadh restarts into January, while a new 3PL rival has opened a 37,000 sq m warehouse at Dubai South.",
+ "lede": "Qatar has formally blamed Iran for the attack on one of its LNG tankers, and only 18 ships crossed Hormuz in the day to Tuesday evening, against 129 a day before the war. Air rates are still climbing, with Middle East and South Asia spot prices 60% above a year ago, while the Red Sea route keeps reopening.",
  "gauges": [
   {
-   "value": "Substantial",
-   "label": "JMIC threat level for the Gulf of Oman",
-   "note": "Raised from moderate after six ships were attacked there in two weeks (Bloomberg via gCaptain, 8 Dec)",
+   "value": "18",
+   "label": "Ships crossing Hormuz in the 24 hours to 18:00 GMT, 8 Dec",
+   "note": "Against an average of 129 a day in February. 16 of the 18 had tracking switched off (Windward via Engine, 9 Dec)",
    "tone": "bad"
   },
   {
-   "value": "~120",
-   "label": "Ships still anchored off Fujairah",
-   "note": "Down by more than 40 between 3 and 6 December as owners moved away (Bloomberg via gCaptain, 8 Dec)",
+   "value": "155",
+   "label": "Confirmed incidents involving ships in the region since the war began",
+   "note": "IMO count as of 8 December (Engine, 9 Dec)",
    "tone": "bad"
   },
   {
-   "value": "6+",
-   "label": "Attacks on merchant ships around Hormuz so far in December",
-   "note": "After about 30 in November and 35 in October, on UKMTO figures (The Defense Post, 8 Dec)",
+   "value": "$3.49/kg",
+   "label": "Global air cargo rate, November (spot and contract)",
+   "note": "Up 8% on October and 31% on a year ago (WorldACD via Cargo Newswire)",
    "tone": "bad"
   },
   {
-   "value": "3 vs 85",
-   "label": "Hormuz transits on 29 November against the pre-crisis daily average",
-   "note": "IMF PortWatch data. 105 ships were holding position in the strait area on 8 December (Straits Daily Brief)",
+   "value": "+60%",
+   "label": "Middle East and South Asia origin air spot rates, year on year",
+   "note": "Week 48. Down 4% on the week; volumes from the region fell 6% in November (WorldACD)",
    "tone": "bad"
+  },
+  {
+   "value": "1,380",
+   "label": "Bab al-Mandeb crossings in November",
+   "note": "Highest since December 2023 and the third monthly rise (Lloyd's List via Al Jazeera, 5 Dec)",
+   "tone": "good"
   },
   {
    "value": "~$90",
    "label": "Brent crude, Tuesday 8 December",
-   "note": "Flat on the week despite the attacks; well below the $125+ peak of the conflict (Bloomberg via gCaptain)",
+   "note": "Down from above $125 at the conflict peak (Bloomberg via Insurance Journal, 9 Dec)",
    "tone": "neutral"
-  },
-  {
-   "value": "Dh4.24",
-   "label": "UAE diesel per litre, December",
-   "note": "Still the latest: down about 11% from Dh4.75 in November (Khaleej Times, 30 Nov)",
-   "tone": "good"
   }
  ],
  "groups": [
@@ -49,31 +49,44 @@
    "stories": [
     {
      "hot": true,
-     "headline": "Gulf of Oman threat level raised to \"substantial\" as ships leave the Fujairah anchorage",
+     "headline": "Qatar blames Iran for LNG tanker strike; Hormuz traffic down to 18 ships a day",
      "body": [
-      "The Joint Maritime Information Center raised its threat level for the Gulf of Oman from moderate to substantial. It says six vessels were attacked there in the past two weeks. Ships anchored near Fujairah fell by more than 40 between 3 and 6 December, though about 120 are still there.",
-      "Qatar confirmed the LNG tanker set on fire near Khasab on Monday belongs to Qatar Gas Transport Company and called it \"a serious escalation\". The strike came as Qatar's LNG loadings had recovered to about two cargoes a day, roughly two-thirds of pre-war levels."
+      "Qatar's foreign ministry now says Iran was behind Monday's strike on the Nakilat LNG carrier Umm Slal, calling it a \"grave escalation\". The ship was damaged but no crew were hurt. Iran's navy says the strait \"will never reopen\" until its demands are met.",
+      "Windward counted 18 ships crossing Hormuz in the 24 hours to Tuesday evening, against 129 a day in February. The IMO has confirmed 155 incidents involving ships since the war began. On Tuesday a small craft also opened fire on a cargo ship 103 nautical miles off Nishtun, Yemen."
      ],
-     "soWhat": "New today: an official threat upgrade and ships leaving Fujairah. Expect slower vessel calls on the east coast and plan cargo through Jebel Ali, Sohar or Jeddah plus road.",
-     "source": "gCaptain (Bloomberg)",
-     "date": "8 Dec",
-     "url": "https://gcaptain.com/qatari-lng-tanker-attack-threatens-recovery-in-exports/",
-     "image": "https://gcaptain.com/wp-content/uploads/2026/09/2026-09-11T150156Z_1227186291_RC2EWJAUHNHV_RTRMADP_3_IRAN-CRISIS-QATAR-LNG-800x533.jpg",
-     "imageCredit": "gCaptain"
+     "soWhat": "New today: a Gulf state is now formally blaming Iran, which makes a quick deal less likely. Keep east-coast and Hormuz quotes on disruption terms into the new year.",
+     "source": "The Defense Post",
+     "date": "9 Dec",
+     "url": "https://thedefensepost.com/2026/12/09/qatar-blames-iran-attack-tanker/",
+     "image": "https://thedefensepost.com/wp-content/uploads/2026/12/qatar-iran-lng-tanker.jpg",
+     "imageCredit": "The Defense Post"
     },
     {
      "hot": false,
-     "headline": "Attacks are running at more than one a day near Hormuz; Washington says this is not \"major combat\"",
+     "headline": "Red Sea traffic at its highest since December 2023, but Saudi-linked ships are shut out",
      "body": [
-      "UKMTO figures show at least six attacks on merchant ships so far in December, after about 30 in November and 35 in October. US forces say they have redirected 166 merchant ships since July. Iran's navy claims more tankers hit mines in the strait; this is not independently confirmed.",
-      "US Vice President JD Vance spoke of an \"acceleration of activity\" but said the US is \"not in a stage of major combat operations\". Iran says it would reopen the strait within two days if the US meets its conditions. Washington has not accepted."
+      "Lloyd's List counted 1,380 Bab al-Mandeb crossings in November, the third monthly rise. Container ships are at about 68% of pre-crisis levels, led by MSC, CMA CGM and Maersk. Half of October's container sailings ran with tracking off.",
+      "The Houthis still block Saudi-linked ships and threatened Saudi Red Sea ports on 29 November. One analyst expects full normalisation in the first quarter of 2027."
      ],
-     "soWhat": "No sign of a quick end. Price east-coast and Hormuz-exposed freight for disruption through at least January.",
-     "source": "The Defense Post",
-     "date": "8 Dec",
-     "url": "https://thedefensepost.com/2026/12/08/lng-tanker-ablaze-hormuz/",
-     "image": "https://thedefensepost.com/wp-content/uploads/2026/12/lng-tanker-strait-hormuz.jpg",
-     "imageCredit": "The Defense Post"
+     "soWhat": "Asia–Europe sea transit times should keep improving. But treat Jeddah-bound routings as carrying Houthi risk when we price the Jeddah-plus-truck option.",
+     "source": "Al Jazeera",
+     "date": "5 Dec",
+     "url": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b14069d-1796474525.jpg?resize=1920%2C1440",
+     "imageCredit": "Reuters via Al Jazeera"
+    },
+    {
+     "hot": false,
+     "headline": "Dubai Customs now takes cargo data before ships reach Jebel Ali",
+     "body": [
+      "Dubai Customs has started its Maritime Advance Cargo Information system at Jebel Ali. Shipping lines and traders file cargo details electronically before the vessel arrives, so checks start earlier. The system went live on 4 November and was announced this week."
+     ],
+     "soWhat": "Faster clearance at Jebel Ali helps our sea-freight and express import times. Check our filing set-up is ready so customers see the benefit.",
+     "source": "Gulf News",
+     "date": "6 Dec",
+     "url": "https://gulfnews.com/business/dubai-introduces-new-cargo-system-at-jebel-ali-port-to-cut-delays-and-speed-up-trade-1.500773503",
+     "image": "https://media.assettype.com/gulfnews%2F2026-12-06%2Fqa1v5caa%2FDubai?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+     "imageCredit": "DMO via Gulf News"
     }
    ]
   },
@@ -82,17 +95,30 @@
    "stories": [
     {
      "hot": true,
-     "headline": "European airlines push Riyadh restarts into January; British Airways waits until 11 January",
+     "headline": "Air rates keep rising: Middle East spot prices 60% above last year as Gulf capacity stays short",
      "body": [
-      "The National's updated tracker shows Lufthansa Group suspending Riyadh up to 7 January, KLM Riyadh and Dammam until 10 January, Air France Riyadh until 4 January and British Airways restarting London–Riyadh only on 11 January. Cathay Pacific has cancelled Hong Kong–Riyadh until 31 January.",
-      "Etihad passenger and cargo flights to Riyadh and Dammam stay cancelled until 31 December, and Emirates still has both suspended. Jeddah is operating for most Gulf carriers. Etihad says \"further changes are possible\"."
+      "WorldACD puts the global November air rate at $3.49/kg, up 31% on a year ago, with spot at $4.06/kg. Spot rates from the Middle East and South Asia are 60% higher than last year. Capacity to and from Gulf markets is still well below pre-conflict levels, and Asia–Europe capacity routed via the Middle East is 22% lower, says Xeneta.",
+      "Demand is cooling: global volumes grew only 2–3% in November. Xeneta expects rates to fall 5–10% in 2027, mostly in the second half, \"as Gulf capacity returns\"."
      ],
-     "soWhat": "New: the European belly capacity into Riyadh is now gone until mid-January. Europe–Riyadh shippers will need Dubai or Jeddah plus truck, which we can sell now.",
-     "source": "The National",
-     "date": "8 Dec",
-     "url": "https://www.thenationalnews.com/travel/2026/11/30/saudi-arabia-flight-cancellations-etihad-air-india-and-others-extend-suspensions/",
-     "image": "https://www.thenationalnews.com/resizer/v2/C32GCD2SYNGGBOUYW5CNLWZWYE.JPG?auth=31a4ebd5903f94d1f5bac94eaef8bf35d4abd8431bb7d3c99b9792a9d0d1db1e&focal=1953%2C1406&width=1200&height=630",
-     "imageCredit": "The National"
+     "soWhat": "Air buy rates stay high for now. Keep surcharges in place but avoid locking customers into long fixed air contracts that run past mid-2027.",
+     "source": "Cargo Newswire (WorldACD)",
+     "date": "7 Dec",
+     "url": "https://cargonewswire.com/worldacd-global-air-cargo-rates-climb-in-november-as-volume-growth-slows-to-2/",
+     "image": "https://cargonewswire.com/wp-content/uploads/2026/12/World-ACD-1-07016f64-5e3e-4d34-a8a0-596632ca1ed8.jpg",
+     "imageCredit": "Cargo Newswire"
+    },
+    {
+     "hot": false,
+     "headline": "Jet Aviation opens a logistics facility at Al Maktoum International",
+     "body": [
+      "Jet Aviation has opened the first phase of a dedicated parts and logistics facility in the Aerospace Supply Chain Cluster at the Mohammed bin Rashid Aerospace Hub. It covers 530,000 cubic feet plus 500 sq m of offices and opens fully in early 2027. It was announced at the MEBAA Show."
+     ],
+     "soWhat": "More aviation supply-chain firms are clustering at DWC. Aircraft parts (AOG) is a high-value express niche worth a sales call.",
+     "source": "AIN",
+     "date": "9 Dec",
+     "url": "https://www.ainonline.com/aviation-news/business-aviation/2026-12-09/jet-aviation-opens-new-dedicated-logistics-facility-uae",
+     "image": "https://www.ainonline.com/cdn-cgi/image/width=1200,format=webp,quality=85/https://backend.ainonline.com/sites/default/files/styles/original/public/2026-12/Jet%20Aviation%20Increases%20UAE%20Capabilities%20with%20New%20Dedicated%20Logistics%20Facility%202.jpg?itok=7FwrfkkT",
+     "imageCredit": "AIN"
     }
    ]
   },
@@ -103,28 +129,30 @@
  ],
  "competitors": [
   {
-   "name": "Iron Mountain (new 3PL entrant)",
-   "headline": "Opens 37,000 sq m warehouse at Dubai South with Unilever as anchor customer",
+   "name": "Emirates SkyCargo",
+   "headline": "Weekly Milan–New York 777 freighter now flying, about 100 tonnes a trip",
    "body": [
-    "Iron Mountain has opened its first UAE warehousing and logistics site, a 37,000 sq m facility in the EZDubai Logistics Hub at Dubai South. It offers bonded and non-bonded storage, fulfilment, co-packing and kit assembly, with drones and robots for stock counts. Unilever is the first partner; the deal was announced in November."
+    "Emirates SkyCargo started a weekly Boeing 777 freighter from Milan to New York JFK on 5 December. It carries about 100 tonnes per flight, mainly pharma, luxury goods and industrial parts. Emirates says Milan exports it carried grew 13% last year and New York exports 23%. Its freighter network grew from over 40 to over 60 destinations between March and July."
    ],
-   "soWhat": "A new, well-funded rival for FMCG contract logistics in Dubai South. Check our FMCG accounts there and be ready on price and service before renewals.",
-   "source": "Intelligent CXO",
-   "date": "8 Dec",
-   "url": "https://www.intelligentcxo.com/2026/12/08/iron-mountain-and-unilever-open-37000-square-metre-logistics-facility-in-dubai/"
+   "soWhat": "Emirates is putting freighters on routes that avoid the Gulf. Our air buying should use its wider network, and we should expect it to court the same pharma and luxury shippers.",
+   "source": "Emirates",
+   "date": "5 Dec",
+   "url": "https://www.emirates.com/media-centre/emirates-skycargo-introduces-new-freighter-service-connecting-milan-with-new-york/",
+   "image": "https://content.presspage.com/uploads/2431/00c276b8-78c2-4de4-bc46-452b6068829b/1920_emiratesskycargoaddsliegebelgiumtoitsfreighternetwork.jpg?10000",
+   "imageCredit": "Emirates"
   },
   {
-   "name": "DHL Global Forwarding",
-   "headline": "Building up on the UAE east coast near Khor Fakkan, Dibba and Fujairah",
+   "name": "DP World (land corridors)",
+   "headline": "Runs about 3,000 trucks and moved over 1m TEU by land from the east coast",
    "body": [
-    "DHL Global Forwarding said in November it will strengthen its presence near Khor Fakkan, Dibba and Fujairah. Its €500 million Gulf spending plan is unchanged, including facilities worth €120 million in the UAE and €130 million in Saudi Arabia, and a 20-year joint venture with Etihad Rail. Its regional chief expects logistics to take three to six months to normalise after the conflict ends."
+    "DP World says it went from no truck fleet to about 3,000 trucks, moving more than 1 million TEU from east-coast ports to Jebel Ali and inland between March and October. About 3,500 TEU a day move on its land corridors, backed by Sohar, Duqm and Jeddah. It expects Jebel Ali volumes to recover within one to three months of safe passage through Hormuz."
    ],
-   "soWhat": "Not new, but it matters more today: the east coast is where the disruption is, and DHL is putting people and space there. We need a clear east-coast offer too.",
-   "source": "The National",
-   "date": "8 Nov",
-   "url": "https://www.thenationalnews.com/business/economy/2026/11/08/dhl-to-boost-network-in-eastern-uae-amid-regional-uncertainty/",
-   "image": "https://www.thenationalnews.com/resizer/v2/JPLG37MRRJCV7NA2KGJ72J5YFU.webp?auth=48d47187074ba81f3d0b12aab78eaf2839913756ce8cad33926b078b8650e04f&smart=true&width=1200&height=630",
-   "imageCredit": "The National"
+   "soWhat": "Not new, but it matters more after today's Qatar escalation: DP World is now a big trucking rival on east-coast routes. Price our road legs against it, not just other forwarders.",
+   "source": "Gulf News",
+   "date": "12 Nov",
+   "url": "https://gulfnews.com/business/markets/dp-world-fast-tracks-dh25-billion-fujairah-ports-as-uae-shifts-cargo-routes-1.500744888",
+   "image": "https://media.assettype.com/gulfnews%2F2026-02-13%2Fa5qug33b%2FDP-World?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "imageCredit": "Gulf News"
   },
   {
    "name": "Aramex (baseline)",
@@ -132,7 +160,7 @@
    "body": [
     "Q3 revenue rose 24% to a record Dh1.98 billion and net profit rose to Dh48 million. Freight forwarding drove growth. Gross margin was 21% against 23.2% a year ago."
    ],
-   "soWhat": "Still the latest result. Forwarding carries growth, so keeping customers' import routes working through the east-coast crisis matters most.",
+   "soWhat": "Still the latest result. With air rates 31% up on last year, protecting forwarding margin matters more than chasing volume.",
    "source": "Khaleej Times",
    "date": "10 Nov",
    "url": "https://www.khaleejtimes.com/business/aramex-profit-jumps-817-to-dh48-million-in-q3-on-strong-freight-forwarding-growth-and-cost-management",
@@ -142,116 +170,145 @@
  ],
  "opportunities": [
   {
-   "title": "Europe–Riyadh by Dubai or Jeddah plus truck",
-   "text": "Lufthansa, KLM, Air France and BA have Riyadh shut into January. European shippers need another way in."
+   "title": "Asia–Europe sea via the Red Sea",
+   "text": "Red Sea crossings are at a three-year high. Offer customers faster, cheaper sea options for non-urgent Europe cargo instead of air."
   },
   {
-   "title": "West-coast and Sohar routings",
-   "text": "Ships are leaving the Fujairah anchorage. Customers will want cargo moved through Jebel Ali, Sohar or Jeddah instead."
+   "title": "Faster Jebel Ali clearance",
+   "text": "Dubai Customs' advance cargo filing can cut dwell time. Market quicker import clearance to sea-freight customers."
   },
   {
-   "title": "Win back FMCG clients wary of a new entrant",
-   "text": "Iron Mountain is new to UAE warehousing. Our track record and network are a selling point with FMCG brands."
+   "title": "Aircraft parts at DWC",
+   "text": "Jet Aviation and others are clustering at the Aerospace Hub. Time-critical AOG parts pay express rates."
   },
   {
-   "title": "East-coast ground handling",
-   "text": "DHL is building near Khor Fakkan and Fujairah. Local trucking and storage there is still open to win."
+   "title": "Air-to-sea conversion",
+   "text": "With air rates 31% above last year and demand cooling, some customers will switch to sea or sea-air if we show the savings."
   }
  ],
  "watchouts": [
   {
-   "title": "Official threat level is up",
-   "text": "JMIC now rates the Gulf of Oman \"substantial\". Insurers and lines may add costs or skip east-coast calls."
+   "title": "Hormuz escalation, not de-escalation",
+   "text": "Qatar now blames Iran directly, and Iran says the strait stays shut. Do not plan on a reopening in December."
   },
   {
-   "title": "Saudi air gap into mid-January",
-   "text": "European and Asian airlines hold Riyadh until 4–31 January. Do not promise air transit times there."
+   "title": "Jeddah routings carry Houthi risk",
+   "text": "Houthis block Saudi-linked ships and threatened Saudi Red Sea ports on 29 November."
   },
   {
-   "title": "New competition in Dubai South",
-   "text": "Iron Mountain offers bonded storage, fulfilment and co-packing at scale. Expect sharp bids for FMCG work."
+   "title": "Air rates turning in 2027",
+   "text": "Xeneta expects rates to drop 5–10% as Gulf capacity returns. Long fixed sell rates could get undercut."
   },
   {
-   "title": "Unverified claims move markets",
-   "text": "Iran's mine claims are not confirmed. Check facts before changing customer routings or prices."
+   "title": "DP World's trucking scale",
+   "text": "About 3,000 trucks on east-coast corridors make it a strong price-setter for road legs."
   }
  ],
  "moves": [
   {
-   "title": "Re-route east-coast imports where customers agree",
-   "text": "Following the JMIC upgrade, offer key accounts moves through Jebel Ali, Sohar or Jeddah plus road, with a clear cost and time quote.",
-   "team": "Freight · Key accounts"
-  },
-  {
-   "title": "Sell Europe–Riyadh via Dubai plus truck",
-   "text": "Target European shippers who used Lufthansa, KLM, Air France and BA belly space into Riyadh. Offer air to Dubai and road to Riyadh until mid-January.",
-   "team": "Express · Air"
-  },
-  {
-   "title": "Add a disruption clause to east-coast quotes",
-   "text": "With attacks running daily, make sure quotes for Fujairah, Khor Fakkan and Dibba allow for war-risk and delay costs into January.",
+   "title": "Hold disruption terms on Hormuz-exposed quotes",
+   "text": "After Qatar's formal blame of Iran, keep war-risk and delay clauses on east-coast and Gulf import quotes into January.",
    "team": "Pricing"
   },
   {
-   "title": "Protect FMCG warehousing accounts in Dubai South",
-   "text": "List FMCG contracts up for renewal in the next six months and prepare retention offers before Iron Mountain bids.",
-   "team": "Contract logistics"
+   "title": "Pitch sea or sea-air to heavy air users",
+   "text": "List top air customers on Asia–Europe and Gulf lanes. Show them the savings of Red Sea sea freight or sea-air while air stays 31% dearer than last year.",
+   "team": "Freight · Key accounts"
   },
   {
-   "title": "Firm up an east-coast ground offer",
-   "text": "Package trucking, storage and customs near Fujairah and Khor Fakkan as one product to match DHL's build-up.",
+   "title": "Keep air contracts short",
+   "text": "Avoid fixed air sell rates beyond mid-2027 so we are not stuck above market if Gulf capacity returns and rates fall.",
+   "team": "Express · Air"
+  },
+  {
+   "title": "Confirm we are filing advance cargo data at Jebel Ali",
+   "text": "Check our sea-freight and customs teams use the new ACI system, then tell customers about faster clearance.",
    "team": "Freight · Key accounts"
+  },
+  {
+   "title": "Call on DWC aerospace firms",
+   "text": "Target Jet Aviation and other tenants of the Aerospace Supply Chain Cluster with an AOG express and storage offer.",
+   "team": "Sales · Domestic"
+  },
+  {
+   "title": "Benchmark our road legs against DP World",
+   "text": "Get DP World's east-coast-to-Jebel Ali trucking prices and check our quotes are competitive.",
+   "team": "Pricing"
   }
  ],
  "note": "Read from today's news. Check against our own numbers before acting.",
  "sources": [
   {
-   "title": "Qatari LNG Tanker Attack Threatens Recovery in Exports",
-   "publication": "gCaptain (Bloomberg)",
-   "date": "8 Dec 2026",
-   "url": "https://gcaptain.com/qatari-lng-tanker-attack-threatens-recovery-in-exports/"
-  },
-  {
-   "title": "Iran's Expanding Tanker Attacks Threaten Gulf Oil and Gas Recovery",
-   "publication": "gCaptain (Bloomberg)",
-   "date": "8 Dec 2026",
-   "url": "https://gcaptain.com/261812-2/"
-  },
-  {
-   "title": "LNG Tanker Set Ablaze by Projectile in Strait of Hormuz",
+   "title": "Qatar Blames Iran for Attack on LNG Tanker in Gulf",
    "publication": "The Defense Post",
-   "date": "8 Dec 2026",
-   "url": "https://thedefensepost.com/2026/12/08/lng-tanker-ablaze-hormuz/"
+   "date": "9 Dec 2026",
+   "url": "https://thedefensepost.com/2026/12/09/qatar-blames-iran-attack-tanker/"
   },
   {
-   "title": "Strait of Hormuz News, December 8, 2026: Straits Daily Brief",
-   "publication": "Straits Daily Brief",
-   "date": "8 Dec 2026",
-   "url": "https://straits.live/briefs/2026-12-08"
+   "title": "Middle East war: More vessels come under attack around the Strait of Hormuz",
+   "publication": "Engine",
+   "date": "9 Dec 2026",
+   "url": "https://www.engine.online/news/middle-east-war-more-vessels-come-under-attack-around-the-strait-of-hormuz-853c"
   },
   {
-   "title": "Saudi Arabia flight cancellations: Etihad, Indigo and KLM extend suspensions",
-   "publication": "The National",
-   "date": "8 Dec 2026",
-   "url": "https://www.thenationalnews.com/travel/2026/11/30/saudi-arabia-flight-cancellations-etihad-air-india-and-others-extend-suspensions/"
+   "title": "Rising Attacks Outside Strait of Hormuz Pressure Gulf Oil and Gas",
+   "publication": "Insurance Journal (Bloomberg)",
+   "date": "9 Dec 2026",
+   "url": "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm"
   },
   {
-   "title": "Iron Mountain and Unilever open 37,000-square-metre logistics facility in Dubai",
-   "publication": "Intelligent CXO",
-   "date": "8 Dec 2026",
-   "url": "https://www.intelligentcxo.com/2026/12/08/iron-mountain-and-unilever-open-37000-square-metre-logistics-facility-in-dubai/"
+   "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
+   "publication": "Al Jazeera",
+   "date": "5 Dec 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat"
   },
   {
-   "title": "DHL to boost network in eastern UAE amid regional uncertainty",
-   "publication": "The National",
-   "date": "8 Nov 2026",
-   "url": "https://www.thenationalnews.com/business/economy/2026/11/08/dhl-to-boost-network-in-eastern-uae-amid-regional-uncertainty/"
+   "title": "Dubai introduces new cargo system at Jebel Ali Port to cut delays and speed up trade",
+   "publication": "Gulf News",
+   "date": "6 Dec 2026",
+   "url": "https://gulfnews.com/business/dubai-introduces-new-cargo-system-at-jebel-ali-port-to-cut-delays-and-speed-up-trade-1.500773503"
   },
   {
-   "title": "UAE petrol and diesel prices for December 2026 announced",
-   "publication": "Khaleej Times",
-   "date": "30 Nov 2026",
-   "url": "https://www.khaleejtimes.com/energy/uae-petrol-diesel-prices-december-2026-announced"
+   "title": "Dubai Customs launches advance cargo system at Jebel Ali Port: Here's what changes",
+   "publication": "Gulf Business",
+   "date": "7 Dec 2026",
+   "url": "https://gulfbusiness.com/en/2026/logistics/dubai-customs-launches-advance-cargo-system-at-jebel-ali-port-heres-what-changes/"
+  },
+  {
+   "title": "WorldACD: Global air cargo rates climb in November as volume growth slows to 2%",
+   "publication": "Cargo Newswire",
+   "date": "7 Dec 2026",
+   "url": "https://cargonewswire.com/worldacd-global-air-cargo-rates-climb-in-november-as-volume-growth-slows-to-2/"
+  },
+  {
+   "title": "Xeneta: Weaker air cargo growth in November a sign of a slowing market?",
+   "publication": "Air Cargo News",
+   "date": "4 Dec 2026",
+   "url": "https://www.aircargonews.net/supply-chains/2026/12/xeneta-weaker-air-cargo-growth-in-november-a-sign-of-a-slowing-market/"
+  },
+  {
+   "title": "Jet Aviation Opens Dedicated UAE Logistics Facility",
+   "publication": "AIN",
+   "date": "9 Dec 2026",
+   "url": "https://www.ainonline.com/aviation-news/business-aviation/2026-12-09/jet-aviation-opens-new-dedicated-logistics-facility-uae"
+  },
+  {
+   "title": "Emirates SkyCargo introduces new freighter service connecting Milan with New York",
+   "publication": "Emirates",
+   "date": "10 Nov 2026",
+   "url": "https://www.emirates.com/media-centre/emirates-skycargo-introduces-new-freighter-service-connecting-milan-with-new-york/"
+  },
+  {
+   "title": "DP World fast-tracks Dh2.5 billion Fujairah ports as UAE shifts cargo routes",
+   "publication": "Gulf News",
+   "date": "12 Nov 2026",
+   "url": "https://gulfnews.com/business/markets/dp-world-fast-tracks-dh25-billion-fujairah-ports-as-uae-shifts-cargo-routes-1.500744888"
+  },
+  {
+   "title": "DP World shifts 1m teu through alternative corridors amid Hormuz closure",
+   "publication": "Seatrade Maritime",
+   "date": "Nov 2026",
+   "url": "https://www.seatrade-maritime.com/ports-logistics/dp-world-shifts-1m-teu-through-alternative-corridors-amid-hormuz-closure"
   },
   {
    "title": "Aramex profit jumps 817% to Dh48 million in Q3",
