@@ -1,40 +1,46 @@
 {
  "app": "uae-brief",
  "v": 2,
- "isoDate": "2026-12-18",
- "date": "Friday 18 December 2026",
+ "isoDate": "2026-12-21",
+ "date": "Monday 21 December 2026",
  "title": "UAE Logistics Brief",
- "lede": "Up to eight tankers were hit on 16 December, which may be the worst day for shipping since the war began, and three of them were at the Fujairah anchorage outside Hormuz. The attacks now reach the UAE's main bypass point, while DHL's demand surcharge shows a very different pricing stance from FedEx on UAE imports.",
+ "lede": "A drone hit a gas company in Jeddah on Sunday, a day after the Houthis declared every Saudi Red Sea port a target and told ships to leave. On the Gulf side, attacks are now aimed at ship-to-ship transfers off the UAE's east coast, so both sea routes into the region are under pressure in Christmas week.",
  "gauges": [
   {
-   "value": "Up to 8",
-   "label": "Tankers targeted in one day, 16 Dec",
-   "note": "Possibly the most intense day of the conflict; 3 at Fujairah anchorage (Seatrade, 17 Dec)",
+   "value": "174",
+   "label": "Verified Hormuz transits in the 7 days to 16 Dec",
+   "note": "About 80% below pre-war. UKMTO count; the US says 209 (Al Jazeera, 19 Dec)",
    "tone": "bad"
   },
   {
-   "value": "169",
-   "label": "Confirmed shipping incidents in the region (IMO)",
-   "note": "27 seafarers killed. IMO update of 17 Dec",
+   "value": "10",
+   "label": "Attacks off Fujairah, Khor Fakkan and Dibba in the past month",
+   "note": "Up from 1 the month before. Windward (Al Jazeera, 19 Dec)",
    "tone": "bad"
   },
   {
-   "value": "~45",
-   "label": "Hormuz transits a day",
-   "note": "Still the latest figure: against about 125 before the war (Clarksons, 15 Dec)",
+   "value": "6–10%",
+   "label": "War-risk premium for one Hormuz transit, share of ship value",
+   "note": "About 0.25% before the war. Argus and Marsh figures (Ti Insight, 16 Dec)",
    "tone": "bad"
   },
   {
-   "value": "+70%",
-   "label": "Air spot rates from Middle East & South Asia, year on year",
-   "note": "Up 6% week on week. WorldACD week to 6 Dec",
+   "value": "+20.5%",
+   "label": "Air rates out of Frankfurt, on the week",
+   "note": "Up 51.9% on last year. Baltic index, 14 Dec (Forwarder News)",
    "tone": "bad"
   },
   {
-   "value": "AED 0.00/kg",
-   "label": "DHL demand surcharge on UAE imports from Europe and the Americas",
-   "note": "FedEx charges AED 12.2/kg on the same lanes (DHL and FedEx surcharge pages)",
+   "value": "68",
+   "label": "Emirates SkyCargo freighter destinations",
+   "note": "Just over 40 in March (Emirates SkyCargo, 17 Dec)",
    "tone": "neutral"
+  },
+  {
+   "value": "AED 4.24",
+   "label": "UAE diesel per litre, December",
+   "note": "Still the latest price. Down from AED 4.75 in November; January price due about 31 Dec (GazeWire)",
+   "tone": "good"
   }
  ],
  "groups": [
@@ -43,29 +49,56 @@
    "stories": [
     {
      "hot": true,
-     "headline": "Record day of tanker attacks reaches the Fujairah anchorage",
+     "headline": "Drone hits Jeddah a day after Houthis declare all Saudi Red Sea ports targets",
      "body": [
-      "Up to eight tankers were targeted on 16 December across the Gulf, Hormuz and the Gulf of Oman. That would beat the previous record of six on 11 October. Three were struck off Fujairah: Mooni was hit by a drone at anchor in the ship-to-ship area, and the VLCCs Ocean Loyalty and Plata Singapore were hit at the anchorage, with one seafarer injured.",
-      "On 17 December the Liberian-flagged Diamond Shine was hit in the Strait of Hormuz and caught fire, but carried on. Iran's Persian Gulf Strait Authority also blacklisted Sinokor's entire fleet. The IMO now counts 169 confirmed incidents and 27 seafarer deaths."
+      "The Saudi-led coalition said on Sunday that a Houthi drone struck Khazeen Gas Co in Jeddah, which stores and fills LPG. No casualties were reported and the Houthis have not claimed it. On Saturday they had named Jeddah and all Saudi Red Sea ports as targets, telling workers to evacuate and shipping lines to pull vessels out.",
+      "The reports we read do not say the port itself was hit or closed. But ships were already thinning out: a radar pass on 15 December found 19 at the Jeddah anchorage, against a normal 25 to 38. Marine Insight says the fall cannot all be put down to the threats."
      ],
-     "soWhat": "New since yesterday: the attacks have moved onto Fujairah, the UAE's bypass point outside Hormuz. Treat east-coast routings as higher risk and expect war-risk premiums there to rise.",
-     "source": "Seatrade Maritime News",
-     "date": "17 Dec",
-     "url": "https://www.seatrade-maritime.com/security/flurry-of-attacks-may-mark-record-day-in-middle-east-conflict",
-     "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/blta10ab41cd953e1c5/69a85964ae1ef29ce6143db3/Gulf-strait-of-Hormuz-Credit-NASA.jpg?disable=upscale&width=1200&height=630&fit=crop&overlay=%2Fv3%2Fassets%2Fbltdcfe6aab5515629e%2Fblt1c2d9c482483c4ad%2F6a1fc26269f25104c9e16a0b%2FSM-News-overaly-logo.jpeg&overlay-width=432&overlay-height=166&overlay-align=right,bottom",
-     "imageCredit": "NASA via Seatrade Maritime News"
+     "soWhat": "New since Friday: the threat now covers every Saudi Red Sea port, and the city has been hit. Stop treating King Abdullah Port or Yanbu as a safe fallback, and have a UAE land route ready for Saudi cargo.",
+     "source": "Reuters via Cyprus Mail",
+     "date": "20 Dec",
+     "url": "https://cyprus-mail.com/2026/12/20/saudi-led-coalition-says-houthi-drone-struck-gas-company-in-jeddah",
+     "image": "https://cyprus-mail.com/wp-content/uploads/2026/12/2026-11-30T155926Z_1779417948_RC2DYOAAZ3M2_RTRMADP_3_IRAN-CRISIS-YEMEN-HOUTHIS.jpg",
+     "imageCredit": "Cyprus Mail"
     },
     {
      "hot": true,
-     "headline": "Saudi-operated tanker hit off Djibouti; seven people unaccounted for",
+     "headline": "Iran turns on ship-to-ship transfers, the workaround the UAE's east coast relies on",
      "body": [
-      "The Saudi-operated tanker Lilac was hit off Djibouti on 16 December in a suspected Houthi attack. Ambrey says the ship did not sink. Djibouti authorities say 7 of the 26 people on board are missing, including three security guards.",
-      "Separately, two tankers were hit by drones near Iraq's Basra Oil Terminal, and the VLCC Mulberry was hit off Saudi Arabia with three crew reported missing."
+      "Iran's Revolutionary Guards said on Friday that ships doing ship-to-ship transfers would face monitoring \"with greater sensitivity and seriousness\". They reported two more tanker explosions on Saturday, blamed on mines. The US has rejected earlier mine claims. Windward counts 10 attacks off Fujairah, Khor Fakkan and Dibba in a month, up from one the month before.",
+      "On Sunday a drone hit the tanker SHT2 in a transfer area off Basra, and crude pumping there was halted for a time as a precaution. Shipping data lists it, and a second tanker hit by debris, as managed by UAE companies."
      ],
-     "soWhat": "After this week's Houthi claims on Jeddah, Saudi-linked ships at the southern Red Sea entrance are now being hit. Keep Red Sea quotes short-dated and keep selling the UAE port plus road option into the Kingdom.",
-     "source": "Seatrade Maritime News",
-     "date": "17 Dec",
-     "url": "https://www.seatrade-maritime.com/security/flurry-of-attacks-may-mark-record-day-in-middle-east-conflict"
+     "soWhat": "Tankers are the target so far, not box ships. But container calls at Khor Fakkan and Fujairah share the same water, so expect delays and higher cover on east-coast cargo.",
+     "source": "Al Jazeera",
+     "date": "19 Dec",
+     "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping",
+     "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b266467-1797678183.jpg?resize=1920%2C1440",
+     "imageCredit": "Reuters via Al Jazeera"
+    },
+    {
+     "hot": false,
+     "headline": "What the Gulf risk costs per box: carrier surcharges side by side",
+     "body": [
+      "Ti Insight's December update sets out the charges. Maersk adds $1,000 per container for Hormuz transits, on top of an emergency charge of $1,800 per 20ft. Hapag-Lloyd's war-risk surcharge is $1,500 per TEU. CMA CGM's emergency conflict surcharge started at $2,000 per TEU.",
+      "Insurance is moving too. Cover for the Gulf of Oman, which includes the UAE's east coast, is now 0.4–0.5% of ship value, up from 0.2–0.4% in October."
+     ],
+     "soWhat": "Use these as the check on our own freight quotes. If our pass-through is lower than the line's charge, we are paying the difference.",
+     "source": "Ti Insight",
+     "date": "16 Dec",
+     "url": "https://ti-insight.com/briefs/strait-of-hormuz-update-december-2026/",
+     "image": "https://ti-insight.com/wp-content/uploads/2022/01/iStock-1297453727-resized.jpg",
+     "imageCredit": "Ti Insight"
+    },
+    {
+     "hot": false,
+     "headline": "New India–Jeddah loops plan to skip Gulf hubs, just as Jeddah comes under threat",
+     "body": [
+      "A weekly service by ESL and Wan Hai linking Mundra, Nhava Sheva, Jeddah and Aqaba was due to start on 20 December. ESL plans a second India–Jeddah loop from 5 January. Maersk's Blue Nile service is due to leave Nhava Sheva on 6 January, subject to operational readiness."
+     ],
+     "soWhat": "If these sail, Indian cargo for western Saudi Arabia has less need of a UAE hub. If they slip, that cargo needs a route now. Ask our India team which customers are booked.",
+     "source": "ChemAnalyst",
+     "date": "11 Dec",
+     "url": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/new-direct-india-jeddah-shipping-services-announced-45897"
     }
    ]
   },
@@ -74,17 +107,15 @@
    "stories": [
     {
      "hot": false,
-     "headline": "Middle East air spot rates still 70% above last year as global growth stalls",
+     "headline": "Europe air rates jump in the last peak week; a short dip is expected after Christmas",
      "body": [
-      "WorldACD's figures for 30 November to 6 December show spot rates from Middle East and South Asia up 6% on the week and 70% on the year. Globally, tonnage rose just 1% while the average spot rate reached $4.22/kg, up 37% on the year.",
-      "WorldACD links the higher rates to the Gulf conflict, which has pushed up jet fuel costs and disrupted airline cargo networks."
+      "The Baltic index for Frankfurt departures rose 20.5% in the week to 14 December and stands 51.9% above last year. The global index rose 3.3%. London Heathrow went the other way, down 3.8% on the week.",
+      "Flexport expects about two weeks of softer conditions after Christmas, The Loadstar reports. Middle East and South Asia spot rates were 70% above last year in the latest WorldACD data, for the week to 6 December."
      ],
-     "soWhat": "Air buy costs out of the region are still rising week on week. Check that our fuel and demand surcharges follow the market and are not fixed at old levels.",
-     "source": "STAT Times",
-     "date": "14 Dec",
-     "url": "https://www.stattimes.com/air-cargo/global-air-cargo-growth-slows-as-rates-remain-elevated-12906494",
-     "image": "https://img-cdn.publive.online/fit-in/1200x675/stattimesstat/media/media_files/2026/12/14/unnamed-2026-12-14-12-37-18.png",
-     "imageCredit": "STAT Times"
+     "soWhat": "Do not sign long air deals at this week's price. Use the post-Christmas gap to buy, and check that Germany-to-UAE import prices still cover our cost.",
+     "source": "Forwarder News",
+     "date": "20 Dec",
+     "url": "https://www.forwardernews.com/trackers/air-cargo-rates"
     }
    ]
   },
@@ -95,160 +126,219 @@
  ],
  "competitors": [
   {
-   "name": "DHL Express",
-   "headline": "Demand surcharge runs to 5 February 2027, with nothing on imports from Europe and the Americas",
+   "name": "Emirates SkyCargo",
+   "headline": "Freighter network reaches 68 destinations, with new Africa and Asia routes this week",
    "body": [
-    "DHL's UAE demand surcharge on Time Definite International shipments into the Middle East and North Africa is AED 6.30/kg from China and Hong Kong, AED 4.80 from the rest of Asia, AED 2.10 from South Asia and AED 0.50 within MENA. From Europe and the Americas it is zero. Economy services pay AED 0.30/kg.",
-    "A domestic surcharge of AED 0.40/kg applies from 1 November to 31 December 2026. The international surcharge runs from 1 October 2026 to 5 February 2027."
+    "SkyCargo says it has grown from just over 40 freighter destinations in March to 68, with 10 freighters added and a fleet of 21 Boeing 777s. New from Dubai: Casablanca and Paris (17 December), Colombo (19 December), and Addis Ababa–Entebbe and Phnom Penh (both today).",
+    "A second weekly Los Angeles–Dubai freighter from 18 December adds 100 tonnes a week. Two more weekly Zhengzhou flights follow in early 2027."
    ],
-   "soWhat": "DHL charges nothing extra on US and Europe imports where FedEx charges AED 12.2/kg. Where we add a surcharge on those lanes, DHL is the price to beat, not FedEx. On China imports, our pricing should sit near DHL's AED 6.30/kg.",
-   "source": "DHL Express UAE",
-   "date": "Updated 28 Aug",
-   "url": "https://www.dhl.com/ae-en/home/express/products-and-solutions/products-and-services-overview/surcharges/demand-surcharge.html"
+   "soWhat": "This is capacity we can buy. Los Angeles and Zhengzhou help e-commerce imports, and Addis Ababa–Entebbe fits our Africa plans. Ask for opening rates before the space fills.",
+   "source": "Emirates SkyCargo",
+   "date": "17 Dec",
+   "url": "https://www.skycargo.com/media-centre/emirates-skycargo-scales-global-freighter-network-backed-by-expanding-fleet",
+   "image": "https://content.presspage.com/uploads/2459/6504230e-d104-48c2-bab3-3df36bf8b6f4/1920_emiratesskycargoaddsliegebelgiumtoitsfreighternetwork.jpg?10000",
+   "imageCredit": "Emirates SkyCargo"
   },
   {
-   "name": "Emirates SkyCargo",
-   "headline": "New Milan–New York freighter as the network passes 60 freighter destinations",
+   "name": "UPS, DHL Express and FedEx",
+   "headline": "2027 price rises start today with UPS; DHL follows on 1 January and FedEx on 4 January",
    "body": [
-    "Emirates SkyCargo started a weekly Boeing 777F between Milan and New York JFK on 5 December, carrying about 100 tonnes per flight. Its freighter network grew from more than 40 destinations in March to more than 60 by July, with eight new freighters delivered."
+    "UPS daily rates rise by an average of 5.9% from today, according to a comparison by FLEX. Logistics. DHL Express follows on 1 January with rises set by country: 5.9% in the UK and the US, 6.4% in Finland and 4.9% in Luxembourg. FedEx has confirmed an average 5.9% from 4 January.",
+    "The sources we read do not give a UAE figure for any of the three. The UPS date comes from this one comparison, not from UPS itself."
    ],
-   "soWhat": "Emirates is putting freighters on lanes that do not touch Dubai. Ask our SkyCargo account manager whether the capacity mix changes on our Dubai lanes for Q1, and lock in allocations early.",
-   "source": "Emirates",
-   "date": "10 Nov (service from 5 Dec)",
-   "url": "https://www.emirates.com/media-centre/emirates-skycargo-introduces-new-freighter-service-connecting-milan-with-new-york/",
-   "image": "https://content.presspage.com/uploads/2431/00c276b8-78c2-4de4-bc46-452b6068829b/1920_emiratesskycargoaddsliegebelgiumtoitsfreighternetwork.jpg?10000",
-   "imageCredit": "Emirates"
+   "soWhat": "The market is moving about 5–6% in the next two weeks. That gives us cover for our own January increase, but get the UAE rate cards before we quote a gap.",
+   "source": "FLEX. Logistics",
+   "date": "15 Dec",
+   "url": "https://flexlogistics.eu/2027-carrier-rate-increases-compared/"
   },
   {
    "name": "Aramex (baseline)",
-   "headline": "Record Q3 revenue of Dh1.98bn; profit up 817% to Dh48m",
+   "headline": "MoU with Japan's NX Group; $500m plan for the GCC and Africa",
    "body": [
-    "Q3 revenue rose 24% to a record Dh1.98 billion and net profit rose to Dh48 million. Freight forwarding drove growth. Gross margin was 21% against 23.2% a year ago."
+    "Aramex and Nippon Express's parent, NX Group, signed an MoU to explore working together. The first focus is freight between Japan and the Middle East and Africa. Joint teams will pick the priority lanes.",
+    "Separately, Group CEO Amadou Diallo told Nairametrics that Aramex plans to invest $500 million in logistics platforms in the GCC and Africa, and to start in eight more African countries from January. Latest results are still Q3: record revenue of Dh1.98bn and net profit of Dh48m."
    ],
-   "soWhat": "Still the latest result. Margin is the gap to close, so surcharge recovery matters more than volume.",
-   "source": "Khaleej Times",
-   "date": "10 Nov",
-   "url": "https://www.khaleejtimes.com/business/aramex-profit-jumps-817-to-dh48-million-in-q3-on-strong-freight-forwarding-growth-and-cost-management",
-   "image": "https://imgengine.khaleejtimes.com/khaleejtimes/import/images/ded39f8b-d5cc-42e8-9390-8abbe9c77124-org.jpg?width=1200&height=630&q=60&format=auto&ogImage=true&mode=fill&fill=blur",
-   "imageCredit": "Khaleej Times"
+   "soWhat": "The MoU has no volumes or prices yet. Commercial Excellence should help set the lane list and the pricing rules before the joint teams do.",
+   "source": "GCC Business News",
+   "date": "18 Dec",
+   "url": "https://www.gccbusinessnews.com/aramex-nx-group-logistics-partnership/",
+   "image": "https://cdn.gccbusinessnews.com/wp-content/uploads/2026/12/18133343/Aramex-NX-Group-logistics-partnership-GCC-Business-News.jpg",
+   "imageCredit": "Aramex via GCC Business News"
   }
  ],
  "opportunities": [
   {
-   "title": "Inland routing for east-coast cargo",
-   "text": "With tankers now hit at the Fujairah anchorage, shippers will look for trucking and rail options that avoid east-coast waits. Offer road links from Jebel Ali and Khalifa."
+   "title": "Saudi cargo that needs a way round the Red Sea",
+   "text": "All Saudi Red Sea ports are now named targets. Importers will want a second route, and UAE port plus road is one we can sell today."
   },
   {
-   "title": "Saudi importers avoiding the Red Sea",
-   "text": "A Saudi-operated tanker hit off Djibouti adds to the Jeddah threat. UAE port plus road into the Kingdom stays a strong pitch."
+   "title": "Japan to the Middle East and Africa",
+   "text": "The NX Group MoU opens a lane set where we can build a joint offer. Japanese shippers already in the UAE are the first calls."
   },
   {
-   "title": "Room on European and US import surcharges",
-   "text": "DHL charges zero and FedEx AED 12.2/kg. If we sit in between, we can sell against FedEx while checking we are close to DHL."
+   "title": "Africa by air from Dubai",
+   "text": "New SkyCargo freighters to Addis Ababa, Entebbe and Casablanca line up with our plan to enter eight African countries from January."
   },
   {
-   "title": "Lock in Q1 air allocations",
-   "text": "Regional spot rates rose another 6% last week. Fixed allocations agreed now protect Q1 margin."
+   "title": "US e-commerce imports",
+   "text": "A second weekly Los Angeles–Dubai freighter adds 100 tonnes a week. More space gives us room to negotiate for forwarding customers."
+  },
+  {
+   "title": "January price window",
+   "text": "UPS, DHL and FedEx all raise prices within two weeks. Customers expect increases now, so ours will stand out less."
   }
  ],
  "watchouts": [
   {
-   "title": "Fujairah anchorage",
-   "text": "Three tankers struck there on 16 Dec. The UAE's Hormuz bypass point is now a target."
+   "title": "All Saudi Red Sea ports",
+   "text": "The threat is no longer only about Jeddah. Yanbu and King Abdullah Port are on the same coast."
   },
   {
-   "title": "Southern Red Sea",
-   "text": "Lilac hit off Djibouti with 7 missing. Bab el-Mandeb risk is rising for Saudi-linked ships."
+   "title": "UAE east-coast waters",
+   "text": "Ten attacks off Fujairah, Khor Fakkan and Dibba in a month. One hit near a container berth would close our main way around Hormuz."
   },
   {
-   "title": "Carrier blacklists",
-   "text": "Iran blacklisted Sinokor's whole fleet. Check whether any of our ocean bookings use Sinokor or other listed carriers."
+   "title": "Surcharge gaps on Gulf boxes",
+   "text": "Line charges run from $1,000 a container to $2,000 a TEU. Old quotes may not cover them."
   },
   {
-   "title": "Air buy costs",
-   "text": "Middle East and South Asia spot rates are 70% above last year and still rising week on week."
+   "title": "Direct India–Jeddah services",
+   "text": "Three planned loops could take cargo away from UAE hubs once the Red Sea calms down."
   },
   {
-   "title": "DHL domestic surcharge ends 31 Dec",
-   "text": "If DHL drops its AED 0.40/kg domestic surcharge in January, its UAE domestic prices fall slightly."
+   "title": "January diesel price",
+   "text": "The next UAE fuel price is due about 31 December. December's AED 4.24 may not hold, so keep fuel clauses live."
   }
  ],
  "moves": [
   {
-   "title": "Review war-risk and surcharges on east-coast routings",
-   "text": "After the Fujairah anchorage hits, check insurance and surcharges on all moves via Fujairah and Khor Fakkan before next week's quotes.",
+   "title": "Call every customer with cargo heading to Jeddah",
+   "text": "Confirm where each shipment is, whether the line still plans to call, and offer UAE port plus road where it works. Start with cargo due before 31 December.",
    "team": "Freight · Key accounts"
   },
   {
-   "title": "Map our import surcharges against DHL and FedEx",
-   "text": "Build a one-page lane table: our charge against DHL (zero from Europe and the Americas, AED 6.30/kg from China) and FedEx (AED 12.2/kg from the US and Europe).",
+   "title": "Cap Red Sea and east-coast quotes at seven days",
+   "text": "Add a clause that passes on new carrier and war-risk charges. Apply it to any quote for Saudi Red Sea ports, Fujairah and Khor Fakkan.",
    "team": "Pricing"
   },
   {
-   "title": "Check bookings with Sinokor",
-   "text": "Find any shipments booked on Sinokor vessels and line up alternatives now that Iran has blacklisted its fleet.",
-   "team": "Freight · Key accounts"
+   "title": "Check our Gulf surcharges against the lines",
+   "text": "Compare what we bill with Maersk ($1,000 plus $1,800 per 20ft), Hapag-Lloyd ($1,500 per TEU) and CMA CGM ($2,000 per TEU). Fix any shortfall this week.",
+   "team": "Pricing"
   },
   {
-   "title": "Call Saudi importers on the UAE road route",
-   "text": "Use the Lilac attack and the Jeddah threat to re-pitch sea to Jebel Ali or Khalifa plus road into the Kingdom.",
-   "team": "Sales · Domestic"
+   "title": "Get the UAE 2027 rate cards",
+   "text": "Collect the UPS, DHL and FedEx UAE cards and build a like-for-like table before our January price letters go out.",
+   "team": "Pricing"
   },
   {
-   "title": "Secure Q1 air allocations",
-   "text": "Ask Emirates SkyCargo and other main carriers for fixed Q1 allocations on our key Dubai lanes before rates climb further.",
+   "title": "Ask SkyCargo for opening rates",
+   "text": "Request Q1 prices on Los Angeles, Zhengzhou, Addis Ababa and Entebbe. Buy in the quieter two weeks after Christmas, not this week.",
    "team": "Express · Air"
+  },
+  {
+   "title": "Draft a Japan lane shortlist",
+   "text": "List our top Japan-linked accounts and lanes in the UAE and Saudi Arabia, so the NX Group working team starts from our numbers.",
+   "team": "Freight · Key accounts"
   }
  ],
  "note": "Read from today's news. Check against our own numbers before acting.",
  "sources": [
   {
-   "title": "Flurry of attacks may mark record day in Middle East conflict",
-   "publication": "Seatrade Maritime News",
+   "title": "Saudi-led coalition says Houthi drone struck gas company in Jeddah",
+   "publication": "Reuters via Cyprus Mail",
+   "date": "20 Dec 2026",
+   "url": "https://cyprus-mail.com/2026/12/20/saudi-led-coalition-says-houthi-drone-struck-gas-company-in-jeddah"
+  },
+  {
+   "title": "Houthis Declare Jeddah, Saudi Red Sea Ports Targets, Urge Evacuation",
+   "publication": "The Defense Post",
+   "date": "19 Dec 2026",
+   "url": "https://thedefensepost.com/2026/12/19/houthis-declare-jeddah-saudi-red-sea-ports-targets-urge-evacuation/"
+  },
+  {
+   "title": "Ships waiting off Jeddah port fall by about 40% after Houthi threats",
+   "publication": "Marine Insight",
+   "date": "18 Dec 2026",
+   "url": "https://www.marineinsight.com/jeddah-anchorage-ships-fall-houthi-threats/"
+  },
+  {
+   "title": "Iran targets ship-to-ship transfers",
+   "publication": "Al Jazeera",
+   "date": "19 Dec 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
+  },
+  {
+   "title": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz",
+   "publication": "Euronews",
+   "date": "20 Dec 2026",
+   "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor"
+  },
+  {
+   "title": "Strait of Hormuz Update: December 2026",
+   "publication": "Ti Insight",
+   "date": "16 Dec 2026",
+   "url": "https://ti-insight.com/briefs/strait-of-hormuz-update-december-2026/"
+  },
+  {
+   "title": "New direct India–Jeddah shipping services announced",
+   "publication": "ChemAnalyst",
+   "date": "11 Dec 2026",
+   "url": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/new-direct-india-jeddah-shipping-services-announced-45897"
+  },
+  {
+   "title": "Air cargo rates tracker",
+   "publication": "Forwarder News",
+   "date": "20 Dec 2026",
+   "url": "https://www.forwardernews.com/trackers/air-cargo-rates"
+  },
+  {
+   "title": "Global air cargo demand softens, but rates hold firm",
+   "publication": "The Loadstar",
+   "date": "14 Dec 2026",
+   "url": "https://theloadstar.com/global-air-cargo-demand-softens-but-rates-hold-firm/"
+  },
+  {
+   "title": "Emirates SkyCargo scales global freighter network backed by expanding fleet",
+   "publication": "Emirates SkyCargo",
    "date": "17 Dec 2026",
-   "url": "https://www.seatrade-maritime.com/security/flurry-of-attacks-may-mark-record-day-in-middle-east-conflict"
+   "url": "https://www.skycargo.com/media-centre/emirates-skycargo-scales-global-freighter-network-backed-by-expanding-fleet"
   },
   {
-   "title": "Middle East latest attacks leave two seafarers missing and over 30 VLCCs out of service",
-   "publication": "Safety4Sea",
+   "title": "2027 carrier rate increases: UPS, DHL and FedEx",
+   "publication": "FLEX. Logistics",
    "date": "15 Dec 2026",
-   "url": "https://safety4sea.com/middle-east-latest-attacks-leave-two-seafarers-missing-and-over-30-vlccs-out-of-service/"
+   "url": "https://flexlogistics.eu/2027-carrier-rate-increases-compared/"
   },
   {
-   "title": "Global air cargo growth slows as rates remain elevated",
-   "publication": "STAT Times",
-   "date": "14 Dec 2026",
-   "url": "https://www.stattimes.com/air-cargo/global-air-cargo-growth-slows-as-rates-remain-elevated-12906494"
+   "title": "FedEx earnings release, quarter to 30 September 2026",
+   "publication": "FedEx via SEC",
+   "date": "28 Oct 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001048911/000104891126000128/fdx-earningsreleasety2026q3.htm"
   },
   {
-   "title": "Weekly Air Cargo Trends – November 30 to December 6, 2026",
-   "publication": "AJOT",
-   "date": "14 Dec 2026",
-   "url": "https://www.ajot.com/news/weekly-air-cargo-trends-november-30-to-december-6-2026"
+   "title": "Aramex, NX Group explore international logistics partnership",
+   "publication": "GCC Business News",
+   "date": "18 Dec 2026",
+   "url": "https://www.gccbusinessnews.com/aramex-nx-group-logistics-partnership/"
   },
   {
-   "title": "Demand Surcharge (UAE)",
-   "publication": "DHL Express",
-   "date": "Updated 28 Aug 2026",
-   "url": "https://www.dhl.com/ae-en/home/express/products-and-solutions/products-and-services-overview/surcharges/demand-surcharge.html"
-  },
-  {
-   "title": "Demand Surcharge revision, effective 16 November 2026 (UAE)",
-   "publication": "FedEx",
-   "date": "16 Nov 2026",
-   "url": "https://www.fedex.com/content/dam/fedex/meisa-middle-east/downloads/fedex-meisa-demand-surcharge-nov16-en-ae.pdf"
-  },
-  {
-   "title": "Emirates SkyCargo introduces new freighter service connecting Milan with New York",
-   "publication": "Emirates",
-   "date": "10 Nov 2026",
-   "url": "https://www.emirates.com/media-centre/emirates-skycargo-introduces-new-freighter-service-connecting-milan-with-new-york/"
+   "title": "Aramex plans $500 million investment, targets expansion into 31 Nigerian states",
+   "publication": "Nairametrics",
+   "date": "15 Dec 2026",
+   "url": "https://nairametrics.com/2026/12/15/aramex-plans-500-million-investment-targets-expansion-into-31-nigerian-states/"
   },
   {
    "title": "Aramex profit jumps 817% to Dh48 million in Q3",
    "publication": "Khaleej Times",
    "date": "10 Nov 2026",
    "url": "https://www.khaleejtimes.com/business/aramex-profit-jumps-817-to-dh48-million-in-q3-on-strong-freight-forwarding-growth-and-cost-management"
+  },
+  {
+   "title": "UAE December fuel prices",
+   "publication": "GazeWire",
+   "date": "3 Dec 2026",
+   "url": "https://gazewire.com/energy-climate/oil-gas-petrochemicals/uae-december-fuel-prices-drop-as-super-98-falls-21-to-aed-3-28"
   }
  ]
 }
