@@ -1,39 +1,39 @@
 {
  "app": "uae-brief",
  "v": 2,
- "isoDate": "2026-12-23",
- "date": "Wednesday 23 December 2026",
+ "isoDate": "2026-12-24",
+ "date": "Thursday 24 December 2026",
  "title": "UAE Logistics Brief",
- "lede": "The attacks have reached UAE waters: an LNG carrier and a cargo ship were hit off Khor Fakkan, inside the Fujairah anchorage, on Tuesday, and seven ships have been struck across the region since Sunday. War-risk cover for Hormuz has climbed to about 7% of a ship's value, and Middle East air rates are now two-thirds above last year.",
+ "lede": "Ships are still being hit around the Gulf, with a bulk carrier in the Gulf of Oman and a tanker near Basra the latest, while President Trump says there is \"no rush\" to strike Iran. Maersk has reset its Gulf playbook: Khor Fakkan cargo now ends at Jebel Ali, its emergency charges stay, and new surcharges from the Gulf to the US and from India to Saudi Arabia start in January.",
  "gauges": [
   {
-   "value": "7",
-   "label": "Ships reported struck across the Middle East since Sunday",
-   "note": "Includes two off Khor Fakkan on Tuesday. gCaptain, 22 Dec",
+   "value": "9+",
+   "label": "Tankers hit in the region in the latest wave",
+   "note": "Gulf News live blog gives \"at least nine\"; a bulk carrier was also hit. Updated 24 Dec",
    "tone": "bad"
   },
   {
-   "value": "~7%",
-   "label": "Hormuz war-risk premium, share of hull value",
-   "note": "Up from about 5% in recent weeks; about $7m for a $100m tanker. McGill and Partners, via Bloomberg (21 Dec)",
+   "value": "$1,800",
+   "label": "Maersk emergency freight per 20ft box, Gulf",
+   "note": "$3,000 per 40ft; plus $1,000 per box through Hormuz. Maersk update 57, 23 Dec",
    "tone": "bad"
   },
   {
-   "value": "+67%",
-   "label": "Middle East & South Asia air rates, year on year",
-   "note": "Sharpest rise of any region. WorldACD, week to 13 Dec (Asian Aviation)",
+   "value": "+122%",
+   "label": "Dubai-to-US air rates, year on year",
+   "note": "Middle East to US +113%; tonnage to US +19%. WorldACD week 50 (Asian Aviation, 22 Dec)",
    "tone": "bad"
   },
   {
-   "value": "-51%",
-   "label": "Dubai-to-Europe air tonnage, year on year",
-   "note": "WorldACD, week to 13 Dec (Asian Aviation)",
-   "tone": "bad"
+   "value": "$88.49",
+   "label": "Brent crude per barrel, 23 Dec",
+   "note": "Down 3.1% on the day, after a five-day 13% rally. Hawksmoor on Markets",
+   "tone": "neutral"
   },
   {
-   "value": "3,813",
-   "label": "Shanghai Containerized Freight Index",
-   "note": "A 2026 high on 18 Dec, up 186% since late February. MoneyToday, 22 Dec",
+   "value": "163",
+   "label": "Attacks on shipping since 28 February",
+   "note": "IMO count, with 27 seafarers killed. TI Insight, 16 Dec",
    "tone": "bad"
   },
   {
@@ -49,57 +49,40 @@
    "stories": [
     {
      "hot": true,
-     "headline": "LNG carrier and cargo ship hit off Khor Fakkan, inside the Fujairah anchorage",
+     "headline": "More ships hit as Trump says there is \"no rush\" to strike Iran",
      "body": [
-      "On Tuesday morning an LNG carrier was struck by a projectile 7 nautical miles southeast of Khor Fakkan. A fire broke out and was put out; all crew are accounted for. Vanguard Tech named the ship as the Bermuda-flagged Gaslog Greece, reportedly doing a ship-to-ship transfer.",
-      "At the same time a cargo ship 10 nautical miles east of Khor Fakkan was also hit. Its crew are safe. gCaptain counts seven ships struck across the region since Sunday. What is new: the attacks are now on the UAE's east coast, not just in the strait."
+      "New since yesterday: the Panama-flagged bulk carrier KEN G was hit by a projectile in the Gulf of Oman on 22 December. An Indian ship rescued 13 of its 23 crew. Qatar's LNG carrier Al Shamal was also struck, with no injuries, and a tanker was hit south of Basra on 23 December with minor damage.",
+      "On 23 December President Trump said he does not intend to strike Iran \"in the very near future\". Gulf News now counts at least nine tankers hit in this wave."
      ],
-     "soWhat": "Khor Fakkan and Fujairah were the UAE's safer east-coast routes; expect higher costs and delays there too.",
-     "source": "Seatrade Maritime News",
-     "date": "22 Dec",
-     "url": "https://www.seatrade-maritime.com/security/gaslog-lng-carrier-hit-off-khor-fakkan",
-     "image": "https://eu-images.contentstack.com/v3/assets/bltdcfe6aab5515629e/blt920b75b4c9d0b0d1/69e62032dae5c8e79b107a8c/Hormuz3-US-Central-Command.jpg?disable=upscale&width=1200&height=630&fit=crop&overlay=%2Fv3%2Fassets%2Fbltdcfe6aab5515629e%2Fblt1c2d9c482483c4ad%2F6a1fc26269f25104c9e16a0b%2F6a1fc26269f25104c9e16a0b%2FSM-News-overaly-logo.jpeg&overlay-width=432&overlay-height=166&overlay-align=right,bottom",
-     "imageCredit": "US Central Command via Seatrade Maritime News"
+     "soWhat": "No sign of a quick end: plan for war-risk costs and east-coast delays into January.",
+     "source": "Gulf News",
+     "date": "24 Dec",
+     "url": "https://gulfnews.com/uae/middle-east-war-trump-rules-out-immediate-iran-strikes-as-gulf-tankers-hit-1.500793324",
+     "image": "https://media.assettype.com/gulfnews%2F2026-12-23%2Fbthpspcv%2FHaPQfVOaQAAddgJ.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+     "imageCredit": "AP via Gulf News"
     },
     {
      "hot": true,
-     "headline": "Hormuz war-risk insurance rises to about 7% of a ship's value",
+     "headline": "Maersk moves Khor Fakkan cargo to Jebel Ali and keeps its Gulf emergency charges",
      "body": [
-      "War-risk premiums for Strait of Hormuz transits have risen to about 7% of hull value, from about 5% in recent weeks, according to McGill and Partners. That is about $7 million to insure a $100 million tanker. Rates have at times hit 10%.",
-      "Some no-claims bonuses have halved, from 50% to about 25%. Marsh's marine head said the latest attacks will \"create some more nervousness in the market\"."
+      "Maersk's Middle East update of 23 December says the final destination for selected Khor Fakkan shipments changes to Jebel Ali. It has paused some landside bookings, including UAE and Qatar cargo routed via Jeddah and Oman ports.",
+      "The emergency freight rate stays at $1,800 per 20ft, $3,000 per 40ft and $3,800 for reefer and dangerous goods boxes, plus $1,000 per box on ships through Hormuz. Storage after 14 days costs $25 per TEU per day."
      ],
-     "soWhat": "Carriers will pass this on; expect new or higher Gulf surcharges on sea freight.",
-     "source": "Claims Journal (Bloomberg)",
-     "date": "21 Dec",
-     "url": "https://www.claimsjournal.com/news/national/2026/12/21/341943.htm",
-     "image": "https://www.claimsjournal.com/app/uploads/2026/12/479526403.jpg",
-     "imageCredit": "Bloomberg via Claims Journal"
+     "soWhat": "Our customers' landed cost and transit plans change again; check which of our bookings are affected.",
+     "source": "Maersk",
+     "date": "23 Dec",
+     "url": "https://www.maersk.com/news/articles/2026/12/23/middle-east-operational-update-57"
     },
     {
-     "headline": "Tanker struck near Iraq's Basrah Oil Terminal; second ship found with suspected unexploded bomb",
+     "hot": false,
+     "headline": "New January surcharges on Gulf-to-US and India-to-Saudi sea lanes",
      "body": [
-      "UKMTO had a late report on Tuesday of a tanker hit on its starboard side near the Basrah Oil Terminal. No casualties or pollution were reported.",
-      "Separately, Iraq said the tanker Trident 9 was hit by a drone in Iraqi waters, and a suspected unexploded bomb was found on board."
+      "Maersk will add a $2,150 per container peak season surcharge from the UAE and other Middle East origins to the US and Canada west coast from 18 January. A $1,800 per container surcharge on cargo from India, Bangladesh, Sri Lanka, Nepal and the Maldives to Saudi Arabia starts on 10 January."
      ],
-     "soWhat": "The risk now covers the whole Gulf, from Basra to Khor Fakkan, not one choke point.",
-     "source": "Arab News (Reuters)",
-     "date": "22 Dec",
-     "url": "https://www.arabnews.com/middle-east/tanker-hit-near-iraqs-basrah-oil-terminal-ukmto-says-3017465",
-     "image": "https://assets.maestronewsroom.com/media/shared/wires/reuters/20261216/9fa73d4aebf1-2026-12-16T183504Z_1748592451_RC269PAAEHS4_RTRMADP_3_IRAN-CRISIS-IRAQ-TANKER.JPG",
-     "imageCredit": "Reuters via Arab News"
-    },
-    {
-     "headline": "Container rates hit a 2026 high, but oversupply looms next year",
-     "body": [
-      "The Shanghai Containerized Freight Index rose 2.6% on the week to 3,812.91 on 18 December, its fourth straight weekly gain. It is up 186% since the war began in late February.",
-      "Next year looks different. BIMCO expects container capacity to grow 6.5% to 7.5% while demand falls 1% to 3%. Xeneta sees spot rates about 30% below the Q3 2026 average."
-     ],
-     "soWhat": "Lock in short contracts now; carrier rates should soften during 2027.",
-     "source": "MoneyToday",
-     "date": "22 Dec",
-     "url": "https://www.mt.co.kr/en/industry/2026/12/22/2026122214264414503",
-     "image": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=752,fit=cover,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026122214264414503_1.jpg",
-     "imageCredit": "Newsis via MoneyToday"
+     "soWhat": "Sea quotes for January need updating now; air and sea-air become easier to sell on these lanes.",
+     "source": "Maersk",
+     "date": "21-23 Dec",
+     "url": "https://www.maersk.com/news/articles/2026/12/21/peak-season-surcharge-pss-m4w-indian-subcontinent-middle-east-to-us-canada-west-coast"
     }
    ]
   },
@@ -108,13 +91,13 @@
    "stories": [
     {
      "hot": true,
-     "headline": "Middle East air rates 67% above last year; Dubai-to-Europe volumes halve",
+     "headline": "Gulf-to-US air rates more than double as Dubai lift stays short",
      "body": [
-      "WorldACD data for 7 to 13 December show Middle East and South Asia rates up 67% year on year, the sharpest rise of any region. Rates to Europe are up 72%, and to the USA up 113%, with Dubai up 122%.",
-      "Volumes split. Tonnage to the USA is up 19% on the year, but to Europe it is down 8%, and Dubai's chargeable weight to Europe is down 51%. Regional capacity is still 7% below pre-crisis levels."
+      "What is new is the US lane detail in WorldACD's week 50 data. Rates from the Middle East and South Asia to the US are up 113% on last year, and from Dubai up 122%. Tonnage to the US is up 19% year on year.",
+      "Capacity from the region rose 2% in the week but is still 7% below pre-crisis levels. Globally, rates averaged $3.50 per kg."
      ],
-     "soWhat": "Air capacity out of Dubai is still tight and expensive; protect margins on US and Europe lanes.",
-     "source": "Asian Aviation (WorldACD)",
+     "soWhat": "US-bound express and freight can carry higher prices; make sure our buy rates keep up.",
+     "source": "Asian Aviation",
      "date": "22 Dec",
      "url": "https://asianaviation.com/posts/worldacd-air-cargo-peak-season-end-sees-volume-retreat-while-rates-inch-higher"
     }
@@ -122,36 +105,48 @@
   },
   {
    "name": "Domestic, e-commerce & costs",
-   "stories": []
+   "stories": [
+    {
+     "hot": false,
+     "headline": "Ajman cargo must now land at Khor Fakkan and clear in Sharjah; new empty-return charges",
+     "body": [
+      "A Gulftainer advisory, carried in Maersk's update, says shipments for Ajman must end at Khor Fakkan and clear customs in Sharjah from 15 December. Returning empties to the KAFEZ dry port costs $1,000 per 20ft and $1,200 per 40ft from 21 December; Ajman drop-off is $2,055 and $2,175."
+     ],
+     "soWhat": "More trucking and customs work inside the UAE: a chance for our freight and customs teams.",
+     "source": "Maersk",
+     "date": "23 Dec",
+     "url": "https://www.maersk.com/news/articles/2026/12/23/middle-east-operational-update-57"
+    }
+   ]
   }
  ],
  "competitors": [
   {
-   "name": "Emirates SkyCargo",
-   "headline": "Freighter network grows to 68 destinations, with new routes this week",
+   "name": "Maersk",
+   "headline": "Confirms Charlotte Maersk hit by debris off Khor Fakkan; adds new surcharges",
    "body": [
-    "Emirates SkyCargo now flies freighters to 68 destinations, up from just over 40 in March. It added 10 freighters in 2026 and runs 21 Boeing 777s.",
-    "New this month: Dubai–Casablanca–Paris from 17 Dec, Colombo from 19 Dec, Phnom Penh and Addis Ababa–Entebbe from 21 Dec, plus more Los Angeles, São Paulo and transpacific flights. Zhengzhou and more Chicago flights follow in early 2027."
+    "Maersk said its container ship Charlotte Maersk was hit by what it believes was debris while at anchor off Khor Fakkan on 22 December. Damage was superficial, the crew was unharmed and the ship moved south into the Gulf of Oman.",
+    "A day later it kept its Gulf emergency rates and announced January surcharges of $2,150 per box to the US west coast and $1,800 per box from South Asia to Saudi Arabia."
    ],
-   "soWhat": "More Dubai freighter capacity to buy for our air product, but also a stronger rival for direct shipper business.",
-   "source": "Cargo Newswire",
-   "date": "18 Dec",
-   "url": "https://cargonewswire.com/emirates-skycargo-scales-global-freighter-network-backed-by-expanding-fleet/",
-   "image": "https://cargonewswire.com/wp-content/uploads/2026/12/image-2026-12-18T114520.984.png",
-   "imageCredit": "Cargo Newswire"
+   "soWhat": "Ocean rates keep rising; customers will look for steadier door-to-door options and clear price guidance.",
+   "source": "Reuters via Global Banking & Finance Review",
+   "date": "22 Dec",
+   "url": "https://www.globalbankingandfinance.com/maersk-container-ship-hit-debris-off-uae/",
+   "image": "https://www.globalbankingandfinance.com/i/cloud-82f9e95b-39d7-41b0-9267-06a88230dc2c/width=1200,height=630,quality=80,format=auto,fit=cover/",
+   "imageCredit": "Global Banking & Finance Review"
   },
   {
-   "name": "AD Ports Group",
-   "headline": "Delisted from the Abu Dhabi exchange after ADQ takes full ownership",
+   "name": "Emirates SkyCargo",
+   "headline": "New freighter routes now flying, including Paris and two African cities",
    "body": [
-    "AD Ports Group left the Abu Dhabi Securities Exchange on 16 December, after ADQ completed its compulsory purchase of all remaining shares."
+    "New since yesterday: the routes are now live. Dubai-Casablanca-Paris started on 18 December, Addis Ababa and Entebbe on 21 December, and a second weekly Los Angeles flight on 18 December. The network is now 68 destinations, up from about 40 in March, with 21 777 freighters."
    ],
-   "soWhat": "A fully state-owned AD Ports can invest in logistics without public market pressure; watch its freight and contract logistics pricing.",
-   "source": "Gulf Business",
-   "date": "16 Dec",
-   "url": "https://gulfbusiness.com/en/2026/news/ad-ports-group-delists-from-abu-dhabi-securities-exchange-following-adq-acquisition/",
-   "image": "https://media.gulfbusiness.com/2026/12/AD-Ports-Group-1024x575.webp",
-   "imageCredit": "Gulf Business"
+   "soWhat": "More belly-free lift to Africa and the US from Dubai: buy space before peak rates return.",
+   "source": "Air Journal",
+   "date": "20 Dec",
+   "url": "https://www.air-journal.fr/en/2026-12-20-air-freight-emirates-skycargo-serves-68-destinations-an-increase-of-more-than-60-per-cent-by-2026-with-a-new-route-to-paris-5284880.html",
+   "image": "https://www.air-journal.fr/wp-content/uploads/air-journal-fret-cargo-boeing-777-f-source-emirates-SkyCargo.jpg",
+   "imageCredit": "Emirates SkyCargo via Air Journal"
   },
   {
    "name": "Aramex (baseline)",
@@ -159,7 +154,7 @@
    "body": [
     "Group CEO Amadou Diallo said Aramex will invest $500 million in logistics platforms as it grows in GCC and African markets. It will start operations in eight more African countries from January 2027, and in Nigeria aims to go from six cities to 31 states."
    ],
-   "soWhat": "Our own growth story; Gulf disruption makes Africa and intra-GCC lanes more important.",
+   "soWhat": "Our own growth story; new SkyCargo Africa routes support it.",
    "source": "Nairametrics",
    "date": "15 Dec",
    "url": "https://nairametrics.com/2026/12/15/aramex-plans-500-million-investment-targets-expansion-into-31-nigerian-states/",
@@ -169,114 +164,105 @@
  ],
  "opportunities": [
   {
-   "title": "Air to the USA",
-   "text": "Middle East to US air tonnage is up 19% on the year. Push export air to US lanes where we can secure space."
+   "title": "US air lane",
+   "text": "Dubai-to-US rates are up 122% and tonnage up 19%. Demand is there and margins can hold."
   },
   {
-   "title": "Buy new SkyCargo capacity",
-   "text": "Emirates SkyCargo has added routes to Paris, Colombo, Phnom Penh, Addis Ababa and Entebbe this week. Negotiate block space for Aramex air freight."
+   "title": "Sea-air to the US",
+   "text": "A $2,150 ocean surcharge to the US west coast from 18 January makes sea-air and air more competitive for urgent cargo."
   },
   {
-   "title": "Short sea contracts",
-   "text": "Container rates are at a 2026 high but forecast to fall about 30% next year. Offer shippers short contracts or index-linked rates now."
+   "title": "Inland UAE moves",
+   "text": "Ajman cargo now lands at Khor Fakkan and clears in Sharjah, and some Khor Fakkan cargo ends at Jebel Ali. Customers need trucking and customs help."
   },
   {
-   "title": "Safe-routing advice",
-   "text": "Shippers now face risk from Basra to Khor Fakkan. Sell routing advice and land options as a paid service to key accounts."
+   "title": "South Asia to Saudi",
+   "text": "A $1,800 ocean surcharge from 10 January on India-to-Saudi cargo opens room for our freight and cross-border road offers."
   },
   {
-   "title": "Africa lanes",
-   "text": "Our eight new African markets from January give exporters options away from the Gulf. Start pre-selling Dubai–Africa lanes."
+   "title": "Africa lift",
+   "text": "New SkyCargo freighters to Addis Ababa and Entebbe fit our African expansion plans."
   }
  ],
  "watchouts": [
   {
-   "title": "East-coast ports hit",
-   "text": "Ships were struck inside the Fujairah anchorage. Khor Fakkan and Fujairah routings may face delays, higher insurance and carrier surcharges."
+   "title": "No ceasefire in sight",
+   "text": "Attacks continue and the US says there is no rush to act. Costs and delays may run well into January."
   },
   {
-   "title": "Insurance costs",
-   "text": "War-risk premiums are about 7% of hull value and have hit 10%. Expect carriers to add or raise Gulf surcharges at short notice."
+   "title": "Storage and drop-off fees",
+   "text": "$25 per TEU per day after 14 days, and up to $2,175 to return an empty in Ajman. These can land on our invoices."
   },
   {
-   "title": "Dubai to Europe air",
-   "text": "Dubai's chargeable weight to Europe is down 51% on the year. Check our Europe air volumes and fixed costs on those lanes."
+   "title": "Booking pauses",
+   "text": "Maersk has paused some UAE and Qatar landside bookings via Jeddah and Oman. Check any customer flows that rely on them."
   },
   {
-   "title": "Rate fall in 2027",
-   "text": "Analysts see container oversupply next year. Long fixed-buy commitments made now could leave us above market."
+   "title": "Thin air capacity",
+   "text": "Lift from the region is still 7% below pre-crisis levels, so buy rates can jump fast."
+  },
+  {
+   "title": "January fuel price",
+   "text": "The UAE sets January fuel prices around 31 December. Brent swung 13% up and 3% down in a week."
   }
  ],
  "moves": [
   {
-   "title": "Review east-coast routings",
-   "text": "List all shipments moving via Khor Fakkan and Fujairah this week. Tell customers about possible delays and agree contingency routes.",
-   "team": "Freight · Key accounts"
-  },
-  {
-   "title": "Prepare a war-risk pass-through",
-   "text": "Draft a surcharge rule that passes carrier war-risk fees straight to customers, with a clear trigger and notice period.",
+   "title": "Raise US air sell rates",
+   "text": "Check Dubai-to-US express and freight tariffs against the 122% market rise, and update spot quotes.",
    "team": "Pricing"
   },
   {
-   "title": "Reprice US and Europe air",
-   "text": "Check our Dubai export air rates against the +113% (USA) and +72% (Europe) market moves. Close any gaps on spot quotes.",
+   "title": "Update January sea quotes",
+   "text": "Build Maersk's new $2,150 US and $1,800 South Asia-to-Saudi surcharges into quotes valid after 10 January.",
+   "team": "Freight · Key accounts"
+  },
+  {
+   "title": "Map Khor Fakkan and Ajman changes",
+   "text": "List customer shipments affected by the Jebel Ali and Sharjah clearance changes and offer trucking and customs.",
+   "team": "Freight · Key accounts"
+  },
+  {
+   "title": "Audit storage and empty-return charges",
+   "text": "Make sure the new KAFEZ and Ajman drop-off fees and $25 per day storage are passed on, not absorbed.",
+   "team": "Pricing"
+  },
+  {
+   "title": "Pitch sea-air to US shippers",
+   "text": "Target UAE exporters to the US west coast before the 18 January ocean surcharge.",
    "team": "Express · Air"
   },
   {
-   "title": "Talk to Emirates SkyCargo",
-   "text": "Ask for block space on the new Paris, Colombo, Phnom Penh, Addis Ababa and Entebbe routes for Q1.",
-   "team": "Freight · Air procurement"
-  },
-  {
-   "title": "Keep sea contracts short",
-   "text": "Avoid 12-month fixed sea buys. Offer customers 3-month or index-linked deals.",
-   "team": "Freight · Ocean"
+   "title": "Book Africa freighter space",
+   "text": "Talk to Emirates SkyCargo about Addis Ababa and Entebbe space for our new African operations.",
+   "team": "Express · Air"
   }
  ],
  "note": "Read from today's news. Check against our own numbers before acting.",
  "sources": [
   {
-   "title": "Gaslog LNG carrier among ships hit across gulf",
-   "publication": "Seatrade Maritime News",
-   "date": "22 Dec 2026",
-   "url": "https://www.seatrade-maritime.com/security/gaslog-lng-carrier-hit-off-khor-fakkan"
+   "title": "Middle East War: Trump rules out immediate Iran strikes as Gulf tankers hit",
+   "publication": "Gulf News",
+   "date": "24 Dec 2026",
+   "url": "https://gulfnews.com/uae/middle-east-war-trump-rules-out-immediate-iran-strikes-as-gulf-tankers-hit-1.500793324"
   },
   {
-   "title": "LNG tanker and cargo ship struck near Khor Fakkan",
-   "publication": "SAFETY4SEA",
-   "date": "22 Dec 2026",
-   "url": "https://safety4sea.com/lng-tanker-and-cargo-ship-struck-near-khor-fakkan/"
-  },
-  {
-   "title": "LNG tanker set ablaze as fresh attacks rock Middle East shipping",
-   "publication": "gCaptain",
-   "date": "22 Dec 2026",
-   "url": "https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping/"
-  },
-  {
-   "title": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks",
-   "publication": "Claims Journal (Bloomberg)",
-   "date": "21 Dec 2026",
-   "url": "https://www.claimsjournal.com/news/national/2026/12/21/341943.htm"
-  },
-  {
-   "title": "Tanker hit near Iraq's Basrah oil terminal, UKMTO says",
-   "publication": "Arab News (Reuters)",
-   "date": "22 Dec 2026",
-   "url": "https://www.arabnews.com/middle-east/tanker-hit-near-iraqs-basrah-oil-terminal-ukmto-says-3017465"
-  },
-  {
-   "title": "UKMTO confirms strike on tanker near Basra terminal",
-   "publication": "TAFS",
+   "title": "Middle East Operational Update 57",
+   "publication": "Maersk",
    "date": "23 Dec 2026",
-   "url": "https://tafs.uz/en/2026/12/23/ukmto-confirms-strike-on-tanker-near-basra-terminal"
+   "url": "https://www.maersk.com/news/articles/2026/12/23/middle-east-operational-update-57"
   },
   {
-   "title": "Container shipping rates hit yearly high, but oversupply looms next year",
-   "publication": "MoneyToday",
-   "date": "22 Dec 2026",
-   "url": "https://www.mt.co.kr/en/industry/2026/12/22/2026122214264414503"
+   "title": "Peak Season Surcharge: India, Bangladesh, Sri Lanka, Nepal, Maldives to Saudi Arabia",
+   "publication": "Maersk",
+   "date": "23 Dec 2026",
+   "url": "https://www.maersk.com/news/articles/2026/12/23/pss-for-the-scope-india-bangladesh-sri-lanka-nepal-maldives-to-saudi-arabia"
+  },
+  {
+   "title": "Peak Season Surcharge (PSS) M4W: Indian Subcontinent & Middle East to US & Canada West Coast",
+   "publication": "Maersk",
+   "date": "21 Dec 2026",
+   "url": "https://www.maersk.com/news/articles/2026/12/21/peak-season-surcharge-pss-m4w-indian-subcontinent-middle-east-to-us-canada-west-coast"
   },
   {
    "title": "WorldACD: Air cargo peak season end sees volume retreat while rates inch higher",
@@ -285,22 +271,28 @@
    "url": "https://asianaviation.com/posts/worldacd-air-cargo-peak-season-end-sees-volume-retreat-while-rates-inch-higher"
   },
   {
-   "title": "Emirates SkyCargo scales global freighter network backed by expanding fleet",
-   "publication": "Cargo Newswire",
-   "date": "18 Dec 2026",
-   "url": "https://cargonewswire.com/emirates-skycargo-scales-global-freighter-network-backed-by-expanding-fleet/"
-  },
-  {
-   "title": "Emirates SkyCargo expands freighter network to 68 destinations",
-   "publication": "The Business Standard",
+   "title": "Maersk says container ship hit by debris off UAE",
+   "publication": "Global Banking & Finance Review (Reuters)",
    "date": "22 Dec 2026",
-   "url": "https://www.tbsnews.net/economy/corporates/emirates-skycargo-expands-freighter-network-68-destinations-1639771"
+   "url": "https://www.globalbankingandfinance.com/maersk-container-ship-hit-debris-off-uae/"
   },
   {
-   "title": "AD Ports Group delists from Abu Dhabi Securities Exchange following ADQ acquisition",
-   "publication": "Gulf Business",
+   "title": "Crude cools on words, not hulls",
+   "publication": "Hawksmoor on Markets",
+   "date": "23 Dec 2026",
+   "url": "https://hawksmoorcapital.substack.com/p/daily-standup-dec-23"
+  },
+  {
+   "title": "Strait of Hormuz Update: December 2026",
+   "publication": "TI Insight",
    "date": "16 Dec 2026",
-   "url": "https://gulfbusiness.com/en/2026/news/ad-ports-group-delists-from-abu-dhabi-securities-exchange-following-adq-acquisition/"
+   "url": "https://ti-insight.com/briefs/strait-of-hormuz-update-december-2026/"
+  },
+  {
+   "title": "Emirates SkyCargo serves 68 destinations, with a new route to Paris",
+   "publication": "Air Journal",
+   "date": "20 Dec 2026",
+   "url": "https://www.air-journal.fr/en/2026-12-20-air-freight-emirates-skycargo-serves-68-destinations-an-increase-of-more-than-60-per-cent-by-2026-with-a-new-route-to-paris-5284880.html"
   },
   {
    "title": "Aramex plans $500 million investment, targets expansion into 31 Nigerian states",
