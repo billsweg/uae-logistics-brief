@@ -1,45 +1,45 @@
 {
  "app": "uae-brief",
  "v": 2,
- "isoDate": "2026-12-24",
- "date": "Thursday 24 December 2026",
+ "isoDate": "2026-12-25",
+ "date": "Friday 25 December 2026",
  "title": "UAE Logistics Brief",
- "lede": "Ships are still being hit around the Gulf, with a bulk carrier in the Gulf of Oman and a tanker near Basra the latest, while President Trump says there is \"no rush\" to strike Iran. Maersk has reset its Gulf playbook: Khor Fakkan cargo now ends at Jebel Ali, its emergency charges stay, and new surcharges from the Gulf to the US and from India to Saudi Arabia start in January.",
+ "lede": "Attacks have moved down Oman's coast: a tanker off Sohar was hit with two sailors missing, a tug off Shinas was struck, and an LNG carrier was hit near Fujairah. Hormuz crossings fell 41% last week, Jebel Ali is taking ad-hoc calls only for Hapag-Lloyd, and Sohar berths are backed up six to eight days.",
  "gauges": [
   {
-   "value": "9+",
-   "label": "Tankers hit in the region in the latest wave",
-   "note": "Gulf News live blog gives \"at least nine\"; a bulk carrier was also hit. Updated 24 Dec",
+   "value": "126",
+   "label": "Ships through Hormuz last week",
+   "note": "Down 41.4% from 215 the week before, before the latest attacks. Kpler and MarineTraffic via The National, 24 Dec",
+   "tone": "bad"
+  },
+  {
+   "value": "6–8 days",
+   "label": "Berth delays at Sohar, Oman",
+   "note": "Salalah yard at 70%, Jeddah at 67%. Hapag-Lloyd week 52 update, 23 Dec",
    "tone": "bad"
   },
   {
    "value": "$1,800",
    "label": "Maersk emergency freight per 20ft box, Gulf",
-   "note": "$3,000 per 40ft; plus $1,000 per box through Hormuz. Maersk update 57, 23 Dec",
+   "note": "Still the latest: $3,000 per 40ft, plus $1,000 per box through Hormuz. Maersk update 57, 23 Dec",
    "tone": "bad"
   },
   {
    "value": "+122%",
    "label": "Dubai-to-US air rates, year on year",
-   "note": "Middle East to US +113%; tonnage to US +19%. WorldACD week 50 (Asian Aviation, 22 Dec)",
+   "note": "Still the latest lane figure. WorldACD week 50 (Asian Aviation, 22 Dec)",
    "tone": "bad"
   },
   {
    "value": "$88.49",
    "label": "Brent crude per barrel, 23 Dec",
-   "note": "Down 3.1% on the day, after a five-day 13% rally. Hawksmoor on Markets",
+   "note": "Down 3.1% on the day after touching $94 on 22 Dec. Hawksmoor on Markets; OilPrice.com",
    "tone": "neutral"
-  },
-  {
-   "value": "163",
-   "label": "Attacks on shipping since 28 February",
-   "note": "IMO count, with 27 seafarers killed. TI Insight, 16 Dec",
-   "tone": "bad"
   },
   {
    "value": "AED 4.24",
    "label": "UAE diesel per litre, December",
-   "note": "Still the latest price. January price due around 31 Dec (YallaMotor)",
+   "note": "Still the latest. January price due around 31 Dec (YallaMotor)",
    "tone": "good"
   }
  ],
@@ -49,40 +49,31 @@
    "stories": [
     {
      "hot": true,
-     "headline": "More ships hit as Trump says there is \"no rush\" to strike Iran",
+     "headline": "Attacks spread to Oman's coast: tanker hit off Sohar, two sailors missing",
      "body": [
-      "New since yesterday: the Panama-flagged bulk carrier KEN G was hit by a projectile in the Gulf of Oman on 22 December. An Indian ship rescued 13 of its 23 crew. Qatar's LNG carrier Al Shamal was also struck, with no injuries, and a tanker was hit south of Basra on 23 December with minor damage.",
-      "On 23 December President Trump said he does not intend to strike Iran \"in the very near future\". Gulf News now counts at least nine tankers hit in this wave."
+      "New since yesterday: on 24 December a projectile hit the Nicaragua-flagged tanker MT Al Tarf at anchor about 22 nautical miles north of Sohar. India says three Indian crew were injured and two are missing; Oman's coastguard is searching. Off Shinas, a tug attached to another tanker was hit, with all crew safe, and a tanker reported an attack north-east of Khasab during a Hormuz transit.",
+      "Earlier in the week the LNG carrier GasLog Greece was hit near Fujairah, and Iraq says three tankers were struck by drones south of Basra. The UAE condemned the attacks as a \"grave threat\" to shipping. Hormuz crossings fell to 126 last week from 215."
      ],
-     "soWhat": "No sign of a quick end: plan for war-risk costs and east-coast delays into January.",
-     "source": "Gulf News",
+     "soWhat": "The risk now covers the Oman and Fujairah anchorages that cargo was using to avoid Hormuz. Expect higher war-risk costs and slower east-coast moves.",
+     "source": "The National",
      "date": "24 Dec",
-     "url": "https://gulfnews.com/uae/middle-east-war-trump-rules-out-immediate-iran-strikes-as-gulf-tankers-hit-1.500793324",
-     "image": "https://media.assettype.com/gulfnews%2F2026-12-23%2Fbthpspcv%2FHaPQfVOaQAAddgJ.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-     "imageCredit": "AP via Gulf News"
+     "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/",
+     "image": "https://www.thenationalnews.com/resizer/v2/ANS5YBMBTHK7JBHVB5T43FZEIY.jpg?auth=3e79797cc0b10f63c93318201095df10e8943fece6c1c6d507e3b9ae2b965ad3&focal=2858%2C1638&width=1200&height=630",
+     "imageCredit": "Reuters via The National"
     },
     {
      "hot": true,
-     "headline": "Maersk moves Khor Fakkan cargo to Jebel Ali and keeps its Gulf emergency charges",
+     "headline": "Jebel Ali takes ad-hoc calls only for Hapag-Lloyd; Sohar berths backed up a week",
      "body": [
-      "Maersk's Middle East update of 23 December says the final destination for selected Khor Fakkan shipments changes to Jebel Ali. It has paused some landside bookings, including UAE and Qatar cargo routed via Jeddah and Oman ports.",
-      "The emergency freight rate stays at $1,800 per 20ft, $3,000 per 40ft and $3,800 for reefer and dangerous goods boxes, plus $1,000 per box on ships through Hormuz. Storage after 14 days costs $25 per TEU per day."
+      "Hapag-Lloyd's week 52 update, dated 23 December, lists Jebel Ali as \"ad-hoc vessels only\". Sohar has berth delays of six to eight days and Salalah's yard is at 70% with 12-hour waits. Jeddah's yard is at 67% and reefer capacity at 54%.",
+      "Bookings to the UAE and other Gulf countries cannot be amended in advance; customers must cancel and rebook to move vessels."
      ],
-     "soWhat": "Our customers' landed cost and transit plans change again; check which of our bookings are affected.",
-     "source": "Maersk",
+     "soWhat": "Oman is no longer a fast bypass. Recheck transit promises for cargo routed via Sohar and Salalah.",
+     "source": "Hapag-Lloyd",
      "date": "23 Dec",
-     "url": "https://www.maersk.com/news/articles/2026/12/23/middle-east-operational-update-57"
-    },
-    {
-     "hot": false,
-     "headline": "New January surcharges on Gulf-to-US and India-to-Saudi sea lanes",
-     "body": [
-      "Maersk will add a $2,150 per container peak season surcharge from the UAE and other Middle East origins to the US and Canada west coast from 18 January. A $1,800 per container surcharge on cargo from India, Bangladesh, Sri Lanka, Nepal and the Maldives to Saudi Arabia starts on 10 January."
-     ],
-     "soWhat": "Sea quotes for January need updating now; air and sea-air become easier to sell on these lanes.",
-     "source": "Maersk",
-     "date": "21-23 Dec",
-     "url": "https://www.maersk.com/news/articles/2026/12/21/peak-season-surcharge-pss-m4w-indian-subcontinent-middle-east-to-us-canada-west-coast"
+     "url": "https://www.hapag-lloyd.com/en/services-information/operational-updates/updates/2026/12/ops-update-middle-east-week52.html",
+     "image": "https://www.hapag-lloyd.com/content/dam/website/images/press_and_media/MIddle_East_new.jpg.image.img.transform/opengraphimage/a-1778658789000.jpg/MIddle_East_new.jpg",
+     "imageCredit": "Hapag-Lloyd"
     }
    ]
   },
@@ -90,161 +81,140 @@
    "name": "Air & express",
    "stories": [
     {
-     "hot": true,
-     "headline": "Gulf-to-US air rates more than double as Dubai lift stays short",
+     "hot": false,
+     "headline": "IndiGo keeps Riyadh flights suspended to mid-January as Saudi skies stay tense",
      "body": [
-      "What is new is the US lane detail in WorldACD's week 50 data. Rates from the Middle East and South Asia to the US are up 113% on last year, and from Dubai up 122%. Tonnage to the US is up 19% year on year.",
-      "Capacity from the region rose 2% in the week but is still 7% below pre-crisis levels. Globally, rates averaged $3.50 per kg."
+      "IndiGo has extended its Riyadh suspension to 15 January 2027; Dammam flights resume on 7 January, while Jeddah and Madinah continue. Saudi Arabia intercepted four Houthi drones heading for the Riyadh region late on 23 December."
      ],
-     "soWhat": "US-bound express and freight can carry higher prices; make sure our buy rates keep up.",
-     "source": "Asian Aviation",
-     "date": "22 Dec",
-     "url": "https://asianaviation.com/posts/worldacd-air-cargo-peak-season-end-sees-volume-retreat-while-rates-inch-higher"
+     "soWhat": "Less belly space between India and central Saudi Arabia: a gap our Dubai hub and road links can fill.",
+     "source": "Gulf News",
+     "date": "25 Dec",
+     "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
     }
    ]
   },
   {
    "name": "Domestic, e-commerce & costs",
-   "stories": [
-    {
-     "hot": false,
-     "headline": "Ajman cargo must now land at Khor Fakkan and clear in Sharjah; new empty-return charges",
-     "body": [
-      "A Gulftainer advisory, carried in Maersk's update, says shipments for Ajman must end at Khor Fakkan and clear customs in Sharjah from 15 December. Returning empties to the KAFEZ dry port costs $1,000 per 20ft and $1,200 per 40ft from 21 December; Ajman drop-off is $2,055 and $2,175."
-     ],
-     "soWhat": "More trucking and customs work inside the UAE: a chance for our freight and customs teams.",
-     "source": "Maersk",
-     "date": "23 Dec",
-     "url": "https://www.maersk.com/news/articles/2026/12/23/middle-east-operational-update-57"
-    }
-   ]
+   "stories": []
   }
  ],
  "competitors": [
   {
-   "name": "Maersk",
-   "headline": "Confirms Charlotte Maersk hit by debris off Khor Fakkan; adds new surcharges",
-   "body": [
-    "Maersk said its container ship Charlotte Maersk was hit by what it believes was debris while at anchor off Khor Fakkan on 22 December. Damage was superficial, the crew was unharmed and the ship moved south into the Gulf of Oman.",
-    "A day later it kept its Gulf emergency rates and announced January surcharges of $2,150 per box to the US west coast and $1,800 per box from South Asia to Saudi Arabia."
-   ],
-   "soWhat": "Ocean rates keep rising; customers will look for steadier door-to-door options and clear price guidance.",
-   "source": "Reuters via Global Banking & Finance Review",
-   "date": "22 Dec",
-   "url": "https://www.globalbankingandfinance.com/maersk-container-ship-hit-debris-off-uae/",
-   "image": "https://www.globalbankingandfinance.com/i/cloud-82f9e95b-39d7-41b0-9267-06a88230dc2c/width=1200,height=630,quality=80,format=auto,fit=cover/",
-   "imageCredit": "Global Banking & Finance Review"
-  },
-  {
-   "name": "Emirates SkyCargo",
-   "headline": "New freighter routes now flying, including Paris and two African cities",
-   "body": [
-    "New since yesterday: the routes are now live. Dubai-Casablanca-Paris started on 18 December, Addis Ababa and Entebbe on 21 December, and a second weekly Los Angeles flight on 18 December. The network is now 68 destinations, up from about 40 in March, with 21 777 freighters."
-   ],
-   "soWhat": "More belly-free lift to Africa and the US from Dubai: buy space before peak rates return.",
-   "source": "Air Journal",
-   "date": "20 Dec",
-   "url": "https://www.air-journal.fr/en/2026-12-20-air-freight-emirates-skycargo-serves-68-destinations-an-increase-of-more-than-60-per-cent-by-2026-with-a-new-route-to-paris-5284880.html",
-   "image": "https://www.air-journal.fr/wp-content/uploads/air-journal-fret-cargo-boeing-777-f-source-emirates-SkyCargo.jpg",
-   "imageCredit": "Emirates SkyCargo via Air Journal"
-  },
-  {
    "name": "Aramex (baseline)",
-   "headline": "Plans $500 million for logistics platforms across the GCC and Africa",
+   "headline": "Signs MoU with Nippon Express on Japan–Middle East trade",
    "body": [
-    "Group CEO Amadou Diallo said Aramex will invest $500 million in logistics platforms as it grows in GCC and African markets. It will start operations in eight more African countries from January 2027, and in Nigeria aims to go from six cities to 31 states."
+    "Aramex and Nippon Express Holdings signed a memorandum of understanding on 23 December to grow business between Japan and the Middle East and Africa. They will also look at Southeast Asia, Oceania and Europe, and set up a working group to pick target markets.",
+    "Group CEO Amadou Diallo called it \"an important step in identifying new commercial opportunities\"."
    ],
-   "soWhat": "Our own growth story; new SkyCargo Africa routes support it.",
-   "source": "Nairametrics",
-   "date": "15 Dec",
-   "url": "https://nairametrics.com/2026/12/15/aramex-plans-500-million-investment-targets-expansion-into-31-nigerian-states/",
-   "image": "https://cdn.nairametrics.com/wp-content/uploads/2026/12/Amadou-Diallo-scaled.png",
-   "imageCredit": "Nairametrics"
+   "soWhat": "A new inbound lane to sell: Japanese shippers into the GCC and Africa.",
+   "source": "Air Cargo News",
+   "date": "23 Dec",
+   "url": "https://www.aircargonews.net/freight-forwarder/2026/12/nippon-express-and-aramex-to-partner-on-japan-middle-east-trade/",
+   "image": "https://www.aircargonews.net/wp-content/uploads/2026/12/Aramex-Nippon-Express-partnership.jpg",
+   "imageCredit": "Nippon Express via Air Cargo News"
+  },
+  {
+   "name": "FedEx",
+   "headline": "Partners with DIFC's Ignyte to run an AI start-up challenge in Dubai",
+   "body": [
+    "FedEx signed an agreement on 22 December with Ignyte, Dubai's start-up platform under DIFC. It will run a challenge for AI, fintech and analytics start-ups on customer intelligence, risk assessment and decision-making, plus sessions on cross-border trade for founders."
+   ],
+   "soWhat": "FedEx is building ties with Dubai's start-up base, a growing SME shipping segment we should court too.",
+   "source": "FedEx Newsroom",
+   "date": "22 Dec",
+   "url": "https://newsroom.fedex.com/newsroom/meisa-english/fedex-and-ignyte-sign-an-agreement-to-advance-ai-innovation-through-dubais-start-up-ecosystem",
+   "image": "https://fedex-dims.brightspotgocdn.com/dims4/default/7596999/2147483647/strip/true/crop/3431x1930+0+52/resize/1440x810!/quality/90/?url=https%3A%2F%2Ffedex-static.brightspotgocdn.com%2F39%2Fcd%2Fbd6bcdaa4dc68003d451ac96ac67%2Ffedex-and-ignyte-sign-an-agreement-for-newsroom.png",
+   "imageCredit": "FedEx"
   }
  ],
  "opportunities": [
   {
-   "title": "US air lane",
-   "text": "Dubai-to-US rates are up 122% and tonnage up 19%. Demand is there and margins can hold."
+   "title": "Japan inbound",
+   "text": "The Nippon Express MoU opens a route to Japanese shippers moving goods into the GCC and Africa."
   },
   {
-   "title": "Sea-air to the US",
-   "text": "A $2,150 ocean surcharge to the US west coast from 18 January makes sea-air and air more competitive for urgent cargo."
+   "title": "Inland moves from the west coast",
+   "text": "With Oman ports congested and east-coast anchorages hit, more cargo needs trucking from Jebel Ali and Jeddah."
   },
   {
-   "title": "Inland UAE moves",
-   "text": "Ajman cargo now lands at Khor Fakkan and clears in Sharjah, and some Khor Fakkan cargo ends at Jebel Ali. Customers need trucking and customs help."
+   "title": "India–Saudi lift",
+   "text": "IndiGo's Riyadh pause to 15 January leaves a gap for Dubai-routed air and road to central Saudi Arabia."
   },
   {
-   "title": "South Asia to Saudi",
-   "text": "A $1,800 ocean surcharge from 10 January on India-to-Saudi cargo opens room for our freight and cross-border road offers."
-  },
-  {
-   "title": "Africa lift",
-   "text": "New SkyCargo freighters to Addis Ababa and Entebbe fit our African expansion plans."
+   "title": "Dubai start-ups",
+   "text": "FedEx is courting DIFC start-ups. Their cross-border shipping is up for grabs."
   }
  ],
  "watchouts": [
   {
-   "title": "No ceasefire in sight",
-   "text": "Attacks continue and the US says there is no rush to act. Costs and delays may run well into January."
+   "title": "Oman bypass at risk",
+   "text": "Attacks off Sohar and Shinas hit the anchorages used to avoid Hormuz. War-risk cover may rise again."
   },
   {
-   "title": "Storage and drop-off fees",
-   "text": "$25 per TEU per day after 14 days, and up to $2,175 to return an empty in Ajman. These can land on our invoices."
+   "title": "Port congestion",
+   "text": "Sohar berths are six to eight days late and Salalah and Jeddah yards are filling. Delays can land on our customers' promises."
   },
   {
-   "title": "Booking pauses",
-   "text": "Maersk has paused some UAE and Qatar landside bookings via Jeddah and Oman. Check any customer flows that rely on them."
-  },
-  {
-   "title": "Thin air capacity",
-   "text": "Lift from the region is still 7% below pre-crisis levels, so buy rates can jump fast."
+   "title": "No booking changes",
+   "text": "Hapag-Lloyd will not amend Gulf bookings in advance. Any change means cancel and rebook."
   },
   {
    "title": "January fuel price",
-   "text": "The UAE sets January fuel prices around 31 December. Brent swung 13% up and 3% down in a week."
+   "text": "The UAE sets January fuel prices around 31 December, and Brent swung between $88 and $94 this week."
   }
  ],
  "moves": [
   {
-   "title": "Raise US air sell rates",
-   "text": "Check Dubai-to-US express and freight tariffs against the 122% market rise, and update spot quotes.",
-   "team": "Pricing"
-  },
-  {
-   "title": "Update January sea quotes",
-   "text": "Build Maersk's new $2,150 US and $1,800 South Asia-to-Saudi surcharges into quotes valid after 10 January.",
+   "title": "Reroute Oman-bound flows",
+   "text": "List customer shipments going via Sohar, Salalah, Shinas or Fujairah and offer Jebel Ali or Jeddah plus trucking.",
    "team": "Freight · Key accounts"
   },
   {
-   "title": "Map Khor Fakkan and Ajman changes",
-   "text": "List customer shipments affected by the Jebel Ali and Sharjah clearance changes and offer trucking and customs.",
+   "title": "Reset transit times",
+   "text": "Add the six-to-eight-day Sohar delay to quoted transit times and warn affected customers before they ask.",
    "team": "Freight · Key accounts"
   },
   {
-   "title": "Audit storage and empty-return charges",
-   "text": "Make sure the new KAFEZ and Ajman drop-off fees and $25 per day storage are passed on, not absorbed.",
+   "title": "Check war-risk pass-through",
+   "text": "Make sure any new war-risk or emergency charges from carriers are passed on, not absorbed.",
    "team": "Pricing"
   },
   {
-   "title": "Pitch sea-air to US shippers",
-   "text": "Target UAE exporters to the US west coast before the 18 January ocean surcharge.",
-   "team": "Express · Air"
+   "title": "Build a Japan lane offer",
+   "text": "Draft a Japan-to-GCC rate card with Nippon Express for the new working group.",
+   "team": "Freight · Key accounts"
   },
   {
-   "title": "Book Africa freighter space",
-   "text": "Talk to Emirates SkyCargo about Addis Ababa and Entebbe space for our new African operations.",
+   "title": "Pitch India–Riyadh capacity",
+   "text": "Offer Dubai-routed air plus road to Riyadh while IndiGo stays out until 15 January.",
    "team": "Express · Air"
   }
  ],
- "note": "Read from today's news. Check against our own numbers before acting.",
+ "note": "Read from today's news. Christmas Day is quiet, so this edition is shorter. Check against our own numbers before acting.",
  "sources": [
   {
-   "title": "Middle East War: Trump rules out immediate Iran strikes as Gulf tankers hit",
-   "publication": "Gulf News",
+   "title": "Iran steps up attacks on shipping in and around Gulf as year draws to close",
+   "publication": "The National",
    "date": "24 Dec 2026",
-   "url": "https://gulfnews.com/uae/middle-east-war-trump-rules-out-immediate-iran-strikes-as-gulf-tankers-hit-1.500793324"
+   "url": "https://www.thenationalnews.com/news/gulf/2026/12/24/iran-steps-up-attacks-on-shipping-in-and-around-gulf-as-year-draws-to-close/"
+  },
+  {
+   "title": "Three Indian sailors injured in attack on tanker off Oman",
+   "publication": "The National",
+   "date": "24 Dec 2026",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/24/three-indian-sailors-injured-in-attack-on-tanker-off-oman/"
+  },
+  {
+   "title": "Middle East war: Oman tanker attack causes multiple casualties, UAE condemns Iran",
+   "publication": "Gulf News",
+   "date": "25 Dec 2026",
+   "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
+  },
+  {
+   "title": "Week 52 – Middle East Operational Update",
+   "publication": "Hapag-Lloyd",
+   "date": "23 Dec 2026",
+   "url": "https://www.hapag-lloyd.com/en/services-information/operational-updates/updates/2026/12/ops-update-middle-east-week52.html"
   },
   {
    "title": "Middle East Operational Update 57",
@@ -253,28 +223,10 @@
    "url": "https://www.maersk.com/news/articles/2026/12/23/middle-east-operational-update-57"
   },
   {
-   "title": "Peak Season Surcharge: India, Bangladesh, Sri Lanka, Nepal, Maldives to Saudi Arabia",
-   "publication": "Maersk",
-   "date": "23 Dec 2026",
-   "url": "https://www.maersk.com/news/articles/2026/12/23/pss-for-the-scope-india-bangladesh-sri-lanka-nepal-maldives-to-saudi-arabia"
-  },
-  {
-   "title": "Peak Season Surcharge (PSS) M4W: Indian Subcontinent & Middle East to US & Canada West Coast",
-   "publication": "Maersk",
-   "date": "21 Dec 2026",
-   "url": "https://www.maersk.com/news/articles/2026/12/21/peak-season-surcharge-pss-m4w-indian-subcontinent-middle-east-to-us-canada-west-coast"
-  },
-  {
    "title": "WorldACD: Air cargo peak season end sees volume retreat while rates inch higher",
    "publication": "Asian Aviation",
    "date": "22 Dec 2026",
    "url": "https://asianaviation.com/posts/worldacd-air-cargo-peak-season-end-sees-volume-retreat-while-rates-inch-higher"
-  },
-  {
-   "title": "Maersk says container ship hit by debris off UAE",
-   "publication": "Global Banking & Finance Review (Reuters)",
-   "date": "22 Dec 2026",
-   "url": "https://www.globalbankingandfinance.com/maersk-container-ship-hit-debris-off-uae/"
   },
   {
    "title": "Crude cools on words, not hulls",
@@ -283,28 +235,28 @@
    "url": "https://hawksmoorcapital.substack.com/p/daily-standup-dec-23"
   },
   {
-   "title": "Strait of Hormuz Update: December 2026",
-   "publication": "TI Insight",
-   "date": "16 Dec 2026",
-   "url": "https://ti-insight.com/briefs/strait-of-hormuz-update-december-2026/"
-  },
-  {
-   "title": "Emirates SkyCargo serves 68 destinations, with a new route to Paris",
-   "publication": "Air Journal",
-   "date": "20 Dec 2026",
-   "url": "https://www.air-journal.fr/en/2026-12-20-air-freight-emirates-skycargo-serves-68-destinations-an-increase-of-more-than-60-per-cent-by-2026-with-a-new-route-to-paris-5284880.html"
-  },
-  {
-   "title": "Aramex plans $500 million investment, targets expansion into 31 Nigerian states",
-   "publication": "Nairametrics",
-   "date": "15 Dec 2026",
-   "url": "https://nairametrics.com/2026/12/15/aramex-plans-500-million-investment-targets-expansion-into-31-nigerian-states/"
+   "title": "Brent Surges to $94 in Pre-Christmas Rally",
+   "publication": "OilPrice.com",
+   "date": "22 Dec 2026",
+   "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html"
   },
   {
    "title": "GCC fuel prices in December: the UAE's 88-fil cut halves its premium",
    "publication": "YallaMotor",
    "date": "15 Dec 2026",
    "url": "https://www.yallamotor.com/news/gcc-fuel-prices-december-2026-56070"
+  },
+  {
+   "title": "Nippon Express and Aramex to partner on Japan-Middle East trade",
+   "publication": "Air Cargo News",
+   "date": "23 Dec 2026",
+   "url": "https://www.aircargonews.net/freight-forwarder/2026/12/nippon-express-and-aramex-to-partner-on-japan-middle-east-trade/"
+  },
+  {
+   "title": "FedEx and Ignyte sign an agreement to advance AI innovation through Dubai's start-up ecosystem",
+   "publication": "FedEx Newsroom",
+   "date": "22 Dec 2026",
+   "url": "https://newsroom.fedex.com/newsroom/meisa-english/fedex-and-ignyte-sign-an-agreement-to-advance-ai-innovation-through-dubais-start-up-ecosystem"
   }
  ]
 }
