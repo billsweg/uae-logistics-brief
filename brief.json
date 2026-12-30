@@ -1,46 +1,46 @@
 {
  "app": "uae-brief",
  "v": 2,
- "isoDate": "2026-12-29",
- "date": "Tuesday 29 December 2026",
+ "isoDate": "2026-12-30",
+ "date": "Wednesday 30 December 2026",
  "title": "UAE Logistics Brief",
- "lede": "Two more tankers were hit off Musandam on Monday, making ships struck on each of the last five days, and Iran says Hormuz will not reopen unless its demands are met. Air is absorbing the pressure: the latest WorldACD data has Dubai-to-US air rates up 122% on a year ago.",
+ "lede": "Another tanker was hit inside Hormuz late on Tuesday, and an Indian seafarer has died after a drone attack off Oman. On land, the pinch point is the east coast: Maersk reports congestion at Khor Fakkan and now charges $1,000 a box for Hormuz transits on top of emergency Gulf rates.",
  "gauges": [
   {
-   "value": "44",
-   "label": "Iranian strikes on merchant ships since 1 Dec",
-   "note": "Orbital Risk Intelligence count, via Oilprice.com, 28 Dec",
+   "value": "11",
+   "label": "UKMTO tanker reports in December",
+   "note": "Across seven incident dates, latest 29 Dec. Gulf News, 30 Dec",
    "tone": "bad"
   },
   {
    "value": "~80%",
    "label": "Hormuz traffic below pre-war, 17–23 Dec",
-   "note": "UKMTO, confirmed trips only. Daily Caller, 28 Dec",
+   "note": "At least 176 verified transits. UKMTO via Straits, 30 Dec",
    "tone": "bad"
+  },
+  {
+   "value": "$1,000",
+   "label": "Maersk Hormuz fee per container",
+   "note": "For vessels transiting the Strait. Maersk update 57, 23 Dec",
+   "tone": "bad"
+  },
+  {
+   "value": "$3,000",
+   "label": "Maersk emergency freight rate, 40' dry, UAE",
+   "note": "$1,800 for a 20'. Covers 14 days' storage. Maersk, 23 Dec",
+   "tone": "bad"
+  },
+  {
+   "value": "$88.53",
+   "label": "Brent crude",
+   "note": "Down 2.6% in 24 hours, 02:02 UTC 30 Dec. Straits",
+   "tone": "neutral"
   },
   {
    "value": "+122%",
    "label": "Dubai-to-US air rates, year on year",
-   "note": "WorldACD, week 50 (7–13 Dec). Next update 8 Jan",
+   "note": "WorldACD week 50, still the latest. Next update 8 Jan",
    "tone": "bad"
-  },
-  {
-   "value": "$3.50/kg",
-   "label": "Global average air cargo rate",
-   "note": "+1% week on week, +27% year on year. WorldACD, week 50",
-   "tone": "bad"
-  },
-  {
-   "value": "~7%",
-   "label": "Hormuz war-risk premium, share of ship value",
-   "note": "Up from about 5%; at times 10%. McGill and Partners via Bloomberg/gCaptain, 18 Dec",
-   "tone": "bad"
-  },
-  {
-   "value": "AED 4.24",
-   "label": "UAE diesel per litre, December",
-   "note": "January price expected Thursday 31 Dec. Gulf Business",
-   "tone": "neutral"
   }
  ],
  "groups": [
@@ -49,270 +49,247 @@
    "stories": [
     {
      "hot": true,
-     "headline": "Two more tankers hit off Musandam on Monday; ships struck five days running",
+     "headline": "Another tanker hit inside Hormuz on Tuesday; Indian seafarer killed in drone attack",
      "body": [
-      "New since yesterday: on 28 December one tanker was struck 9 nautical miles east of Kumzar while leaving the Gulf, injuring one crew member, and another was hit 7 nautical miles north of Khasab with all crew safe. Ships have now been hit on each of the last five days.",
-      "Oilprice.com counts seven vessels, five of them tankers, attacked between 24 and 27 December across the Gulf, Hormuz and the Gulf of Oman, including a tanker 22 nm north of Sohar with \"multiple casualties\". Orbital Risk Intelligence has logged 44 Iranian strikes on merchant ships since 1 December."
+      "UKMTO says a tanker was struck by an unknown projectile on an inbound Hormuz transit late on Tuesday 29 December. The crew is safe. That makes 11 tanker-related reports in December, across seven dates.",
+      "New since yesterday: an Indian seafarer died after a drone hit the MV Ocean Freedom off Oman on 28 December. Qatar's Nakilat says its LNG carrier Bu Samra was damaged by several objects in the Strait, with no injuries."
      ],
-     "soWhat": "Outbound traffic past Musandam is now the main target. Assume no easing of sea capacity or war-risk costs in early January.",
-     "source": "Oilprice.com",
-     "date": "28 Dec",
-     "url": "https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html",
-     "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-28_eqkwdjdzke.jpg",
-     "imageCredit": "Oilprice.com"
+     "soWhat": "Attacks are now daily and lethal. Expect insurers and carriers to keep Gulf surcharges in place well into January.",
+     "source": "Gulf News",
+     "date": "30 Dec",
+     "url": "https://gulfnews.com/business/energy/another-tanker-hit-in-hormuz-ukmto-issues-fresh-warning-as-gulf-shipping-risks-mount-1.500800033",
+     "image": "https://media.assettype.com/gulfnews%2F2026-12-29%2Flxdtqwvz%2FScreenshot-2026-12-30-at-7.13.38-AM.png?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+     "imageCredit": "UKMTO via Gulf News"
+    },
+    {
+     "hot": true,
+     "headline": "Khor Fakkan congested; Maersk moves boxes inland and reroutes Ajman cargo",
+     "body": [
+      "Maersk reports vessel congestion, high yard use and long truck waits at Khor Fakkan. Containers are being moved to ICD Sajaa, and some Jebel Ali-bound boxes at Fujairah go to the Al Hayl off-dock yard.",
+      "Since 15 December, cargo for Ajman must end at Khor Fakkan and clear customs in Sharjah. Reefer bookings to the UAE remain suspended, with exceptions, and Salalah and Sohar landbridges to the UAE are paused."
+     ],
+     "soWhat": "East-coast dwell and trucking time is now the bottleneck. Customers will pay for anyone who can clear and move boxes off Khor Fakkan fast.",
+     "source": "Maersk",
+     "date": "23 Dec",
+     "url": "https://www.maersk.com/news/articles/2026/12/23/middle-east-operational-update-57"
     },
     {
      "hot": false,
-     "headline": "Iran says no talks channel; Hormuz stays shut until its demands are met",
+     "headline": "Trump claims 'total control' of Hormuz; Iran claims mine hits and refuses talks",
      "body": [
-      "Iran's foreign minister Araghchi said there is no substantive negotiating channel and the strait will not reopen unless Tehran's demands are met. Traffic ran about 80% below pre-war levels between 17 and 23 December, by UKMTO's count.",
-      "Oil markets stayed calm: February Brent settled 0.7% lower at just above $90 a barrel on Monday, before the second attack was reported."
+      "At a Palm Beach press conference, Trump claimed 'total control' of the Strait. CENTCOM says US aircraft destroyed an Iranian sea drone suspected of laying mines on 28 December.",
+      "Iran's IRGC claims three tankers hit mines on 29 December. No maritime authority has confirmed it. Iran says it will not negotiate unless sanctions and the blockade are lifted. Brent eased to $88.53."
      ],
-     "soWhat": "There is no political end in sight. Plan Q1 rates and capacity on the crisis lasting.",
-     "source": "FXBrokerTrust",
-     "date": "28 Dec",
-     "url": "https://www.fxbrokertrust.com/insights/two-tankers-struck-near-hormuz-testing-oil-market-calm",
-     "image": "https://www.fxbrokertrust.com/static/pic/news-covers/%E9%9C%8D%E5%B0%94%E6%9C%A8%E5%85%B9%E6%B5%B7%E5%B3%A1/1070035716_0_320_3072_2048_1920x0_80_0_0_a16eefff3c48d25a55fb19a6b35fb4f9.jpg",
-     "imageCredit": "FXBrokerTrust"
+     "soWhat": "No sign of a reopening date. Plan January capacity and pricing on the current detour routes, not on a quick fix.",
+     "source": "Gulf News",
+     "date": "29 Dec",
+     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954",
+     "image": "https://media.assettype.com/gulfnews%2F2026-12-29%2Fxw4rtcww%2F23.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+     "imageCredit": "AFP via Gulf News"
     }
    ]
   },
   {
    "name": "Air & express",
-   "stories": [
-    {
-     "hot": true,
-     "headline": "Dubai-to-US air rates up 122% on a year ago; Dubai-to-Europe volume halves",
-     "body": [
-      "WorldACD's latest data (week 50, 7–13 December) puts Middle East and South Asia origin rates up 67% year on year, the sharpest of any region. Rates to the US are up 113%, with Dubai up 122%. Rates to Europe are up 72%.",
-      "Volumes are moving the other way on some lanes: chargeable weight from Dubai to Europe was down 51% year on year. Global rates averaged $3.50 a kilo, up 27%. The region's air capacity is still 7% below pre-crisis levels."
-     ],
-     "soWhat": "Air yields from Dubai are high, but Europe volume is thin. Protect margin on US lanes and chase volume to Europe.",
-     "source": "WorldACD",
-     "date": "21 Dec",
-     "url": "https://worldacd.com/weekly/peak-season-end-sees-volume-retreat-while-rates-inch-higher/",
-     "image": "https://worldacd.com/wp-content/uploads/2026/12/Schermafbeelding-2026-12-21-om-09.18.18.png",
-     "imageCredit": "WorldACD"
-    }
-   ]
+   "stories": []
   },
   {
    "name": "Domestic, e-commerce & costs",
    "stories": [
     {
      "hot": false,
-     "headline": "January fuel prices expected Thursday; December Brent average down about 3%",
+     "headline": "noon joins YouTube Shopping in the UAE and Saudi Arabia",
      "body": [
-      "The UAE is expected to announce January fuel prices on Thursday 31 December. Brent averaged about $92.52 a barrel over December trading days to 24 December, about 3.3% below November's $95.66, Gulf Business reports.",
-      "December prices are Super 98 Dh3.28, Special 95 Dh3.16, E-Plus 91 Dh3.09 and diesel Dh4.24. Gulf News projected a petrol cut of 5 to 15 fils; unchanged rates are also possible."
+      "YouTube announced on 23 December that eligible creators in the UAE and Saudi Arabia can tag noon products in videos, Shorts and livestreams and earn commission on sales.",
+      "Amazon joined YouTube Shopping in the UAE, Saudi Arabia and Egypt on 26 October. Creator-driven selling is now live for both big marketplaces."
      ],
-     "soWhat": "A small cut is the likely case. Have the 1 January fuel surcharge ready for both outcomes.",
-     "source": "Gulf Business",
-     "date": "26 Dec",
-     "url": "https://gulfbusiness.com/en/2026/energy/uae-petrol-prices-january-2027-preview/"
+     "soWhat": "Creator sales bring small, spiky order waves. Good fit for our SME e-commerce and COD offer, if we court the sellers behind them.",
+     "source": "tbreak",
+     "date": "24 Dec",
+     "url": "https://tbreak.com/youtube-shopping-noon-uae-saudi-arabia/",
+     "image": "https://i0.wp.com/tbreak.com/wp-content/uploads/2026/12/youtube-shopping-noon-uae-saudi.webp?fit=1200%2C670&ssl=1",
+     "imageCredit": "tbreak"
+    },
+    {
+     "hot": false,
+     "headline": "UAE freight and logistics market seen at $31.6bn by 2031; parcels grow fastest",
+     "body": [
+      "Mordor Intelligence puts the UAE freight and logistics market at AED 84.66bn in 2026, up from AED 79.45bn in 2025, rising to AED 116.18bn ($31.63bn) by 2031.",
+      "Courier, express and parcel is forecast to grow 7.52% a year, ahead of the 6.53% market average, driven by online retail in Dubai and Abu Dhabi. Air was 46.62% of freight revenue in 2025."
+     ],
+     "soWhat": "A useful outside number for 2027 planning: CEP is the fastest-growing slice, which supports holding price, not chasing volume.",
+     "source": "Middle East Observer",
+     "date": "29 Dec",
+     "url": "https://meobserver.news/global-maritime/2026/12/29/uae-freight-and-logistics-market-forecast-to-reach-31-6bn-by-2031/"
     }
    ]
   }
  ],
  "competitors": [
   {
-   "name": "FedEx",
-   "headline": "Signs AI deal with DIFC's Ignyte to work with UAE start-ups",
+   "name": "Maersk",
+   "headline": "Charges $1,000 per box for Hormuz transits, plus $1,800–3,000 emergency rates for UAE cargo",
    "body": [
-    "FedEx signed a strategic agreement with Ignyte, DIFC's start-up platform, to explore how AI can improve its operations. It will connect with UAE start-ups in AI, fintech and data analytics, starting with an innovation challenge on financial operations.",
-    "FedEx says it processes more than two petabytes of data a day."
+    "Maersk's 23 December update sets a $1,000 per container Strait of Hormuz fee for insurance and crew risk. Emergency freight rates for UAE cargo are $1,800 per 20' and $3,000 per 40' dry, and $3,800 for reefer and DG, covering 14 days' storage.",
+    "After 14 days, storage runs $25 per TEU per day. Maersk also lists an air fuel surcharge of at least 15% of the transport rate."
    ],
-   "soWhat": "FedEx is investing in UAE brand and tech ties, not price. Our AI and data story with UAE customers needs to be just as visible.",
-   "source": "Owners Club",
-   "date": "28 Dec",
-   "url": "https://ownersclub.ae/fedex-partners-with-difcs-ignyte-to-explore-ai-innovation-through-uae-start-ups",
-   "image": "https://ownersclub.ae/wp-content/uploads/2026/12/IMG_0999-3-scaled.jpeg",
-   "imageCredit": "Owners Club"
-  },
-  {
-   "name": "Emirates SkyCargo",
-   "headline": "Freighter network up over 60% in 2026 to 68 destinations",
-   "body": [
-    "Emirates SkyCargo now flies freighters to 68 destinations, up from just over 40 in March, with a fleet of 21 freighters after adding 10 this year.",
-    "December additions include a second weekly Los Angeles–Dubai freighter (100 more tonnes a week), a second Hanoi–Chicago–Dubai transpacific, and new weekly flights to Colombo and Phnom Penh. Two more weekly Zhengzhou flights start in early 2027."
-   ],
-   "soWhat": "More freighter lift out of Dubai helps us buy capacity, especially on the US lane where rates are up most.",
-   "source": "Air Cargo News",
-   "date": "17 Dec",
-   "url": "https://www.aircargonews.net/airlines/2026/12/emirates-skycargo-grows-freighter-network-by-60-in-2026/",
-   "image": "https://www.aircargonews.net/wp-content/uploads/2026/12/Emirates-SkyCargo-freighter-Photo-Emirates-SkyCargo.jpg",
-   "imageCredit": "Emirates SkyCargo via Air Cargo News"
-  },
-  {
-   "name": "Aramex (baseline)",
-   "headline": "Signs MoU with Nippon Express on Japan–Middle East and Africa trade",
-   "body": [
-    "Aramex and Nippon Express Holdings signed an MoU to develop logistics business between Japan and the Middle East and Africa, and to look at Southeast Asia, Oceania and Europe. A working group will assess target markets.",
-    "Group CEO Amadou Diallo called it \"an important step in identifying new commercial opportunities\"."
-   ],
-   "soWhat": "Gives Sales a fresh door into Japanese shippers in the UAE. Agree target accounts and lanes early.",
-   "source": "Air Cargo News",
+   "soWhat": "Ocean landed costs into the UAE are high and itemised. Our freight quotes should show the same lines clearly so we are not undercut on headline rate.",
+   "source": "Maersk",
    "date": "23 Dec",
-   "url": "https://www.aircargonews.net/freight-forwarder/2026/12/nippon-express-and-aramex-to-partner-on-japan-middle-east-trade/",
-   "image": "https://www.aircargonews.net/wp-content/uploads/2026/12/Aramex-Nippon-Express-partnership.jpg",
-   "imageCredit": "Air Cargo News"
+   "url": "https://www.maersk.com/news/articles/2026/12/23/middle-east-operational-update-57"
+  },
+  {
+   "name": "Hellmann (with Motherson)",
+   "headline": "Sets up an automotive 3PL/4PL company in Jebel Ali Free Zone",
+   "body": [
+    "Samvardhana Motherson's joint venture with Hellmann Worldwide Logistics incorporated MHSCL JVC Logistics Services FZE in JAFZA on 24 December. Motherson holds 51% and Hellmann 49%.",
+    "It will offer 3PL and 4PL services to the car industry, run from Dubai, with access to Motherson's 30,000+ suppliers."
+   ],
+   "soWhat": "A captive automotive logistics player now sits in JAFZA. Auto parts accounts in our contract logistics pipeline may get a rival bid.",
+   "source": "STAT Times",
+   "date": "28 Dec",
+   "url": "https://www.stattimes.com/latest-news/motherson-sets-up-dubai-logistics-subsidiary-with-hellmann-12956699",
+   "image": "https://img-cdn.publive.online/fit-in/1200x675/stattimesstat/media/media_files/2026/12/28/hellmann-airfreight-2026-12-28-15-08-14.jpg",
+   "imageCredit": "STAT Times"
   }
  ],
  "opportunities": [
   {
-   "title": "Premium air to the US",
-   "text": "Dubai-to-US air rates are up 122% on a year. Customers who must ship will pay for reliable, booked capacity."
+   "title": "Khor Fakkan clearance and trucking",
+   "text": "Congestion and long truck waits at Khor Fakkan, plus the Ajman rule, create demand for fast clearance and inland moves to Sajaa and Dubai."
   },
   {
-   "title": "Fill Europe-bound air",
-   "text": "Dubai-to-Europe air volume is down 51%. Sharper Europe rates could win share while others hold prices."
+   "title": "Transparent ocean landed-cost quotes",
+   "text": "With Maersk itemising a $1,000 Hormuz fee and emergency rates, all-in landed-cost quotes are easier to sell to shippers who want one number."
   },
   {
-   "title": "Japanese shippers via Nippon Express",
-   "text": "The new MoU gives us a joint offer for Japanese companies trading with the UAE, Africa and the wider region."
+   "title": "Creator commerce sellers",
+   "text": "noon and Amazon on YouTube Shopping bring new small sellers with spiky volume who need COD and quick setup."
   },
   {
-   "title": "Extra Emirates freighter lift",
-   "text": "New Emirates freighter flights to Los Angeles, Chicago, Colombo and Phnom Penh add block-space options."
+   "title": "Air as the reliable lane",
+   "text": "With sea attacks daily and Dubai-to-US air rates up 122% a year, time-critical shippers keep paying for air. Protect express and air yield."
   },
   {
-   "title": "Road and east-coast routes",
-   "text": "With ships hit five days running near Musandam, customers want options that avoid outbound Hormuz transits."
+   "title": "Automotive contract logistics",
+   "text": "A new JAFZA auto logistics player shows demand. Pitch our own aftermarket and parts offer to dealers and distributors before they sign elsewhere."
   }
  ],
  "watchouts": [
   {
-   "title": "Outbound Hormuz traffic targeted",
-   "text": "Monday's two hits were on ships near Kumzar and Khasab. JMIC had warned outbound tankers are most at risk."
+   "title": "Attacks spreading and now lethal",
+   "text": "A seafarer death and daily strikes may push war-risk cover and crew costs higher again."
   },
   {
-   "title": "No talks in sight",
-   "text": "Iran says the strait stays shut until its demands are met. Do not plan Q1 on a reopening."
+   "title": "East-coast yard limits",
+   "text": "High yard use at Khor Fakkan can stall our own imports and raise storage bills after the 14-day window."
   },
   {
-   "title": "War-risk costs",
-   "text": "War-risk premiums are about 7% of ship value and have hit 10%. Carriers will keep passing this on."
+   "title": "Reefer and DG gaps",
+   "text": "Maersk reefer bookings to the UAE stay suspended with exceptions, and DG needs approvals. Check pharma and food flows."
   },
   {
-   "title": "Fuel reset on 1 January",
-   "text": "January fuel prices land Thursday. Surcharge tables must move the same day."
+   "title": "No talks, no timeline",
+   "text": "Iran refuses talks until sanctions and the blockade go. Do not price on a quick reopening."
   },
   {
-   "title": "Air capacity still short",
-   "text": "Regional air capacity is 7% below pre-crisis. Space can tighten fast when Asia demand returns after the holidays."
+   "title": "Fuel price reset on 1 January",
+   "text": "January UAE fuel prices are due this week. Diesel was AED 4.24 in December; recheck the fuel surcharge when the new rate lands."
   }
  ],
  "moves": [
   {
-   "title": "Review US-lane air pricing",
-   "text": "Check our Dubai-to-US air rates against the 122% market rise. Lift spot quotes where we are well below market.",
+   "title": "Re-quote UAE ocean imports with the new lines",
+   "text": "Add a visible Hormuz fee and emergency-rate line, matching Maersk's $1,000 and $1,800–3,000 levels, to quotes valid into January.",
    "team": "Pricing"
   },
   {
-   "title": "Price to win Europe-bound volume",
-   "text": "Run a targeted Europe air offer for UAE exporters while Dubai-to-Europe volume is down by half.",
+   "title": "Offer a Khor Fakkan clearance and haulage bundle",
+   "text": "Package customs clearance, Sajaa transfer and delivery into Dubai for Ajman and Sharjah importers hit by the new rule.",
+   "team": "Freight · Key accounts"
+  },
+  {
+   "title": "Check storage exposure on our east-coast boxes",
+   "text": "List boxes near the 14-day window at Khor Fakkan and Fujairah, and push clearance before $25/TEU/day charges start.",
+   "team": "Contract logistics"
+  },
+  {
+   "title": "Target noon and Amazon creator sellers",
+   "text": "Build a simple onboarding offer with COD and next-day delivery for sellers starting on YouTube Shopping.",
+   "team": "Express · E-commerce"
+  },
+  {
+   "title": "Protect air yield on US lanes",
+   "text": "Hold Dubai-to-US express rates while sea risk rises. Review any discounts due to roll over on 1 January.",
    "team": "Express · Air"
   },
   {
-   "title": "Lock in Emirates freighter space",
-   "text": "Ask Emirates SkyCargo for allocations on the new Los Angeles and Chicago freighters for Q1.",
-   "team": "Freight · Key accounts"
-  },
-  {
-   "title": "Load the January fuel surcharge",
-   "text": "Prepare tables for no change and for a 5–15 fils cut, ready to go live on 1 January after Thursday's announcement.",
-   "team": "Pricing"
-  },
-  {
-   "title": "Build a Japan account list",
-   "text": "List Japanese firms shipping to and from the UAE and share it with the Nippon Express working group.",
-   "team": "Sales · Key accounts"
-  },
-  {
-   "title": "Brief customers on Hormuz risk",
-   "text": "Send sea-freight accounts an update on Monday's attacks and offer road or air options for urgent cargo.",
-   "team": "Freight · Key accounts"
+   "title": "Update the fuel surcharge on Thursday",
+   "text": "Apply the January UAE diesel price as soon as it is announced and brief sales the same day.",
+   "team": "Sales · Domestic"
   }
  ],
- "note": "Read from today's news. Holiday week, so competitor news is thin. Check against our own numbers before acting.",
+ "note": "Read from today's news. Check against our own numbers before acting. Quiet holiday week: no fresh air-cargo story today.",
  "sources": [
   {
-   "title": "Iran Steps Up Attacks on Ships in the Middle East",
-   "publication": "Oilprice.com",
+   "title": "Another tanker hit in Hormuz: UKMTO issues fresh warning as Gulf shipping risks mount",
+   "publication": "Gulf News",
+   "date": "30 Dec 2026",
+   "url": "https://gulfnews.com/business/energy/another-tanker-hit-in-hormuz-ukmto-issues-fresh-warning-as-gulf-shipping-risks-mount-1.500800033"
+  },
+  {
+   "title": "Middle East war: Trump claims 'total control' of Hormuz as tankers hit off Oman",
+   "publication": "Gulf News",
+   "date": "29 Dec 2026",
+   "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
+  },
+  {
+   "title": "Strait of Hormuz News, December 30, 2026: Straits Daily Brief",
+   "publication": "Straits",
+   "date": "30 Dec 2026",
+   "url": "https://straits.live/briefs/2026-12-30"
+  },
+  {
+   "title": "Iran's Revolutionary Guard claims 3 tankers exploded after hitting mines",
+   "publication": "SBS News",
+   "date": "30 Dec 2026",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008915593"
+  },
+  {
+   "title": "Middle East Operational Update 57",
+   "publication": "Maersk",
+   "date": "23 Dec 2026",
+   "url": "https://www.maersk.com/news/articles/2026/12/23/middle-east-operational-update-57"
+  },
+  {
+   "title": "YouTube Shopping adds noon in UAE and Saudi Arabia",
+   "publication": "tbreak",
+   "date": "24 Dec 2026",
+   "url": "https://tbreak.com/youtube-shopping-noon-uae-saudi-arabia/"
+  },
+  {
+   "title": "UAE Freight and Logistics Market Forecast to Reach $31.6bn by 2031",
+   "publication": "Middle East Observer",
+   "date": "29 Dec 2026",
+   "url": "https://meobserver.news/global-maritime/2026/12/29/uae-freight-and-logistics-market-forecast-to-reach-31-6bn-by-2031/"
+  },
+  {
+   "title": "Motherson sets up Dubai logistics subsidiary with Hellmann",
+   "publication": "STAT Times",
    "date": "28 Dec 2026",
-   "url": "https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html"
+   "url": "https://www.stattimes.com/latest-news/motherson-sets-up-dubai-logistics-subsidiary-with-hellmann-12956699"
   },
   {
-   "title": "Two Tankers Struck Near Hormuz, Testing Oil Market Calm",
-   "publication": "FXBrokerTrust",
-   "date": "28 Dec 2026",
-   "url": "https://www.fxbrokertrust.com/insights/two-tankers-struck-near-hormuz-testing-oil-market-calm"
-  },
-  {
-   "title": "Seems Like Ships Can't Stop Getting Hit In Strait Of Hormuz",
-   "publication": "Daily Caller",
-   "date": "28 Dec 2026",
-   "url": "https://dailycaller.com/2026/12/28/ships-struck-strait-hormuz-iran-ukmto-centcom/"
-  },
-  {
-   "title": "Sailor Injured in Attack Near Strait of Hormuz",
-   "publication": "Global Arab Network",
-   "date": "28 Dec 2026",
-   "url": "https://english.globalarabnetwork.com/2026/12/28/sailor-injured-in-attack-near-strait-of-hormuz/"
-  },
-  {
-   "title": "Strait of Hormuz Attacks India Oil Stocks",
-   "publication": "Marketcalls",
-   "date": "28 Dec 2026",
-   "url": "https://www.marketcalls.in/stock-watch/strait-of-hormuz-attacks-india-oil-stocks-16-ships-hit.html"
-  },
-  {
-   "title": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks",
-   "publication": "gCaptain (Bloomberg)",
-   "date": "18 Dec 2026",
-   "url": "https://gcaptain.com/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/"
-  },
-  {
-   "title": "Peak season end sees volume retreat while rates inch higher",
-   "publication": "WorldACD",
-   "date": "21 Dec 2026",
-   "url": "https://worldacd.com/weekly/peak-season-end-sees-volume-retreat-while-rates-inch-higher/"
+   "title": "WorldACD: Air cargo peak season end sees volume retreat while rates inch higher",
+   "publication": "Asian Aviation",
+   "date": "22 Dec 2026",
+   "url": "https://asianaviation.com/posts/worldacd-air-cargo-peak-season-end-sees-volume-retreat-while-rates-inch-higher"
   },
   {
    "title": "UAE petrol prices for January 2027: Could fuel costs fall again?",
    "publication": "Gulf Business",
    "date": "26 Dec 2026",
    "url": "https://gulfbusiness.com/en/2026/energy/uae-petrol-prices-january-2027-preview/"
-  },
-  {
-   "title": "UAE to Cut Petrol and Diesel Prices in January",
-   "publication": "News Minimalist (via OneIndia)",
-   "date": "27 Dec 2026",
-   "url": "https://www.newsminimalist.com/articles/uae-to-cut-petrol-and-diesel-prices-in-january-bcf7fffb"
-  },
-  {
-   "title": "UAE fuel prices for January 2027: Petrol may drop below Dh3",
-   "publication": "News Minimalist (via Gulf News)",
-   "date": "26 Dec 2026",
-   "url": "https://www.newsminimalist.com/articles/uae-fuel-prices-for-january-2027-petrol-may-drop-below-dh3-8ddc3e03"
-  },
-  {
-   "title": "FedEx Partners with DIFC's Ignyte to Explore AI Innovation Through UAE Start-ups",
-   "publication": "Owners Club",
-   "date": "28 Dec 2026",
-   "url": "https://ownersclub.ae/fedex-partners-with-difcs-ignyte-to-explore-ai-innovation-through-uae-start-ups"
-  },
-  {
-   "title": "Emirates SkyCargo grows freighter network by 60% in 2026",
-   "publication": "Air Cargo News",
-   "date": "17 Dec 2026",
-   "url": "https://www.aircargonews.net/airlines/2026/12/emirates-skycargo-grows-freighter-network-by-60-in-2026/"
-  },
-  {
-   "title": "Nippon Express and Aramex to partner on Japan-Middle East trade",
-   "publication": "Air Cargo News",
-   "date": "23 Dec 2026",
-   "url": "https://www.aircargonews.net/freight-forwarder/2026/12/nippon-express-and-aramex-to-partner-on-japan-middle-east-trade/"
   }
  ]
 }
